@@ -4,15 +4,15 @@ import Link from "next/link";
 import Breadcrumb from "../../components/Breadcrumb";
 
 export const metadata: Metadata = {
-  title: "ダイエットインソールの効果的な歩き方｜消費カロリーを最大化する方法",
+  title: "ダイエットインソールを使うときの歩き方｜姿勢・歩幅・蹴り出しの基本",
   description:
-    "ダイエットインソールの効果を最大化する歩き方を解説。正しい姿勢・歩幅・スピード・筋肉の使い方で消費カロリーを向上させる方法を紹介。ピットソール・ランウェイキュアソール・スリムアップインソールの活用法も。",
+    "ダイエットインソールを使うときの歩き方の基本（姿勢・歩幅・蹴り出し）を解説。ピットソール・ランウェイキュアソール・スリムアップインソールは公式サイトで確認できる内容で紹介します。",
   alternates: {
     canonical: "https://sole-laboratory.com/articles/effective-walking/",
   },
   openGraph: { images: ["/og-default.png"],
-    title: "ダイエットインソールの効果的な歩き方｜消費カロリーを最大化する方法",
-    description: "ダイエットインソールの効果を最大化する歩き方を解説。消費カロリーを向上させる方法を紹介。",
+    title: "ダイエットインソールを使うときの歩き方｜姿勢・歩幅・蹴り出しの基本",
+    description: "ダイエットインソールを使うときの歩き方の基本（姿勢・歩幅・蹴り出し）を解説。",
     url: "https://sole-laboratory.com/articles/effective-walking/",
     type: "article",
   },
@@ -21,12 +21,12 @@ export const metadata: Metadata = {
 const structuredData = {
   "@context": "https://schema.org",
   "@type": "Article", image: "https://sole-laboratory.com/og-image.png",
-  headline: "ダイエットインソールの効果的な歩き方｜消費カロリーを最大化する方法",
-  description: "ダイエットインソールの効果を最大化する歩き方を解説。消費カロリーを向上させる方法を紹介。",
+  headline: "ダイエットインソールを使うときの歩き方｜姿勢・歩幅・蹴り出しの基本",
+  description: "ダイエットインソールを使うときの歩き方の基本（姿勢・歩幅・蹴り出し）を解説。",
   author: { "@type": "Organization", name: "ソールラボ 編集部", url: "https://sole-laboratory.com/about/" },
   publisher: { "@type": "Organization", name: "ソールラボ", url: "https://sole-laboratory.com" },
   datePublished: "2026-05-17",
-  dateModified: "2026-05-17",
+  dateModified: "2026-11-29",
 };
 
 const faqStructuredData = {
@@ -38,7 +38,7 @@ const faqStructuredData = {
       name: "ダイエットインソールを入れるだけで痩せますか？",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "インソールを入れるだけで劇的に痩せるわけではありません。インソールは正しい姿勢と効率的な筋肉の使い方をサポートするツールです。正しい歩き方と組み合わせることで、日常の歩行での消費カロリーが向上し、継続的なダイエット効果が期待できます。",
+        text: "インソールを入れるだけで痩せるわけではありません。インソールで体重がどれだけ変わるかについて、3商品の公式サイトに期間や数値の案内はありません（2026年11月29日確認）。歩く量や食事とあわせて考えてください。",
       },
     },
     {
@@ -46,7 +46,7 @@ const faqStructuredData = {
       name: "1日何歩歩けばダイエット効果がありますか？",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "ダイエット効果を得るためには、1日8,000〜10,000歩が目安です。ただし歩数だけでなく、歩き方の質も重要です。正しい姿勢でインソールの機能を活かした歩き方ができれば、6,000歩程度でも十分な効果が期待できます。まずは現在の歩数プラス2,000歩を目標にしてください。",
+        text: "厚生労働省の「健康づくりのための身体活動基準2023」は、成人に1日60分以上（約8,000歩相当）の歩行を含む身体活動をすすめています。インソールを使えば少ない歩数で同じ効果が得られる、という案内は3商品の公式サイトにありません。まずは今の歩数に少しずつ上乗せしてください。",
       },
     },
     {
@@ -54,7 +54,7 @@ const faqStructuredData = {
       name: "どのくらいの期間で効果を実感できますか？",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "姿勢の改善は使い始めてすぐに実感できる方が多く見られます。ダイエット効果（体重減少）については、正しい歩き方を継続して2〜4週間で変化を感じ始め、3ヶ月程度で明確な効果を実感できるケースが多く見られます。食事管理と組み合わせるとさらに早く効果が出ます。",
+        text: "効果を感じるまでの期間について、3商品の公式サイトに具体的な案内はありません（2026年11月29日確認）。期間を区切って様子を見る場合も、歩く量や食事の変化とあわせて記録しておくと判断しやすくなります。",
       },
     },
     {
@@ -62,7 +62,7 @@ const faqStructuredData = {
       name: "ダイエットインソールでの歩き方は速歩きの方が良いですか？",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "必ずしも速く歩く必要はありません。大切なのは正しいフォームを維持することです。ただし、通常の歩行速度（時速4km）よりやや速い時速5〜6km程度で歩くと、心拍数が適度に上がり脂肪燃焼効率が向上します。フォームが崩れない範囲で少しずつスピードを上げていってください。",
+        text: "必ずしも速く歩く必要はありません。歩く速さの目安について、3商品の公式サイトに案内はありません。フォームが崩れない、無理のない速さで歩いてください。",
       },
     },
     {
@@ -70,7 +70,7 @@ const faqStructuredData = {
       name: "インソールを入れて歩くと筋肉痛になることがありますが大丈夫ですか？",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "使い始めの1〜2週間は軽い筋肉痛を感じることがあります。これはインソールによって正しい筋肉の使い方に変わった証拠で、それまで使っていなかった筋肉が刺激されているためです。通常は数日で慣れますが、強い痛みが続く場合は使用時間を短くして徐々に慣らしていってください。",
+        text: "使い始めに足裏の違和感や痛みを感じることがあります。公式サイトには、違和感や痛みが効果の表れであるといった案内や、慣らし方の案内はありません（2026年11月29日確認）。痛みが強い・続く場合は使用を中止し、医師にご相談ください。",
       },
     },
   ],
@@ -101,12 +101,12 @@ export default function EffectiveWalkingPage() {
           <h1 className="text-xl md:text-3xl lg:text-4xl font-bold text-gray-900 leading-tight mb-4">
             ダイエットインソールの
             <br className="md:hidden" />
-            <span className="text-[#8a6a4f]">効果的な歩き方</span>
+            <span className="text-[#8a6a4f]">使うときの歩き方</span>
           </h1>
           <p className="text-sm md:text-base text-gray-600 max-w-2xl mx-auto leading-relaxed">
-            インソールを入れるだけでは効果は半減。正しい歩き方で消費カロリーを最大化し、
+            インソールを使うときの歩き方の基本を、姿勢・歩幅・蹴り出しの3点で整理しました。
             <br className="hidden md:block" />
-            日常の歩行を効率的なダイエットタイムに変える方法を解説します。
+            3商品は公式サイトで確認できる内容で紹介します。
           </p>
         </div>
       </section>
@@ -131,7 +131,7 @@ export default function EffectiveWalkingPage() {
           <p className="text-sm font-bold text-gray-900 mb-3">この記事の内容</p>
           <ol className="space-y-1.5 text-sm text-gray-600">
             <li><a href="#mechanism" className="hover:text-[#8a6a4f] transition-colors">1. ダイエットインソールが痩せるのを助ける仕組み</a></li>
-            <li><a href="#posture" className="hover:text-[#8a6a4f] transition-colors">2. 効果を最大化する正しい歩行姿勢</a></li>
+            <li><a href="#posture" className="hover:text-[#8a6a4f] transition-colors">2. 歩行姿勢の基本</a></li>
             <li><a href="#technique" className="hover:text-[#8a6a4f] transition-colors">3. 消費カロリーを上げる歩き方テクニック</a></li>
             <li><a href="#routine" className="hover:text-[#8a6a4f] transition-colors">4. 日常に取り入れるウォーキングルーティン</a></li>
             <li><a href="#product" className="hover:text-[#8a6a4f] transition-colors">5. 歩き方別おすすめインソール</a></li>
@@ -167,7 +167,7 @@ export default function EffectiveWalkingPage() {
         </section>
 
         <section id="posture" className="mb-14">
-          <h2 className="text-lg md:text-2xl font-bold text-gray-900 border-l-4 border-[#8a6a4f] pl-3 mb-6">効果を最大化する正しい歩行姿勢</h2>
+          <h2 className="text-lg md:text-2xl font-bold text-gray-900 border-l-4 border-[#8a6a4f] pl-3 mb-6">歩行姿勢の基本</h2>
           <p className="text-sm md:text-base text-gray-700 leading-relaxed mb-6">インソールの効果を最大限に引き出すための正しい歩行姿勢を解説します。以下のポイントを意識して歩いてください。</p>
 
           <div className="space-y-4">
@@ -244,15 +244,15 @@ export default function EffectiveWalkingPage() {
 
         <section id="product" className="mb-14">
           <h2 className="text-lg md:text-2xl font-bold text-gray-900 border-l-4 border-[#8a6a4f] pl-3 mb-6">歩き方別おすすめインソール</h2>
-          <p className="text-sm md:text-base text-gray-700 leading-relaxed mb-6">歩き方のスタイルに合わせて、最適なインソールを紹介します。</p>
+          <p className="text-sm md:text-base text-gray-700 leading-relaxed mb-6">3商品を、公式サイトで確認できる内容で紹介します。</p>
 
           <div className="bg-white border-2 border-[#8a6a4f] rounded-xl p-5 md:p-6 mb-6 shadow-sm relative">
-            <span className="absolute -top-3 left-4 bg-[#8a6a4f] text-white text-xs font-bold px-3 py-1 rounded-full">姿勢改善重視</span>
+            <span className="absolute -top-3 left-4 bg-[#8a6a4f] text-white text-xs font-bold px-3 py-1 rounded-full">特許構造</span>
             <h3 className="text-base md:text-xl font-bold text-gray-900 mt-2 mb-3">ピットソール（Pitsole）</h3>
-            <p className="text-sm md:text-base text-gray-700 leading-relaxed mb-3">世界特許取得の3点サポート構造が、歩行時の姿勢を根本から改善します。足裏のアーチを的確にサポートすることで、かかとから蹴り出しまでの正しい重心移動が自然と身につきます。姿勢の乱れが気になる方、猫背を改善したい方に最適です。</p>
+            <p className="text-sm md:text-base text-gray-700 leading-relaxed mb-3">足裏の立方骨（キュボイド）を支える構造に、BMZ社の特許（特許第4733957号ほか・販売元の株式会社セレスの公式ニュースリリース 2022年4月）が使われているインソールです。特許は構造についてのもので、姿勢や体型の変化を保証するものではありません。</p>
             <ul className="text-sm text-gray-700 space-y-1 mb-4">
-              <li className="flex items-start gap-2"><span className="text-[#8a6a4f] font-bold mt-0.5">+</span><span>世界特許の3点サポートで姿勢を根本改善</span></li>
-              <li className="flex items-start gap-2"><span className="text-[#8a6a4f] font-bold mt-0.5">+</span><span>正しい重心移動が自然と身につく</span></li>
+              <li className="flex items-start gap-2"><span className="text-[#8a6a4f] font-bold mt-0.5">+</span><span>BMZ社の特許構造（特許番号は販売元の公式リリースで確認）</span></li>
+              <li className="flex items-start gap-2"><span className="text-[#8a6a4f] font-bold mt-0.5">+</span><span>サイズはXS〜Lの4サイズ（公式ショップ）</span></li>
               <li className="flex items-start gap-2"><span className="text-[#8a6a4f] font-bold mt-0.5">+</span><span>累計200万足（2025年4月時点）の実績で信頼性が高い</span></li>
             </ul>
             <Link href="/pitsole/" className="inline-block text-sm font-bold text-[#8a6a4f] hover:underline">ピットソールの詳細レビューを見る &rarr;</Link>
@@ -261,10 +261,10 @@ export default function EffectiveWalkingPage() {
           <div className="bg-white border-2 border-gray-200 rounded-xl p-5 md:p-6 mb-6 shadow-sm relative">
             <span className="absolute -top-3 left-4 bg-gray-700 text-white text-xs font-bold px-3 py-1 rounded-full">美姿勢ウォーク</span>
             <h3 className="text-base md:text-xl font-bold text-gray-900 mt-2 mb-3">ランウェイキュアソール（RUNWAY CURE SOLE）</h3>
-            <p className="text-sm md:text-base text-gray-700 leading-relaxed mb-3">美姿勢サポートに特化したインソールで、「歩く姿が美しくなる」ことを目指す方に最適です。骨盤周りの筋肉を正しく使えるよう設計されており、歩くたびにヒップアップ効果が期待できます。見た目の美しさとダイエット効果を両立したい方におすすめです。</p>
+            <p className="text-sm md:text-base text-gray-700 leading-relaxed mb-3">販売元のFLOReが「足元から身体バランスを整える機能性インソール」として案内している、3点アーチサポート設計のインソールです。ヒップアップなど体型の変化についての案内は公式サイトにありません（2026年11月29日確認）。</p>
             <ul className="text-sm text-gray-700 space-y-1 mb-4">
-              <li className="flex items-start gap-2"><span className="text-[#8a6a4f] font-bold mt-0.5">+</span><span>美姿勢サポートで歩く姿が美しく変わる</span></li>
-              <li className="flex items-start gap-2"><span className="text-[#8a6a4f] font-bold mt-0.5">+</span><span>骨盤周りの筋肉活性化でヒップアップ効果</span></li>
+              <li className="flex items-start gap-2"><span className="text-[#8a6a4f] font-bold mt-0.5">+</span><span>サイズはM（22.5〜23.5cm）・L（24.0〜25.0cm）の2サイズ</span></li>
+              <li className="flex items-start gap-2"><span className="text-[#8a6a4f] font-bold mt-0.5">+</span><span>メーカーの公式店はFLORe公式ショップ楽天市場店</span></li>
               <li className="flex items-start gap-2"><span className="text-[#8a6a4f] font-bold mt-0.5">+</span><span>3点アーチサポート設計で足裏を支える</span></li>
             </ul>
             <Link href="/runway-cure-sole/" className="inline-block text-sm font-bold text-[#8a6a4f] hover:underline">ランウェイキュアソールの詳細レビューを見る &rarr;</Link>
@@ -273,11 +273,11 @@ export default function EffectiveWalkingPage() {
           <div className="bg-white border-2 border-gray-200 rounded-xl p-5 md:p-6 mb-6 shadow-sm relative">
             <span className="absolute -top-3 left-4 bg-gray-700 text-white text-xs font-bold px-3 py-1 rounded-full">全身バランス</span>
             <h3 className="text-base md:text-xl font-bold text-gray-900 mt-2 mb-3">スリムアップインソール（Slim Up Insole）</h3>
-            <p className="text-sm md:text-base text-gray-700 leading-relaxed mb-3">美容整体師監修で、全身のバランスを整えながら歩くことを目指す方に最適です。正しい重心移動を促す設計により、歩行時に使う筋肉を最適化し、効率的なカロリー消費をサポートします。日常のあらゆる歩行シーンで活躍する万能型です。</p>
+            <p className="text-sm md:text-base text-gray-700 leading-relaxed mb-3">美容整体師の井上剛志氏が監修したと公式通販（一番星）が案内しているインソールです。カロリー消費や体型の変化についての具体的な案内は公式サイトにありません（2026年11月29日確認）。</p>
             <ul className="text-sm text-gray-700 space-y-1 mb-4">
-              <li className="flex items-start gap-2"><span className="text-[#8a6a4f] font-bold mt-0.5">+</span><span>美容整体師監修で全身バランスを最適化</span></li>
-              <li className="flex items-start gap-2"><span className="text-[#8a6a4f] font-bold mt-0.5">+</span><span>正しい重心移動で効率的なカロリー消費</span></li>
-              <li className="flex items-start gap-2"><span className="text-[#8a6a4f] font-bold mt-0.5">+</span><span>男女兼用であらゆるシーンに対応</span></li>
+              <li className="flex items-start gap-2"><span className="text-[#8a6a4f] font-bold mt-0.5">+</span><span>美容整体師 井上剛志氏の監修（公式通販の記載）</span></li>
+              <li className="flex items-start gap-2"><span className="text-[#8a6a4f] font-bold mt-0.5">+</span><span>公式通販の価格は1足6,980円（税込）</span></li>
+              <li className="flex items-start gap-2"><span className="text-[#8a6a4f] font-bold mt-0.5">+</span><span>サイズはS（23.0〜24.5cm）・M（25.0〜26.5cm）</span></li>
             </ul>
             <Link href="/slim-up-insole/" className="inline-block text-sm font-bold text-[#8a6a4f] hover:underline">スリムアップインソールの詳細レビューを見る &rarr;</Link>
           </div>
@@ -295,41 +295,41 @@ export default function EffectiveWalkingPage() {
           <div className="space-y-4">
             <details className="group bg-white border border-gray-200 rounded-lg">
               <summary className="cursor-pointer p-4 text-sm md:text-base font-bold text-gray-900 flex items-center justify-between">ダイエットインソールを入れるだけで痩せますか？<span className="ml-2 text-gray-400 group-open:rotate-180 transition-transform">&#9662;</span></summary>
-              <div className="px-4 pb-4 text-sm text-gray-700 leading-relaxed">インソールを入れるだけで劇的に痩せるわけではありません。インソールは正しい姿勢と効率的な筋肉の使い方をサポートするツールです。正しい歩き方と組み合わせることで、日常の歩行での消費カロリーが向上し、継続的なダイエット効果が期待できます。</div>
+              <div className="px-4 pb-4 text-sm text-gray-700 leading-relaxed">インソールを入れるだけで痩せるわけではありません。インソールで体重がどれだけ変わるかについて、3商品の公式サイトに期間や数値の案内はありません（2026年11月29日確認）。歩く量や食事とあわせて考えてください。</div>
             </details>
             <details className="group bg-white border border-gray-200 rounded-lg">
               <summary className="cursor-pointer p-4 text-sm md:text-base font-bold text-gray-900 flex items-center justify-between">1日何歩歩けばダイエット効果がありますか？<span className="ml-2 text-gray-400 group-open:rotate-180 transition-transform">&#9662;</span></summary>
-              <div className="px-4 pb-4 text-sm text-gray-700 leading-relaxed">ダイエット効果を得るためには、1日8,000〜10,000歩が目安です。ただし歩数だけでなく、歩き方の質も重要です。正しい姿勢でインソールの機能を活かした歩き方ができれば、6,000歩程度でも十分な効果が期待できます。まずは現在の歩数プラス2,000歩を目標にしてください。</div>
+              <div className="px-4 pb-4 text-sm text-gray-700 leading-relaxed">厚生労働省の「健康づくりのための身体活動基準2023」は、成人に1日60分以上（約8,000歩相当）の歩行を含む身体活動をすすめています。インソールを使えば少ない歩数で同じ効果が得られる、という案内は3商品の公式サイトにありません。まずは今の歩数に少しずつ上乗せしてください。</div>
             </details>
             <details className="group bg-white border border-gray-200 rounded-lg">
               <summary className="cursor-pointer p-4 text-sm md:text-base font-bold text-gray-900 flex items-center justify-between">どのくらいの期間で効果を実感できますか？<span className="ml-2 text-gray-400 group-open:rotate-180 transition-transform">&#9662;</span></summary>
-              <div className="px-4 pb-4 text-sm text-gray-700 leading-relaxed">姿勢の改善は使い始めてすぐに実感できる方が多く見られます。ダイエット効果（体重減少）については、正しい歩き方を継続して2〜4週間で変化を感じ始め、3ヶ月程度で明確な効果を実感できるケースが多く見られます。食事管理と組み合わせるとさらに早く効果が出ます。</div>
+              <div className="px-4 pb-4 text-sm text-gray-700 leading-relaxed">効果を感じるまでの期間について、3商品の公式サイトに具体的な案内はありません（2026年11月29日確認）。期間を区切って様子を見る場合も、歩く量や食事の変化とあわせて記録しておくと判断しやすくなります。</div>
             </details>
             <details className="group bg-white border border-gray-200 rounded-lg">
               <summary className="cursor-pointer p-4 text-sm md:text-base font-bold text-gray-900 flex items-center justify-between">ダイエットインソールでの歩き方は速歩きの方が良いですか？<span className="ml-2 text-gray-400 group-open:rotate-180 transition-transform">&#9662;</span></summary>
-              <div className="px-4 pb-4 text-sm text-gray-700 leading-relaxed">必ずしも速く歩く必要はありません。大切なのは正しいフォームを維持することです。ただし、通常の歩行速度（時速4km）よりやや速い時速5〜6km程度で歩くと、心拍数が適度に上がり脂肪燃焼効率が向上します。フォームが崩れない範囲で少しずつスピードを上げていってください。</div>
+              <div className="px-4 pb-4 text-sm text-gray-700 leading-relaxed">必ずしも速く歩く必要はありません。歩く速さの目安について、3商品の公式サイトに案内はありません。フォームが崩れない、無理のない速さで歩いてください。</div>
             </details>
             <details className="group bg-white border border-gray-200 rounded-lg">
               <summary className="cursor-pointer p-4 text-sm md:text-base font-bold text-gray-900 flex items-center justify-between">インソールを入れて歩くと筋肉痛になることがありますが大丈夫ですか？<span className="ml-2 text-gray-400 group-open:rotate-180 transition-transform">&#9662;</span></summary>
-              <div className="px-4 pb-4 text-sm text-gray-700 leading-relaxed">使い始めの1〜2週間は軽い筋肉痛を感じることがあります。これはインソールによって正しい筋肉の使い方に変わった証拠で、それまで使っていなかった筋肉が刺激されているためです。通常は数日で慣れますが、強い痛みが続く場合は使用時間を短くして徐々に慣らしていってください。</div>
+              <div className="px-4 pb-4 text-sm text-gray-700 leading-relaxed">使い始めに足裏の違和感や痛みを感じることがあります。公式サイトには、違和感や痛みが効果の表れであるといった案内や、慣らし方の案内はありません（2026年11月29日確認）。痛みが強い・続く場合は使用を中止し、医師にご相談ください。</div>
             </details>
           </div>
         </section>
 
         <section id="summary" className="mb-14">
           <h2 className="text-lg md:text-2xl font-bold text-gray-900 border-l-4 border-[#8a6a4f] pl-3 mb-6">まとめ</h2>
-          <p className="text-sm md:text-base text-gray-700 leading-relaxed mb-4">ダイエットインソールの効果を最大化するには、正しい歩行姿勢と歩き方テクニックの組み合わせが重要です。「姿勢を正す」「歩幅を広げる」「蹴り出しを意識する」の3つを心がけるだけで、日常の歩行が効率的なダイエットタイムに変わります。</p>
+          <p className="text-sm md:text-base text-gray-700 leading-relaxed mb-4">インソールを使うときも、歩き方そのものを見直すことが基本です。「姿勢を正す」「歩幅を広げる」「蹴り出しを意識する」の3つは、日常の歩行を見直すきっかけになります。</p>
 
           <div className="bg-gray-50 border border-gray-200 rounded-xl p-5 md:p-6 mb-6">
             <p className="text-sm font-bold text-gray-900 mb-3">今回紹介した3商品</p>
             <ul className="text-sm text-gray-700 space-y-2">
-              <li><Link href="/pitsole/" className="text-[#8a6a4f] font-bold hover:underline">ピットソール</Link>：世界特許3点サポートで姿勢改善。正しい重心移動が自然と身につく。</li>
-              <li><Link href="/runway-cure-sole/" className="text-[#8a6a4f] font-bold hover:underline">ランウェイキュアソール</Link>：美姿勢サポートでヒップアップ効果。見た目も美しく。</li>
-              <li><Link href="/slim-up-insole/" className="text-[#8a6a4f] font-bold hover:underline">スリムアップインソール</Link>：美容整体師監修。全身バランスを整え効率的なカロリー消費。</li>
+              <li><Link href="/pitsole/" className="text-[#8a6a4f] font-bold hover:underline">ピットソール</Link>：BMZ社の特許構造（販売元の公式リリースで特許番号を確認）。XS〜Lの4サイズ。</li>
+              <li><Link href="/runway-cure-sole/" className="text-[#8a6a4f] font-bold hover:underline">ランウェイキュアソール</Link>：3点アーチサポート設計。M・Lの2サイズ。</li>
+              <li><Link href="/slim-up-insole/" className="text-[#8a6a4f] font-bold hover:underline">スリムアップインソール</Link>：美容整体師 井上剛志氏の監修（公式通販の記載）。1足6,980円（税込）。</li>
             </ul>
           </div>
 
-          <p className="text-sm md:text-base text-gray-700 leading-relaxed mb-6">ダイエットは継続が最も大切です。インソールで足の疲れを軽減しながら、正しい歩き方を身につけることで、無理なく楽しく痩せる生活習慣を手に入れてください。</p>
+          <p className="text-sm md:text-base text-gray-700 leading-relaxed mb-6">ダイエットは継続が最も大切です。インソールは歩くときの補助として考え、歩く量と食事をあわせて無理なく続けてください。</p>
 
           <div className="text-center">
             <Link href="/ranking/" className="inline-block bg-[#8a6a4f] text-white font-bold text-sm md:text-base px-8 py-3 rounded-full hover:bg-[#8a6a4f] transition-colors shadow-md">3商品の詳細比較ランキングを見る</Link>
