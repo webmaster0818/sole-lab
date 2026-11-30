@@ -37,7 +37,7 @@ const structuredData = {
     url: "https://sole-laboratory.com",
   },
   datePublished: "2026-04-01",
-  dateModified: "2026-11-14",
+  dateModified: "2026-12-01",
 };
 
 const faqStructuredData = {
@@ -733,6 +733,31 @@ export default function RunwayCureSolePage() {
                 実店舗：一般的なドラッグストアや靴店での取り扱いは確認されていません
               </li>
             </ul>
+          </div>
+
+          <div id="return-policy" className="bg-white border border-gray-200 rounded-lg p-4 md:p-5 mt-6">
+            <h3 className="text-sm md:text-base font-bold text-gray-900 mb-2">買う前に確認したい返品・キャンセルの条件（公式の記載）</h3>
+            <ul className="space-y-1.5 text-sm text-gray-600 mb-3">
+              <li className="flex items-start gap-2">
+                <span className="text-[#8a6a4f] mt-0.5 shrink-0">&#10003;</span>
+                お客様都合：販売元の株式会社FLORe（FLOReSHOP）は、購入後の商品について「いかなる場合も『返品・返金・キャンセル』をお受けすることはできません」と記載しています。イメージと違う等の理由による返品・交換も受け付けていません
+              </li>
+              <li className="flex items-start gap-2">
+                <span className="text-[#8a6a4f] mt-0.5 shrink-0">&#10003;</span>
+                不良品・注文と違う商品：商品到着後3日以内に電話またはメールで連絡したうえで返送すると、新品と交換すると記載しています
+              </li>
+              <li className="flex items-start gap-2">
+                <span className="text-[#8a6a4f] mt-0.5 shrink-0">&#10003;</span>
+                受け取りの辞退：お客様都合のキャンセル・受取拒否は受け付けておらず、辞退した場合も注文金額の100%を請求すると記載しています
+              </li>
+              <li className="flex items-start gap-2">
+                <span className="text-gray-400 mt-0.5 shrink-0">-</span>
+                定期購入：同じ表記に、ランウェイキュアソールの定期購入や解約方法の記載は確認できませんでした
+              </li>
+            </ul>
+            <p className="text-xs text-gray-500 leading-relaxed">
+              出典：<a href="https://fshop.jp/shop/law_info" className="underline" target="_blank" rel="noopener noreferrer">FLOReSHOP 特定商取引法に基づく表記</a>（2026年12月1日確認）。楽天市場店・Amazonなど購入先によって条件が異なる場合があるため、注文前にその店舗の返品条件をご確認ください。お客様都合の返品は受け付けていないため、<a href="#sizing" className="underline">サイズ選びのポイント</a>を先にご確認ください。
+            </p>
           </div>
         </div>
       </section>
