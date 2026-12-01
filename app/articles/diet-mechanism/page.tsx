@@ -1024,7 +1024,7 @@ export default function DietMechanismPage() {
               className="block p-4 border border-[#e8ded6] rounded-xl hover:bg-[#faf7f3] transition-colors"
             >
               <p className="text-sm font-semibold text-gray-900">
-                骨盤矯正インソールの効果を科学的に解説
+                骨盤矯正インソールの考え方と選び方
               </p>
             </Link>
             <Link

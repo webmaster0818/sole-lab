@@ -751,7 +751,7 @@ export default function FlatFeetPage() {
               <p className="text-sm font-semibold text-gray-900">立ち仕事で足が疲れない最強インソール3選</p>
             </Link>
             <Link href="/articles/pelvis-correction/" className="block p-4 border border-[#e8ded6] rounded-xl hover:bg-[#faf7f3] transition-colors">
-              <p className="text-sm font-semibold text-gray-900">骨盤矯正インソールの効果を科学的に解説</p>
+              <p className="text-sm font-semibold text-gray-900">骨盤矯正インソールの考え方と選び方</p>
             </Link>
             <Link href="/articles/how-to-choose/" className="block p-4 border border-[#e8ded6] rounded-xl hover:bg-[#faf7f3] transition-colors">
               <p className="text-sm font-semibold text-gray-900">ダイエットインソールの選び方5つのポイント【失敗しない】</p>
