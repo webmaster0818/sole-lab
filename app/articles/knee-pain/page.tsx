@@ -5,16 +5,16 @@ import Breadcrumb from "../../components/Breadcrumb";
 import MedicalDisclaimer from "../../components/MedicalDisclaimer";
 
 export const metadata: Metadata = {
-  title: "インソールと膝痛の関係｜歩行姿勢の改善で膝への負担を軽減",
+  title: "インソールと膝痛の関係｜選び方と、公式情報で確かめられること",
   description:
-    "インソールで膝痛を軽減する方法を解説。膝への負担が生じるメカニズム、歩行姿勢の改善効果、インソール選びのポイントを紹介。ピットソール・ランウェイキュアソール・スリムアップインソールの比較も。",
+    "インソールと膝痛の関係を、膝に負担がかかる仕組み・選び方・併用したい対策から整理。ピットソール・ランウェイキュアソール・スリムアップインソールの公式サイトに膝痛の改善効果の記載があるかも確認しました。",
   alternates: {
     canonical: "https://sole-laboratory.com/articles/knee-pain/",
   },
   openGraph: { images: ["/og-default.png"],
-    title: "インソールと膝痛の関係｜歩行姿勢の改善で膝への負担を軽減",
+    title: "インソールと膝痛の関係｜選び方と、公式情報で確かめられること",
     description:
-      "インソールで膝痛を軽減する方法を解説。歩行姿勢の改善で膝への負担を軽減するメカニズムを紹介。",
+      "インソールと膝痛の関係を、選び方と併用したい対策から整理。3商品の公式サイトに膝痛の改善効果の記載があるかも確認しました。",
     url: "https://sole-laboratory.com/articles/knee-pain/",
     type: "article",
   },
@@ -23,13 +23,13 @@ export const metadata: Metadata = {
 const structuredData = {
   "@context": "https://schema.org",
   "@type": "Article", image: "https://sole-laboratory.com/og-image.png",
-  headline: "インソールと膝痛の関係｜歩行姿勢の改善で膝への負担を軽減",
+  headline: "インソールと膝痛の関係｜選び方と、公式情報で確かめられること",
   description:
-    "インソールで膝痛を軽減する方法を解説。歩行姿勢の改善で膝への負担を軽減するメカニズムを紹介。",
+    "インソールと膝痛の関係を、選び方と併用したい対策から整理。3商品の公式サイトに膝痛の改善効果の記載があるかも確認しました。",
   author: { "@type": "Organization", name: "ソールラボ 編集部", url: "https://sole-laboratory.com/about/" },
   publisher: { "@type": "Organization", name: "ソールラボ", url: "https://sole-laboratory.com" },
   datePublished: "2026-05-17",
-  dateModified: "2026-05-17",
+  dateModified: "2026-12-02",
 };
 
 const faqStructuredData = {
@@ -39,27 +39,27 @@ const faqStructuredData = {
     {
       "@type": "Question",
       name: "インソールで膝の痛みは軽減できますか？",
-      acceptedAnswer: { "@type": "Answer", text: "足のアライメント異常（過回内や過回外）が原因で膝に過度な負担がかかっている場合、インソールによるアーチサポートと歩行姿勢の改善で膝痛を軽減できる可能性があります。ただし半月板損傷や靭帯損傷などの器質的な疾患がある場合は、まず医療機関での治療が必要です。" },
+      acceptedAnswer: { "@type": "Answer", text: "インソールで膝痛が治ると言い切れる根拠は、当サイトでは確認できていません。当サイトで紹介している3商品の公式サイトには、膝の痛みが改善する・膝への負担が減るといった効果の記載はありません（2026年12月1日確認）。半月板損傷や靭帯損傷などがある場合もあるため、痛みが続くときは整形外科を受診してください。" },
     },
     {
       "@type": "Question",
-      name: "膝痛に効くインソールの選び方は？",
-      acceptedAnswer: { "@type": "Answer", text: "膝痛改善には、内側縦アーチのサポートが充実し、かかとの安定性が高いインソールを選ぶことをおすすめします。膝が内側に入る（ニーイン）タイプの方は、内側アーチを高めに支えるモデルが効果的です。O脚気味の方は外側のサポートも重要です。衝撃吸収素材がかかとに配置されていることも重要なポイントです。" },
+      name: "膝痛がある人はインソールをどう選べばいい？",
+      acceptedAnswer: { "@type": "Answer", text: "まずは普段履く靴に入るサイズと形かを確認してください。膝痛への効果で選べるほどの公開データは、紹介している3商品の公式サイトにはありません。アーチの支え方やかかとの形は商品ごとに違うので、公式の説明で確認してください。" },
     },
     {
       "@type": "Question",
-      name: "膝痛がある場合、インソールはどのくらいの期間使えば効果を感じますか？",
-      acceptedAnswer: { "@type": "Answer", text: "個人差がありますが、2〜6週間程度で変化を実感される方が多く見られます。最初の1週間は新しい荷重パターンに身体が適応する期間で、一時的に膝周りに軽い張りを感じることもあります。3ヶ月以上使用しても改善が見られない場合は、整形外科の受診をおすすめします。" },
+      name: "膝痛がある場合、インソールはどのくらいで効果が出ますか？",
+      acceptedAnswer: { "@type": "Answer", text: "改善までの期間を示した公式データは、紹介している3商品にはありません（2026年12月1日確認）。期間の目安は書かずにおきます。痛みが続く場合は整形外科を受診してください。" },
     },
     {
       "@type": "Question",
       name: "ランニング中の膝痛にインソールは有効ですか？",
-      acceptedAnswer: { "@type": "Answer", text: "ランニング中の膝痛、特に膝蓋骨周辺の痛み（ランナーズニー）にインソールは有効です。ランニング時は体重の2〜3倍の衝撃が膝にかかるため、インソールの衝撃吸収機能と足のアライメント矯正効果が膝への負担を大幅に軽減します。" },
+      acceptedAnswer: { "@type": "Answer", text: "ランニング中の膝痛にインソールが有効だと示す公式データは、紹介している3商品にはありません。3商品はいずれもランニング専用の製品ではありません。痛みがある状態で走り続けず、医療機関に相談してください。" },
     },
     {
       "@type": "Question",
       name: "変形性膝関節症にもインソールは使えますか？",
-      acceptedAnswer: { "@type": "Answer", text: "変形性膝関節症の初期〜中期段階では、インソールによる荷重分散が症状の軽減に役立つ場合があります。ただし必ず主治医に相談のうえ使用してください。外側ウェッジインソールなど特殊な形状が処方されることもあるため、自己判断での選択は避けてください。" },
+      acceptedAnswer: { "@type": "Answer", text: "変形性膝関節症では、医師が足底板（インソール）を処方することがあります。市販のインソールを使うかどうかは、必ず主治医に相談してください。紹介している3商品の公式サイトに、変形性膝関節症への効果の記載はありません。" },
     },
   ],
 };
@@ -85,16 +85,16 @@ export default function KneePainPage() {
 
       <section className="bg-gradient-to-b from-[#faf7f3] to-white pt-8 pb-12 md:pt-12 md:pb-16">
         <div className="max-w-4xl mx-auto px-4 text-center">
-          <p className="text-xs md:text-sm text-[#8a6a4f] font-semibold mb-3">インソール 膝痛 軽減</p>
+          <p className="text-xs md:text-sm text-[#8a6a4f] font-semibold mb-3">インソール 膝痛</p>
           <h1 className="text-xl md:text-3xl lg:text-4xl font-bold text-gray-900 leading-tight mb-4">
             インソールと<span className="text-[#8a6a4f]">膝痛</span>の関係
             <br className="md:hidden" />
-            歩行姿勢の改善で膝への負担を軽減
+            選び方と、公式情報で確かめられること
           </h1>
           <p className="text-sm md:text-base text-gray-600 max-w-2xl mx-auto leading-relaxed">
             膝の痛みは足元のアライメント異常が原因であることも。
             <br className="hidden md:block" />
-            インソールで足元を整え、膝への負担を根本から軽減する方法を解説します。
+            インソールの選び方と、紹介している3商品の公式情報で確かめられることを整理します。
           </p>
         </div>
       </section>
@@ -112,8 +112,8 @@ export default function KneePainPage() {
           <p className="text-sm font-bold text-gray-900 mb-3">この記事の内容</p>
           <ol className="space-y-1.5 text-sm text-gray-600">
             <li><a href="#cause" className="hover:text-[#8a6a4f] transition-colors">1. 膝痛と足のアライメントの関係</a></li>
-            <li><a href="#knee-types" className="hover:text-[#8a6a4f] transition-colors">2. インソールが効果的な膝痛のタイプ</a></li>
-            <li><a href="#how-insole-helps" className="hover:text-[#8a6a4f] transition-colors">3. インソールが膝痛を軽減する仕組み</a></li>
+            <li><a href="#knee-types" className="hover:text-[#8a6a4f] transition-colors">2. インソールを検討する人が多い膝痛のタイプ</a></li>
+            <li><a href="#how-insole-helps" className="hover:text-[#8a6a4f] transition-colors">3. インソールで膝痛が軽くなるか（公式情報で確かめられること）</a></li>
             <li><a href="#choose" className="hover:text-[#8a6a4f] transition-colors">4. 膝痛対策のインソール選び4つのポイント</a></li>
             <li><a href="#exercise" className="hover:text-[#8a6a4f] transition-colors">5. インソールと併用したい膝痛対策エクササイズ</a></li>
             <li><a href="#recommend" className="hover:text-[#8a6a4f] transition-colors">6. おすすめインソール3選</a></li>
@@ -143,7 +143,7 @@ export default function KneePainPage() {
 
           <h3 className="text-base md:text-lg font-bold text-gray-900 mb-3">O脚・X脚と膝への荷重偏り</h3>
           <p className="text-sm md:text-base text-gray-700 leading-relaxed mb-4">
-            O脚の場合は膝の内側に、X脚の場合は膝の外側に荷重が集中します。この荷重の偏りが長年続くと、特定の関節面の軟骨が摩耗し、変形性膝関節症へと進行するリスクがあります。足元のアライメントを整えることで、膝への荷重分布を均等化し、軟骨の偏摩耗を予防できます。
+            O脚の場合は膝の内側に、X脚の場合は膝の外側に荷重が集中します。この荷重の偏りが長年続くと、特定の関節面の軟骨が摩耗し、変形性膝関節症へと進行するリスクがあります。
           </p>
 
           <h3 className="text-base md:text-lg font-bold text-gray-900 mb-3">衝撃吸収不足による軟骨ダメージ</h3>
@@ -154,34 +154,34 @@ export default function KneePainPage() {
           <div className="bg-amber-50 border border-amber-200 rounded-lg p-4">
             <p className="text-sm text-gray-700 leading-relaxed">
               <span className="font-bold text-amber-700">ポイント：</span>
-              膝は足と腰の間に位置する「中継地点」であり、上下両方の影響を受けます。足元の問題を改善することが、膝痛の根本的な解決につながるケースが多く見られます。
+              膝は足と腰の間に位置する「中継地点」であり、上下両方の影響を受けます。膝の痛みの原因は人によって違います。インソールだけで解決できるとは限らないので、痛みが続くときは整形外科で原因を確認してください。
             </p>
           </div>
         </section>
 
         <section id="knee-types" className="mb-14">
-          <h2 className="text-lg md:text-2xl font-bold text-gray-900 border-l-4 border-[#8a6a4f] pl-3 mb-6">インソールが効果的な膝痛のタイプ</h2>
+          <h2 className="text-lg md:text-2xl font-bold text-gray-900 border-l-4 border-[#8a6a4f] pl-3 mb-6">インソールを検討する人が多い膝痛のタイプ</h2>
 
           <p className="text-sm md:text-base text-gray-700 leading-relaxed mb-6">
-            以下のような膝痛には、インソールによる改善効果が特に期待できます。
+            インソールを検討する人が多いのは、次のような膝痛です。ただし、どのタイプでもインソールで膝痛が改善すると示した公式データは、紹介している3商品にはありません。
           </p>
 
           <div className="space-y-4 mb-6">
             <div className="bg-white border border-gray-200 rounded-lg p-4">
               <h3 className="text-sm md:text-base font-bold text-gray-900 mb-2">膝蓋大腿関節症候群（ランナーズニー）</h3>
-              <p className="text-sm text-gray-700 leading-relaxed">膝のお皿周辺の痛みで、特に階段昇降や長時間の座位後に悪化します。足のアライメント矯正により膝蓋骨の軌道が正常化し、症状の改善が期待できます。</p>
+              <p className="text-sm text-gray-700 leading-relaxed">膝のお皿周辺の痛みで、特に階段昇降や長時間の座位後に悪化します。</p>
             </div>
             <div className="bg-white border border-gray-200 rounded-lg p-4">
               <h3 className="text-sm md:text-base font-bold text-gray-900 mb-2">腸脛靭帯炎（ランナーズニー外側型）</h3>
-              <p className="text-sm text-gray-700 leading-relaxed">膝の外側に痛みが出るタイプです。O脚や過回外（アンダープロネーション）が原因であることが多く、足のアライメントを正しく整えることで腸脛靭帯への摩擦を軽減できます。</p>
+              <p className="text-sm text-gray-700 leading-relaxed">膝の外側に痛みが出るタイプです。O脚や過回外（アンダープロネーション）が関係していることがあります。</p>
             </div>
             <div className="bg-white border border-gray-200 rounded-lg p-4">
               <h3 className="text-sm md:text-base font-bold text-gray-900 mb-2">鵞足炎</h3>
-              <p className="text-sm text-gray-700 leading-relaxed">膝の内側下方に痛みが出る症状です。過回内やニーインにより、鵞足（膝内側の腱が集まる部分）に過度なストレスがかかることで生じます。アーチサポートで過回内を防ぐことが有効です。</p>
+              <p className="text-sm text-gray-700 leading-relaxed">膝の内側下方に痛みが出る症状です。過回内やニーインにより、鵞足（膝内側の腱が集まる部分）に過度なストレスがかかることで生じます。</p>
             </div>
             <div className="bg-white border border-gray-200 rounded-lg p-4">
               <h3 className="text-sm md:text-base font-bold text-gray-900 mb-2">初期の変形性膝関節症</h3>
-              <p className="text-sm text-gray-700 leading-relaxed">膝の軟骨が少しずつ摩耗して痛みが出る症状です。初期段階であれば、インソールによる荷重分散で軟骨への負担を軽減し、進行を遅らせる効果が期待できます。医師と相談のうえ使用してください。</p>
+              <p className="text-sm text-gray-700 leading-relaxed">膝の軟骨が少しずつ摩耗して痛みが出る症状です。医師が足底板（インソール）を処方することもあるため、市販品を使う前に主治医に相談してください。</p>
             </div>
           </div>
 
@@ -194,25 +194,13 @@ export default function KneePainPage() {
         </section>
 
         <section id="how-insole-helps" className="mb-14">
-          <h2 className="text-lg md:text-2xl font-bold text-gray-900 border-l-4 border-[#8a6a4f] pl-3 mb-6">インソールが膝痛を軽減する仕組み</h2>
+          <h2 className="text-lg md:text-2xl font-bold text-gray-900 border-l-4 border-[#8a6a4f] pl-3 mb-6">インソールで膝痛が軽くなるか（公式情報で確かめられること）</h2>
 
-          <p className="text-sm md:text-base text-gray-700 leading-relaxed mb-6">
-            インソールは以下の3つのメカニズムで膝への負担を軽減します。
-          </p>
-
-          <h3 className="text-base md:text-lg font-bold text-gray-900 mb-3">アライメント矯正による力の最適化</h3>
           <p className="text-sm md:text-base text-gray-700 leading-relaxed mb-4">
-            アーチサポートにより足首の過回内を防止し、脛骨の内旋を抑制します。これにより膝関節が正しい軸で動くようになり、関節面全体で均等に荷重を分散できます。膝蓋骨のトラッキングも改善され、お皿の裏側の異常摩擦が軽減されます。
+            アーチを支える・かかとを安定させる・衝撃をやわらげるといった説明は、インソール全般でよく使われます。ただし、それが膝痛の改善につながることを示すデータは、当サイトで紹介している3商品の公式サイトには掲載されていません（2026年12月1日確認）。
           </p>
-
-          <h3 className="text-base md:text-lg font-bold text-gray-900 mb-3">衝撃吸収による軟骨保護</h3>
-          <p className="text-sm md:text-base text-gray-700 leading-relaxed mb-4">
-            かかと部分に配置された衝撃吸収素材が、着地時のピーク荷重を20〜30%程度軽減します。この衝撃吸収効果により、膝の軟骨や半月板にかかるストレスが大幅に減少し、関節の摩耗を防ぎます。特に硬い路面での歩行やランニング時に効果を発揮します。
-          </p>
-
-          <h3 className="text-base md:text-lg font-bold text-gray-900 mb-3">歩行パターンの最適化</h3>
           <p className="text-sm md:text-base text-gray-700 leading-relaxed mb-6">
-            足元が安定することで、かかと着地からつま先離地までの重心移動がスムーズになります。不自然な代償動作（膝を突っ張る、足を引きずるなど）がなくなることで、膝関節への不均等な負荷が解消されます。正しい歩行パターンが習慣化することで、長期的な膝の健康維持につながります。
+            衝撃をどれだけ減らすかといった数値も、3商品の公式には記載がありません。当サイトでは数値の目安は書かずにおきます。
           </p>
         </section>
 
@@ -225,29 +213,29 @@ export default function KneePainPage() {
                 <span className="flex-shrink-0 w-8 h-8 bg-[#8a6a4f] text-white rounded-full flex items-center justify-center text-sm font-bold">1</span>
                 <h3 className="text-base md:text-lg font-bold text-gray-900">内側縦アーチのサポート力</h3>
               </div>
-              <p className="text-sm md:text-base text-gray-700 leading-relaxed">膝痛の多くは過回内が原因であるため、内側縦アーチを適切な高さで支えるインソールが効果的です。ただし高すぎるアーチサポートは逆に足裏に痛みを生じさせるため、自分の足のアーチ高に合ったものを選ぶことが重要です。</p>
+              <p className="text-sm md:text-base text-gray-700 leading-relaxed">足裏には内側縦アーチ・外側縦アーチ・横アーチの3つのアーチがあります。どのアーチを支える形かは商品ごとに違うので、公式の説明で確認してください。アーチの支えが合わないと足裏が痛むこともあるため、違和感があれば使用を中止してください。</p>
             </div>
             <div className="bg-white border border-gray-200 rounded-xl p-5 md:p-6 shadow-sm">
               <div className="flex items-center gap-3 mb-3">
                 <span className="flex-shrink-0 w-8 h-8 bg-[#8a6a4f] text-white rounded-full flex items-center justify-center text-sm font-bold">2</span>
                 <h3 className="text-base md:text-lg font-bold text-gray-900">かかとの安定性（ヒールカップ）</h3>
               </div>
-              <p className="text-sm md:text-base text-gray-700 leading-relaxed">深めのヒールカップがかかとを包み込むことで、着地時の左右のブレを抑制します。かかとが安定することで、膝への捻じれストレスが大幅に軽減されます。フラットなインソールではこの効果が得られないため、ヒールカップの有無は必ずご確認ください。</p>
+              <p className="text-sm md:text-base text-gray-700 leading-relaxed">かかとを包み込む形（ヒールカップ）があるかどうかは、商品ごとに違います。膝への効果を示した公式データはないため、形は公式の説明で確認してください。</p>
             </div>
             <div className="bg-white border border-gray-200 rounded-xl p-5 md:p-6 shadow-sm">
               <div className="flex items-center gap-3 mb-3">
                 <span className="flex-shrink-0 w-8 h-8 bg-[#8a6a4f] text-white rounded-full flex items-center justify-center text-sm font-bold">3</span>
                 <h3 className="text-base md:text-lg font-bold text-gray-900">衝撃吸収素材の品質</h3>
               </div>
-              <p className="text-sm md:text-base text-gray-700 leading-relaxed">かかとと前足部に高品質な衝撃吸収素材（EVA、ジェル、高密度フォーム等）が配置されているものを選ぶことをおすすめします。安価なインソールは薄い素材しか使われていないため、十分な衝撃吸収効果が得られません。膝痛が目的であれば、かかと部分の衝撃吸収を特に重視してください。</p>
+              <p className="text-sm md:text-base text-gray-700 leading-relaxed">素材（EVA、ジェル、フォーム等）は商品ごとに違います。素材の記載がない商品もあるので、公式の説明で確認してください。</p>
             </div>
             <div className="bg-white border border-gray-200 rounded-xl p-5 md:p-6 shadow-sm">
               <div className="flex items-center gap-3 mb-3">
                 <span className="flex-shrink-0 w-8 h-8 bg-[#8a6a4f] text-white rounded-full flex items-center justify-center text-sm font-bold">4</span>
-                <h3 className="text-base md:text-lg font-bold text-gray-900">耐久性と形状保持力</h3>
+                <h3 className="text-base md:text-lg font-bold text-gray-900">交換の目安</h3>
               </div>
               <p className="text-sm md:text-base text-gray-700 leading-relaxed">
-                膝痛対策は長期間の使用が前提となるため、素材の耐久性は重要です。TPU系のアーチサポートは長期間にわたって形状を維持するため、継続的な効果が期待できます。
+                交換の目安は商品ごとに違い、公式に記載がない商品もあります。
                 <Link href="/articles/lifespan/" className="text-[#8a6a4f] hover:underline">インソールの寿命と交換時期</Link>
                 も参考にしてください。
               </p>
@@ -259,13 +247,13 @@ export default function KneePainPage() {
           <h2 className="text-lg md:text-2xl font-bold text-gray-900 border-l-4 border-[#8a6a4f] pl-3 mb-6">インソールと併用したい膝痛対策エクササイズ</h2>
 
           <p className="text-sm md:text-base text-gray-700 leading-relaxed mb-6">
-            インソールの効果を最大化するために、膝周りの筋力強化とストレッチを併用してください。
+            膝周りの筋力強化やストレッチも、あわせて検討してください。痛みがある場合は、行う前に医療機関に相談してください。
           </p>
 
           <div className="space-y-4">
             <div className="bg-white border border-gray-200 rounded-lg p-4">
               <h3 className="text-sm md:text-base font-bold text-gray-900 mb-2">大腿四頭筋の強化（座位での膝伸展）</h3>
-              <p className="text-sm text-gray-700 leading-relaxed">椅子に座った状態で膝をゆっくり伸ばし、5秒間キープして戻します。大腿四頭筋を鍛えることで膝関節の安定性が向上し、インソールとの相乗効果で膝への負担がさらに軽減されます。片足10回を3セット、毎日行ってください。</p>
+              <p className="text-sm text-gray-700 leading-relaxed">椅子に座った状態で膝をゆっくり伸ばし、5秒間キープして戻します。片足10回を3セット、毎日行ってください。</p>
             </div>
             <div className="bg-white border border-gray-200 rounded-lg p-4">
               <h3 className="text-sm md:text-base font-bold text-gray-900 mb-2">ハムストリングスのストレッチ</h3>
@@ -273,11 +261,11 @@ export default function KneePainPage() {
             </div>
             <div className="bg-white border border-gray-200 rounded-lg p-4">
               <h3 className="text-sm md:text-base font-bold text-gray-900 mb-2">臀筋（お尻）の強化</h3>
-              <p className="text-sm text-gray-700 leading-relaxed">臀筋が弱いと歩行時に骨盤が落ち込み、膝が内側に入りやすくなります。横向きに寝て上側の脚を上げるヒップアブダクションや、ブリッジエクササイズで臀筋を鍛えてください。膝のアライメント安定に直結するトレーニングです。</p>
+              <p className="text-sm text-gray-700 leading-relaxed">臀筋が弱いと歩行時に骨盤が落ち込み、膝が内側に入りやすくなります。横向きに寝て上側の脚を上げるヒップアブダクションや、ブリッジエクササイズで臀筋を鍛えてください。</p>
             </div>
             <div className="bg-white border border-gray-200 rounded-lg p-4">
               <h3 className="text-sm md:text-base font-bold text-gray-900 mb-2">ふくらはぎのストレッチ</h3>
-              <p className="text-sm text-gray-700 leading-relaxed">ふくらはぎが硬いと足首の背屈可動域が制限され、歩行時に膝で代償する動きが生じます。壁に手をついてふくらはぎを伸ばすストレッチを30秒キープ、左右3セットずつ行ってください。足首の柔軟性改善は膝痛予防の基本です。</p>
+              <p className="text-sm text-gray-700 leading-relaxed">ふくらはぎが硬いと足首の背屈可動域が制限され、歩行時に膝で代償する動きが生じます。壁に手をついてふくらはぎを伸ばすストレッチを30秒キープ、左右3セットずつ行ってください。</p>
             </div>
           </div>
         </section>
@@ -285,47 +273,45 @@ export default function KneePainPage() {
         <section id="recommend" className="mb-14">
           <h2 className="text-lg md:text-2xl font-bold text-gray-900 border-l-4 border-[#8a6a4f] pl-3 mb-6">おすすめインソール3選</h2>
 
-          <p className="text-sm md:text-base text-gray-700 leading-relaxed mb-6">膝痛軽減に適した機能を備えたインソールを紹介します。</p>
+          <p className="text-sm md:text-base text-gray-700 leading-relaxed mb-6">当サイトで紹介しているインソール3商品の、公式サイトで確認できる特徴をまとめます。3商品の公式サイトには、膝の痛みが改善する・膝への負担が減るといった効果の記載はありません（2026年12月1日確認）。</p>
 
           <div className="bg-white border-2 border-[#8a6a4f] rounded-xl p-5 md:p-6 mb-6 shadow-sm relative">
-            <span className="absolute -top-3 left-4 bg-[#8a6a4f] text-white text-xs font-bold px-3 py-1 rounded-full">膝への負担軽減に</span>
+            <span className="absolute -top-3 left-4 bg-[#8a6a4f] text-white text-xs font-bold px-3 py-1 rounded-full">特許構造</span>
             <h3 className="text-base md:text-xl font-bold text-gray-900 mt-2 mb-3">ピットソール（Pitsole）</h3>
             <p className="text-sm md:text-base text-gray-700 leading-relaxed mb-3">
-              世界特許の3点サポート構造が足のアライメントを正しく整え、膝への不均等な荷重を解消します。内側縦アーチ、外側縦アーチ、横アーチの3点を適切に支えることで、膝関節が正しい軸で動くようサポート。歩行時の膝へのストレスを根本から軽減します。
+              足裏の立方骨（キュボイド）を支える構造に、BMZ社の特許（特許第4733957号ほか・販売元の株式会社セレスの公式ニュースリリース 2022年4月）が使われています。特許は構造についてのもので、膝痛への効果を示すものではありません。販売実績は累計200万足（2025年4月時点・販売元の公式リリース）です。
             </p>
             <ul className="text-sm text-gray-700 space-y-1 mb-4">
-              <li className="flex items-start gap-2"><span className="text-[#8a6a4f] font-bold mt-0.5">+</span><span>3点サポートで足のアライメントを正しく矯正</span></li>
-              <li className="flex items-start gap-2"><span className="text-[#8a6a4f] font-bold mt-0.5">+</span><span>膝関節への不均等荷重を解消</span></li>
-              <li className="flex items-start gap-2"><span className="text-[#8a6a4f] font-bold mt-0.5">+</span><span>TPU系素材で長期間のアーチサポート機能を維持</span></li>
+              <li className="flex items-start gap-2"><span className="text-[#8a6a4f] font-bold mt-0.5">+</span><span>BMZ社の特許構造（特許番号は販売元の公式リリースで確認）</span></li>
+              <li className="flex items-start gap-2"><span className="text-[#8a6a4f] font-bold mt-0.5">+</span><span>サイズはXS〜Lの4サイズ（公式ショップ）</span></li>
+              <li className="flex items-start gap-2"><span className="text-[#8a6a4f] font-bold mt-0.5">+</span><span>楽天市場の公式店ではセット販売あり</span></li>
             </ul>
             <Link href="/pitsole/" className="inline-block text-sm font-bold text-[#8a6a4f] hover:underline">ピットソールの詳細レビューを見る &rarr;</Link>
           </div>
 
           <div className="bg-white border-2 border-gray-200 rounded-xl p-5 md:p-6 mb-6 shadow-sm relative">
-            <span className="absolute -top-3 left-4 bg-gray-700 text-white text-xs font-bold px-3 py-1 rounded-full">歩行姿勢から改善</span>
+            <span className="absolute -top-3 left-4 bg-gray-700 text-white text-xs font-bold px-3 py-1 rounded-full">2サイズ展開</span>
             <h3 className="text-base md:text-xl font-bold text-gray-900 mt-2 mb-3">ランウェイキュアソール（RUNWAY CURE SOLE）</h3>
             <p className="text-sm md:text-base text-gray-700 leading-relaxed mb-3">
-              歩行姿勢の改善に特化した設計で、膝が内側に入るニーインを防止します。骨盤周りの筋肉を正しく使えるようサポートし、股関節から膝にかけてのアライメントを最適化。
+              メーカーのFLORe（フローレ）が販売するインソールです。公式サイトには膝への効果を示すデータは掲載されていません。サイズはM・Lの2つです。
             </p>
             <ul className="text-sm text-gray-700 space-y-1 mb-4">
-              <li className="flex items-start gap-2"><span className="text-[#8a6a4f] font-bold mt-0.5">+</span><span>歩行姿勢改善でニーインを防止</span></li>
-              <li className="flex items-start gap-2"><span className="text-[#8a6a4f] font-bold mt-0.5">+</span><span>骨盤〜膝のアライメントを最適化</span></li>
-              <li className="flex items-start gap-2"><span className="text-[#8a6a4f] font-bold mt-0.5">+</span><span>3点アーチサポート設計で足裏を支える</span></li>
+                            <li className="flex items-start gap-2"><span className="text-[#8a6a4f] font-bold mt-0.5">+</span><span>メーカーの公式店はFLORe公式ショップ楽天市場店</span></li>
+              <li className="flex items-start gap-2"><span className="text-[#8a6a4f] font-bold mt-0.5">+</span><span>M（22.5〜23.5cm）・L（24.0〜25.0cm）の2サイズ展開</span></li>
             </ul>
             <Link href="/runway-cure-sole/" className="inline-block text-sm font-bold text-[#8a6a4f] hover:underline">ランウェイキュアソールの詳細レビューを見る &rarr;</Link>
           </div>
 
           <div className="bg-white border-2 border-gray-200 rounded-xl p-5 md:p-6 mb-6 shadow-sm relative">
-            <span className="absolute -top-3 left-4 bg-gray-700 text-white text-xs font-bold px-3 py-1 rounded-full">重心改善で膝を守る</span>
+            <span className="absolute -top-3 left-4 bg-gray-700 text-white text-xs font-bold px-3 py-1 rounded-full">監修者あり</span>
             <h3 className="text-base md:text-xl font-bold text-gray-900 mt-2 mb-3">スリムアップインソール（Slim Up Insole）</h3>
             <p className="text-sm md:text-base text-gray-700 leading-relaxed mb-3">
-              美容整体師監修のもと設計された正しい重心移動を促すインソールです。膝に過度な負担がかからないよう、かかとから母趾球へのスムーズな重心移動をサポートします。歩行時の膝へのストレスを軽減しながら、ダイエット効果も期待できます。
+              公式通販（一番星）の商品説明に「美容整体師『井上剛志監修』」と記載があります。監修の具体的な内容や、膝への効果を示すデータは公式に案内がありません。公式通販の価格は1足6,980円（税込）です。
             </p>
             <ul className="text-sm text-gray-700 space-y-1 mb-4">
-              <li className="flex items-start gap-2"><span className="text-[#8a6a4f] font-bold mt-0.5">+</span><span>正しい重心移動で膝への負担を最小化</span></li>
-              <li className="flex items-start gap-2"><span className="text-[#8a6a4f] font-bold mt-0.5">+</span><span>美容整体師監修の科学的設計</span></li>
-              <li className="flex items-start gap-2"><span className="text-[#8a6a4f] font-bold mt-0.5">+</span><span>膝痛軽減とダイエット効果を両立</span></li>
-            </ul>
+              <li className="flex items-start gap-2"><span className="text-[#8a6a4f] font-bold mt-0.5">+</span><span>美容整体師 井上剛志氏の監修（公式通販の記載）</span></li>
+              <li className="flex items-start gap-2"><span className="text-[#8a6a4f] font-bold mt-0.5">+</span><span>公式通販の価格は1足6,980円（税込）</span></li>
+                          </ul>
             <Link href="/slim-up-insole/" className="inline-block text-sm font-bold text-[#8a6a4f] hover:underline">スリムアップインソールの詳細レビューを見る &rarr;</Link>
           </div>
 
@@ -343,23 +329,23 @@ export default function KneePainPage() {
           <div className="space-y-4">
             <details className="group bg-white border border-gray-200 rounded-lg">
               <summary className="cursor-pointer p-4 text-sm md:text-base font-bold text-gray-900 flex items-center justify-between">インソールで膝の痛みは軽減できますか？<span className="ml-2 text-gray-400 group-open:rotate-180 transition-transform">&#9662;</span></summary>
-              <div className="px-4 pb-4 text-sm text-gray-700 leading-relaxed">足のアライメント異常が原因で膝に過度な負担がかかっている場合、インソールによる改善が期待できます。ただし半月板損傷や靭帯損傷などの器質的な疾患がある場合は、まず医療機関での治療が必要です。</div>
+              <div className="px-4 pb-4 text-sm text-gray-700 leading-relaxed">インソールで膝痛が治ると言い切れる根拠は、当サイトでは確認できていません。当サイトで紹介している3商品の公式サイトには、膝の痛みが改善する・膝への負担が減るといった効果の記載はありません（2026年12月1日確認）。半月板損傷や靭帯損傷などがある場合もあるため、痛みが続くときは整形外科を受診してください。</div>
             </details>
             <details className="group bg-white border border-gray-200 rounded-lg">
-              <summary className="cursor-pointer p-4 text-sm md:text-base font-bold text-gray-900 flex items-center justify-between">膝痛に効くインソールの選び方は？<span className="ml-2 text-gray-400 group-open:rotate-180 transition-transform">&#9662;</span></summary>
-              <div className="px-4 pb-4 text-sm text-gray-700 leading-relaxed">内側縦アーチのサポートが充実し、かかとの安定性が高いインソールを選ぶことをおすすめします。膝が内側に入るタイプの方は内側アーチを高めに支えるモデルが効果的です。衝撃吸収素材がかかとに配置されていることも重要です。</div>
+              <summary className="cursor-pointer p-4 text-sm md:text-base font-bold text-gray-900 flex items-center justify-between">膝痛がある人はインソールをどう選べばいい？<span className="ml-2 text-gray-400 group-open:rotate-180 transition-transform">&#9662;</span></summary>
+              <div className="px-4 pb-4 text-sm text-gray-700 leading-relaxed">まずは普段履く靴に入るサイズと形かを確認してください。膝痛への効果で選べるほどの公開データは、紹介している3商品の公式サイトにはありません。アーチの支え方やかかとの形は商品ごとに違うので、公式の説明で確認してください。</div>
             </details>
             <details className="group bg-white border border-gray-200 rounded-lg">
-              <summary className="cursor-pointer p-4 text-sm md:text-base font-bold text-gray-900 flex items-center justify-between">膝痛がある場合、インソールはどのくらいの期間使えば効果を感じますか？<span className="ml-2 text-gray-400 group-open:rotate-180 transition-transform">&#9662;</span></summary>
-              <div className="px-4 pb-4 text-sm text-gray-700 leading-relaxed">2〜6週間程度で変化を実感される方が多く見られます。最初の1週間は適応期間として軽い張りを感じることもあります。3ヶ月以上使用しても改善が見られない場合は整形外科の受診をおすすめします。</div>
+              <summary className="cursor-pointer p-4 text-sm md:text-base font-bold text-gray-900 flex items-center justify-between">膝痛がある場合、インソールはどのくらいで効果が出ますか？<span className="ml-2 text-gray-400 group-open:rotate-180 transition-transform">&#9662;</span></summary>
+              <div className="px-4 pb-4 text-sm text-gray-700 leading-relaxed">改善までの期間を示した公式データは、紹介している3商品にはありません（2026年12月1日確認）。期間の目安は書かずにおきます。痛みが続く場合は整形外科を受診してください。</div>
             </details>
             <details className="group bg-white border border-gray-200 rounded-lg">
               <summary className="cursor-pointer p-4 text-sm md:text-base font-bold text-gray-900 flex items-center justify-between">ランニング中の膝痛にインソールは有効ですか？<span className="ml-2 text-gray-400 group-open:rotate-180 transition-transform">&#9662;</span></summary>
-              <div className="px-4 pb-4 text-sm text-gray-700 leading-relaxed">ランニング中の膝痛、特にランナーズニーにインソールは有効です。体重の2〜3倍の衝撃が膝にかかるランニング時に、衝撃吸収機能とアライメント矯正効果が膝への負担を大幅に軽減します。</div>
+              <div className="px-4 pb-4 text-sm text-gray-700 leading-relaxed">ランニング中の膝痛にインソールが有効だと示す公式データは、紹介している3商品にはありません。3商品はいずれもランニング専用の製品ではありません。痛みがある状態で走り続けず、医療機関に相談してください。</div>
             </details>
             <details className="group bg-white border border-gray-200 rounded-lg">
               <summary className="cursor-pointer p-4 text-sm md:text-base font-bold text-gray-900 flex items-center justify-between">変形性膝関節症にもインソールは使えますか？<span className="ml-2 text-gray-400 group-open:rotate-180 transition-transform">&#9662;</span></summary>
-              <div className="px-4 pb-4 text-sm text-gray-700 leading-relaxed">初期〜中期段階では、インソールによる荷重分散が症状の軽減に役立つ場合があります。ただし必ず主治医に相談のうえ使用してください。外側ウェッジインソールなど特殊な形状が処方されることもあります。</div>
+              <div className="px-4 pb-4 text-sm text-gray-700 leading-relaxed">変形性膝関節症では、医師が足底板（インソール）を処方することがあります。市販のインソールを使うかどうかは、必ず主治医に相談してください。紹介している3商品の公式サイトに、変形性膝関節症への効果の記載はありません。</div>
             </details>
           </div>
         </section>
@@ -368,19 +354,19 @@ export default function KneePainPage() {
           <h2 className="text-lg md:text-2xl font-bold text-gray-900 border-l-4 border-[#8a6a4f] pl-3 mb-6">まとめ</h2>
 
           <p className="text-sm md:text-base text-gray-700 leading-relaxed mb-4">
-            膝痛の多くは足のアライメント異常（過回内、ニーイン）や衝撃吸収不足が根本原因です。インソールで足元のアライメントを正しく整え、衝撃を吸収することで、膝への負担を大幅に軽減できます。
+            膝の痛みには、足のアライメント（過回内やニーイン）が関係していることがあります。ただし、インソールで膝痛が改善すると示した公式データは、当サイトで紹介している3商品にはありません（2026年12月1日確認）。
           </p>
 
           <p className="text-sm md:text-base text-gray-700 leading-relaxed mb-4">
-            大腿四頭筋や臀筋の強化、ストレッチとの併用で効果はさらに高まります。膝の痛みを感じたら早めにインソールを導入し、進行を予防することが重要です。
+            インソールは普段履く靴に合うサイズと形で選び、痛みが続くときは整形外科を受診してください。
           </p>
 
           <div className="bg-gray-50 border border-gray-200 rounded-xl p-5 md:p-6 mb-6">
-            <p className="text-sm font-bold text-gray-900 mb-3">膝痛対策におすすめのインソール</p>
+            <p className="text-sm font-bold text-gray-900 mb-3">当サイトで紹介しているインソール</p>
             <ul className="text-sm text-gray-700 space-y-2">
-              <li><Link href="/pitsole/" className="text-[#8a6a4f] font-bold hover:underline">ピットソール</Link>：3点サポートでアライメントを矯正。膝への不均等荷重を解消。</li>
-              <li><Link href="/runway-cure-sole/" className="text-[#8a6a4f] font-bold hover:underline">ランウェイキュアソール</Link>：歩行姿勢改善でニーインを防止。</li>
-              <li><Link href="/slim-up-insole/" className="text-[#8a6a4f] font-bold hover:underline">スリムアップインソール</Link>：正しい重心移動で膝への負担を最小化。</li>
+              <li><Link href="/pitsole/" className="text-[#8a6a4f] font-bold hover:underline">ピットソール</Link>：BMZ社の特許構造（販売元の公式リリース）・XS〜Lの4サイズ。</li>
+              <li><Link href="/runway-cure-sole/" className="text-[#8a6a4f] font-bold hover:underline">ランウェイキュアソール</Link>：FLORe（フローレ）のインソール・M／Lの2サイズ。</li>
+              <li><Link href="/slim-up-insole/" className="text-[#8a6a4f] font-bold hover:underline">スリムアップインソール</Link>：美容整体師 井上剛志氏の監修（公式通販の記載）・1足6,980円（税込）。</li>
             </ul>
           </div>
 
