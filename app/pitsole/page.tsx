@@ -135,6 +135,11 @@ const REVIEW_SOURCES = {
     url: "https://review.rakuten.co.jp/item/1/409507_10000010/1.1/",
     refDate: "2026年10月14日参照",
   },
+  cosme: {
+    name: "@cosme（アットコスメ）BACCHUS / Pitsole の商品ページ",
+    url: "https://www.cosme.net/products/10231734/",
+    refDate: "2026年12月4日参照",
+  },
 };
 
 const badReviewTrends = [
@@ -165,6 +170,11 @@ const goodReviewTrends = [
     title: "楽天公式店のレビューは比較的高評価",
     text: "楽天市場の公式店（BACCHUS ONLINE SHOP）では、2足SETが総合3.98（451件）、3足+1足セットが総合4.11（679件）と、ダイエットカフェより高めの評価です（いずれも2026年10月14日参照）。姿勢面の変化や立ち仕事での使用感に触れるレビューが見られます。",
     source: REVIEW_SOURCES.rakuten3set,
+  },
+  {
+    title: "@cosmeのクチコミ評価は7点満点中5.4（118件）",
+    text: "化粧品・美容のクチコミサイト@cosmeでは、ピットソールのクチコミ評価が7点満点中5.4、クチコミ件数が118件と表示されています（2026年12月4日参照）。楽天・ダイエットカフェとは満点の基準が違うため、数字を横に並べて比べることはできません。",
+    source: REVIEW_SOURCES.cosme,
   },
 ];
 
@@ -522,6 +532,12 @@ export default function PitsolePage() {
                   &#9679;
                 </span>
                 楽天公式店のレビュー評価は総合3.98〜4.11と比較的高め（2026年10月14日参照）
+              </li>
+              <li className="flex items-start gap-2">
+                <span className="text-[#8a6a4f] mt-0.5 shrink-0">
+                  &#9679;
+                </span>
+                @cosmeのクチコミ評価は7点満点中5.4（118件・2026年12月4日参照）
               </li>
               <li className="flex items-start gap-2">
                 <span className="text-[#8a6a4f] mt-0.5 shrink-0">
