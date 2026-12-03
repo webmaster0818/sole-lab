@@ -710,7 +710,7 @@ export default function PelvisCorrectionPage() {
           <h2 className="text-xl font-bold text-gray-900 mb-6">関連記事</h2>
           <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
             <Link href="/articles/posture-correction/" className="block p-4 border border-[#e8ded6] rounded-xl hover:bg-[#faf7f3] transition-colors">
-              <p className="text-sm font-semibold text-gray-900">猫背を改善するインソールの選び方【姿勢矯正ガイド】</p>
+              <p className="text-sm font-semibold text-gray-900">猫背が気になる人のインソールの選び方</p>
             </Link>
             <Link href="/articles/leg-slimming/" className="block p-4 border border-[#e8ded6] rounded-xl hover:bg-[#faf7f3] transition-colors">
               <p className="text-sm font-semibold text-gray-900">脚痩せしたい人のインソール選びガイド</p>

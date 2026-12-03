@@ -6,9 +6,9 @@ import MedicalDisclaimer from "../../components/MedicalDisclaimer";
 
 export const metadata: Metadata = {
   title:
-    "猫背を改善するインソールの選び方【姿勢矯正ガイド】",
+    "猫背が気になる人のインソールの選び方【公式で確かめられる範囲】",
   description:
-    "猫背の原因は足元にあるかも？姿勢矯正インソールの仕組み・選び方・おすすめ3選を解説。猫背改善に効果的なインソールの特徴から、日常でできる姿勢改善方法まで網羅したガイド。",
+    "猫背と足元の関係、姿勢を意識したいときのインソールの選び方、取り扱う3商品の公式仕様を整理。インソールで猫背が治ると示す公開データは確認できていない点も明記したガイド。",
   alternates: {
     canonical: "https://sole-laboratory.com/articles/posture-correction/",
   },
@@ -18,9 +18,9 @@ const structuredData = {
   "@context": "https://schema.org",
   "@type": "Article", image: "https://sole-laboratory.com/og-image.png",
   headline:
-    "猫背を改善するインソールの選び方【姿勢矯正ガイド】",
+    "猫背が気になる人のインソールの選び方【公式で確かめられる範囲】",
   description:
-    "猫背の原因と足元の関係を解説し、姿勢矯正インソールの選び方・おすすめ商品を紹介。猫背改善の総合ガイド。",
+    "猫背と足元の関係、インソールの選び方、取り扱う3商品の公式仕様を整理したガイド。",
   author: { "@type": "Organization", name: "ソールラボ 編集部", url: "https://sole-laboratory.com/about/" },
   publisher: {
     "@type": "Organization",
@@ -28,7 +28,7 @@ const structuredData = {
     url: "https://sole-laboratory.com",
   },
   datePublished: "2026-04-08",
-  dateModified: "2026-04-08",
+  dateModified: "2026-12-03",
 };
 
 const faqStructuredData = {
@@ -40,7 +40,7 @@ const faqStructuredData = {
       name: "インソールだけで猫背は治りますか？",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "インソール単体で完全に猫背を治すことは難しいですが、足元のバランスを整えることで正しい姿勢を取りやすくなります。ストレッチや筋トレと併用することで、より高い改善効果が期待できます。",
+        text: "インソールで猫背が治ることを示す公開データは、当サイトが取り扱う3商品の公式サイトでは確認できません。姿勢を整える手段としては、医療機関・専門家への相談やストレッチ・筋力づくりが中心で、インソールは足元の補助として考えてください。",
       },
     },
     {
@@ -48,7 +48,7 @@ const faqStructuredData = {
       name: "姿勢矯正インソールはどのくらいで効果を感じますか？",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "個人差がありますが、歩行時の姿勢変化は1〜2週間で実感する方が多く見られます。猫背の改善を感じるには2〜3ヶ月の継続使用が目安です。毎日の使用と意識的な姿勢改善の組み合わせが重要です。",
+        text: "猫背の改善が感じられるまでの期間について、当サイトが取り扱う3商品の公式サイトに記載はありません。なお、ピットソールの公式の臨床試験は「週5日以上・3か月」装着した被験者39名を対象にした脚部骨格筋と体重の結果で、姿勢や猫背の結果ではありません。",
       },
     },
     {
@@ -56,7 +56,7 @@ const faqStructuredData = {
       name: "猫背改善インソールはどんな靴に使えますか？",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "スニーカー、ウォーキングシューズ、ビジネスシューズなど、インソールが取り外せるタイプの靴であれば使用可能です。パンプスやヒールは靴内のスペースが限られるため、薄型タイプを選ぶか、スニーカーでの使用がおすすめです。",
+        text: "スニーカー、ウォーキングシューズ、ビジネスシューズなど、インソールが取り外せるタイプの靴であれば使用可能です。対応する靴の種類は商品ごとに異なるため、購入前に各公式サイトの案内をご確認ください。",
       },
     },
     {
@@ -64,7 +64,7 @@ const faqStructuredData = {
       name: "整体と姿勢矯正インソールはどちらが効果的ですか？",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "アプローチが異なるため、併用が最も効果的です。整体は筋肉のこわばりや骨格のズレを直接調整し、インソールは日常生活で正しい姿勢をキープする役割を果たします。整体で整えた状態をインソールで維持するイメージです。",
+        text: "整体とインソールの効果を比べた公開データは確認できていないため、どちらが効果的かは当サイトでは判断できません。姿勢の悩みが続く場合は、整形外科など医療機関への相談をおすすめします。",
       },
     },
     {
@@ -72,7 +72,7 @@ const faqStructuredData = {
       name: "子どもの猫背にもインソールは効果がありますか？",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "成長期の子どもにも姿勢矯正インソールは有効です。ただし、子どもの足は成長途中のため、サイズの合ったものを選び、定期的にサイズを見直すことが大切です。ピットソールはXSサイズ（21cm〜）から対応しています。",
+        text: "子どもの猫背に対するインソールの効果を示す公開データは確認できていません。子どもの足は成長途中のため、使う場合はサイズの合ったものを選び、定期的にサイズを見直してください。ピットソールの公式サイズはXS（21.0〜22.5cm）からです。",
       },
     },
   ],
@@ -102,14 +102,14 @@ export default function PostureCorrectionPage() {
             姿勢矯正ガイド
           </p>
           <h1 className="text-xl md:text-3xl lg:text-4xl font-bold text-gray-900 leading-tight mb-4">
-            猫背を改善する
+            猫背が気になる人の
             <br className="md:hidden" />
             <span className="text-[#8a6a4f]">インソール</span>の選び方
           </h1>
           <p className="text-sm md:text-base text-gray-600 max-w-2xl mx-auto leading-relaxed">
             「姿勢が悪い」と言われ続けていませんか？
             <br className="hidden md:block" />
-            実は猫背の原因は足元にあるかもしれません。姿勢矯正インソールの仕組みから選び方、おすすめ商品まで解説します。
+            猫背と足元の関係、インソールの選び方、当サイトが取り扱う3商品の公式仕様を整理します。
           </p>
         </div>
       </section>
@@ -145,7 +145,7 @@ export default function PostureCorrectionPage() {
             </li>
             <li>
               <a href="#mechanism" className="hover:text-[#8a6a4f] transition-colors">
-                2. インソールで姿勢が改善する仕組み
+                2. インソールと姿勢の関係
               </a>
             </li>
             <li>
@@ -184,7 +184,7 @@ export default function PostureCorrectionPage() {
         </h2>
 
         <p className="text-sm md:text-base text-gray-700 leading-relaxed mb-4">
-          猫背は見た目の問題だけでなく、肩こり・腰痛・頭痛など多くの不調の原因となります。厚生労働省の調査によると、日本人の約7割が姿勢の悪さを自覚しているというデータもあります。「姿勢を正そう」と意識しても、すぐに元に戻ってしまう経験はありませんか？それは意志の問題ではなく、<strong>身体の土台である足元のバランスが崩れている</strong>ことが根本原因かもしれません。
+          猫背は見た目の問題だけでなく、肩こり・腰痛・頭痛など多くの不調の原因となります。「姿勢を正そう」と意識しても、すぐに元に戻ってしまう経験はありませんか？姿勢には筋力・生活習慣・足元など複数の要因が関わります。
         </p>
 
         <div className="bg-[#faf7f3] border border-[#e8ded6] rounded-xl p-5 md:p-6 mb-6">
@@ -213,7 +213,7 @@ export default function PostureCorrectionPage() {
           人間の身体は「足元 → 膝 → 骨盤 → 背骨 → 頭」と下から上に積み上げる構造になっています。建物の基礎が傾いていれば上の階も歪むように、<strong>足裏のアーチが崩れると身体全体のアライメント（配列）が乱れます</strong>。
         </p>
         <p className="text-sm md:text-base text-gray-700 leading-relaxed mb-4">
-          特に扁平足の方は、足裏のアーチが低下することで膝が内側に入り（ニーイン）、骨盤が前傾または後傾し、その代償として背中が丸まりやすくなります。つまり、猫背を根本的に改善するには、足元からアプローチすることが非常に重要なのです。
+          特に扁平足の方は、足裏のアーチが低下することで膝が内側に入り（ニーイン）、骨盤が前傾または後傾し、その代償として背中が丸まりやすくなります。足元は姿勢に関わる要因の1つですが、猫背の原因が足元だけとは限りません。
         </p>
 
         <div className="bg-amber-50 border border-amber-200 rounded-xl p-5 mb-4">
@@ -224,18 +224,18 @@ export default function PostureCorrectionPage() {
         </div>
 
         <p className="text-sm md:text-base text-gray-700 leading-relaxed">
-          また、猫背は年齢とともに進行する傾向があります。筋力の低下や骨密度の減少により、一度崩れた姿勢がさらに悪化していくためです。だからこそ、早い段階で足元からの姿勢矯正に取り組むことが重要です。インソールを使った姿勢改善は、日常の靴を履くだけで始められるため、習慣化しやすい方法として注目されています。
+          また、猫背は年齢とともに進行する傾向があります。筋力の低下や骨密度の減少により、一度崩れた姿勢がさらに悪化していくためです。気になる症状がある場合は、早めに医療機関に相談してください。
         </p>
       </section>
 
       {/* インソールで姿勢が改善する仕組み */}
       <section id="mechanism" className="max-w-4xl mx-auto px-4 mb-16">
         <h2 className="text-lg md:text-2xl font-bold text-gray-900 mb-6 pb-2 border-b-2 border-[#8a6a4f]">
-          インソールで姿勢が改善する仕組み
+          インソールと姿勢の関係（公式で確かめられる範囲）
         </h2>
 
         <p className="text-sm md:text-base text-gray-700 leading-relaxed mb-6">
-          姿勢矯正インソールは、足裏のアーチを適切にサポートすることで、身体全体の姿勢を下から整える仕組みです。具体的には次の3つのメカニズムで猫背の改善をサポートします。
+          姿勢をうたうインソールの多くは、足裏のアーチを支える構造を持っています。ただし、インソールで猫背が改善することを示す公開データは、当サイトが取り扱う3商品の公式サイトでは確認できません。各商品の公式の説明は次のとおりです。
         </p>
 
         <div className="grid gap-4 md:grid-cols-3 mb-6">
@@ -243,44 +243,44 @@ export default function PostureCorrectionPage() {
             <div className="w-10 h-10 bg-[#f3ece4] rounded-lg flex items-center justify-center mb-3">
               <span className="text-[#8a6a4f] font-bold text-lg">1</span>
             </div>
-            <h3 className="font-bold text-gray-900 text-sm mb-2">足裏アーチの補整</h3>
+            <h3 className="font-bold text-gray-900 text-sm mb-2">ピットソール</h3>
             <p className="text-xs md:text-sm text-gray-600 leading-relaxed">
-              縦アーチ（土踏まず）と横アーチを同時にサポートし、足裏の正しいアーチ形状を再構築。これにより重心が安定し、身体が自然と真っすぐ立てるようになります。
+              BMZ社の足裏アーチサポート構造の特許（株式会社セレスの公式ニュースリリース 2022年4月）を採用。特許は構造について認められたもので、効果を保証するものではありません。
             </p>
           </div>
           <div className="bg-white border border-gray-200 rounded-xl p-5 shadow-sm">
             <div className="w-10 h-10 bg-[#f3ece4] rounded-lg flex items-center justify-center mb-3">
               <span className="text-[#8a6a4f] font-bold text-lg">2</span>
             </div>
-            <h3 className="font-bold text-gray-900 text-sm mb-2">骨盤の位置を正す</h3>
+            <h3 className="font-bold text-gray-900 text-sm mb-2">ランウェイキュアソール</h3>
             <p className="text-xs md:text-sm text-gray-600 leading-relaxed">
-              足裏のバランスが整うと、膝・股関節の位置関係が改善され、骨盤が正しいニュートラルポジションに戻ります。骨盤が安定すると、その上の背骨も自然なS字カーブを描きやすくなります。
+              公式（FLORe）は「足元から身体バランスを整える機能性インソール」と案内しています。猫背への効果の記載はありません。
             </p>
           </div>
           <div className="bg-white border border-gray-200 rounded-xl p-5 shadow-sm">
             <div className="w-10 h-10 bg-[#f3ece4] rounded-lg flex items-center justify-center mb-3">
               <span className="text-[#8a6a4f] font-bold text-lg">3</span>
             </div>
-            <h3 className="font-bold text-gray-900 text-sm mb-2">体幹筋肉の活性化</h3>
+            <h3 className="font-bold text-gray-900 text-sm mb-2">スリムアップインソール</h3>
             <p className="text-xs md:text-sm text-gray-600 leading-relaxed">
-              正しい足裏バランスで立つことで、普段使われていなかったインナーマッスル（深層筋）が活性化。体幹が安定し、意識しなくても正しい姿勢を維持しやすくなります。
+              公式通販（一番星）は美容整体師「井上剛志監修」と案内しています。監修の具体的な内容や、猫背への効果の記載はありません。
             </p>
           </div>
         </div>
 
         <p className="text-sm md:text-base text-gray-700 leading-relaxed mb-6">
-          一般的なクッションインソールとの違いも押さえておいてください。100円ショップなどで手に入るクッションインソールは、衝撃吸収が主な目的です。柔らかい素材で足裏の疲れを軽減しますが、アーチを支える構造がないため姿勢矯正効果はほとんどありません。一方、姿勢矯正をうたうインソールは足裏のアーチを「支える」構造を持つものが多く、選ぶときはその構造が公式に説明されているかを確認してください。
+          一般的なクッションインソールとの違いも押さえておいてください。100円ショップなどで手に入るクッションインソールは、衝撃吸収が主な目的です。アーチを支える構造を持たないものが多いため、目的が違います。一方、姿勢矯正をうたうインソールは足裏のアーチを「支える」構造を持つものが多く、選ぶときはその構造が公式に説明されているかを確認してください。
         </p>
 
         <div className="bg-amber-50 border border-amber-200 rounded-xl p-5 mb-6">
           <p className="text-sm font-bold text-gray-900 mb-2">ポイント</p>
           <p className="text-sm text-gray-700 leading-relaxed">
-            姿勢矯正インソールの効果は「矯正器具で無理に姿勢を固定する」のではなく、<strong>「足元から身体本来のバランスを取り戻す」</strong>というアプローチです。そのため、筋肉や関節に無理な負荷がかからず、日常生活で自然に姿勢を改善できるのが大きなメリットです。
+            インソールは医療機器ではなく、猫背を治療するものではありません。姿勢の悩みや痛みが続く場合は、整形外科など医療機関に相談してください。
           </p>
         </div>
 
         <p className="text-sm md:text-base text-gray-700 leading-relaxed">
-          なお、使い始めは足裏に違和感を覚えることがあります。これは今まで使われていなかった筋肉が活性化している証拠です。最初の1週間は1日2〜3時間から始め、徐々に使用時間を延ばしていくのがおすすめです。2〜3週間で足が慣れてくると、インソールなしでは歩きにくいと感じるほど、正しい姿勢が身体に定着していきます。
+          なお、使い始めに足裏に違和感や痛みが出た場合は、無理をせず使用を中止し、各公式サイトの案内をご確認ください。
         </p>
       </section>
 
@@ -291,10 +291,10 @@ export default function PostureCorrectionPage() {
         </h2>
 
         <p className="text-sm md:text-base text-gray-700 leading-relaxed mb-4">
-          猫背改善のためのインソールを選ぶ際は、以下の5つのポイントをチェックしてください。安価な「クッション性だけ」のインソールでは姿勢矯正効果は期待できません。
+          猫背改善のためのインソールを選ぶ際は、以下の5つのポイントをチェックしてください。
         </p>
         <p className="text-sm md:text-base text-gray-700 leading-relaxed mb-6">
-          インソールは大きく分けて「オーダーメイド型」と「既製品型」の2種類があります。オーダーメイドは足型を採取して個人に合わせて作製するため高い効果が期待できますが、価格は3〜5万円と高額です。一方、既製品型は価格を抑えつつ多くの方に合うよう設計されています。まずは既製品で試してみて、より高い効果を求める場合にオーダーメイドを検討するのがおすすめです。
+          インソールは大きく分けて「オーダーメイド型」と「既製品型」の2種類があります。オーダーメイドは足型を採取して個人に合わせて作製します。既製品型は多くの方に合うようサイズ別に作られています。足に痛みや変形がある場合は、医療機関で相談のうえ選んでください。
         </p>
 
         <div className="space-y-4 mb-6">
@@ -303,7 +303,7 @@ export default function PostureCorrectionPage() {
               <span className="text-[#8a6a4f] mr-2">1</span>アーチサポート構造があるか
             </h3>
             <p className="text-sm text-gray-700 leading-relaxed">
-              最も重要なポイントです。縦アーチ（内側・外側）と横アーチの3つをしっかり支える構造があるインソールを選ぶことをおすすめします。特に内側縦アーチ（土踏まず）のサポートは猫背改善に直結します。特許技術を持つ商品は、この部分の設計に科学的な裏付けがあります。
+              アーチを支える構造があるか、その構造が公式に説明されているかを確認してください。特許は構造について認められたもので、効果を保証するものではありません。
             </p>
           </div>
           <div className="border border-gray-200 rounded-xl p-5">
@@ -311,7 +311,7 @@ export default function PostureCorrectionPage() {
               <span className="text-[#8a6a4f] mr-2">2</span>かかと周りの安定性
             </h3>
             <p className="text-sm text-gray-700 leading-relaxed">
-              かかとが安定しないと、いくらアーチをサポートしても効果が半減します。ヒールカップ（かかとを包み込む形状）がしっかりしているものを選ぶと、足全体の安定性が高まり姿勢改善効果がアップします。
+              ヒールカップ（かかとを包み込む形状）の有無は商品ごとに異なります。公式の形状の説明を確認してください。
             </p>
           </div>
           <div className="border border-gray-200 rounded-xl p-5">
@@ -319,7 +319,7 @@ export default function PostureCorrectionPage() {
               <span className="text-[#8a6a4f] mr-2">3</span>サイズ展開の豊富さ
             </h3>
             <p className="text-sm text-gray-700 leading-relaxed">
-              姿勢矯正インソールは足にフィットして初めて効果を発揮します。自分の足のサイズに合った商品を選ぶことが大切です。サイズ展開が豊富な商品ほど、自分の足に合ったものを見つけやすくなります。
+              自分の足のサイズに合った商品を選ぶことが大切です。サイズ展開が豊富な商品ほど、自分の足に合ったものを見つけやすくなります。
             </p>
           </div>
           <div className="border border-gray-200 rounded-xl p-5">
@@ -327,7 +327,7 @@ export default function PostureCorrectionPage() {
               <span className="text-[#8a6a4f] mr-2">4</span>素材と耐久性
             </h3>
             <p className="text-sm text-gray-700 leading-relaxed">
-              猫背改善には継続使用が不可欠です。すぐにヘタる素材では長期的な効果が得られません。高反発素材や特殊な樹脂素材を使用したインソールは、長期間にわたってアーチサポート力を維持できます。通気性も快適な使用継続のために重要です。
+              素材と交換の目安は商品ごとに異なります（ピットソール公式ショップの案内は3〜6か月。ランウェイ・スリムアップは公式に記載なし）。
             </p>
           </div>
           <div className="border border-gray-200 rounded-xl p-5">
@@ -335,7 +335,7 @@ export default function PostureCorrectionPage() {
               <span className="text-[#8a6a4f] mr-2">5</span>エビデンスと実績
             </h3>
             <p className="text-sm text-gray-700 leading-relaxed">
-              特許技術の有無や専門家の監修など、確認できる裏付けがある商品を選ぶことをおすすめします。「姿勢矯正」を謳うインソールは多いですが、根拠のあるものとそうでないものでは効果に大きな差があります。
+              特許技術の有無や専門家の監修など、確認できる裏付けがある商品を選ぶことをおすすめします。「姿勢矯正」をうたうインソールは多いため、何が公式に確認できるかを見てください。
             </p>
           </div>
         </div>
@@ -348,7 +348,7 @@ export default function PostureCorrectionPage() {
         </h2>
 
         <p className="text-sm md:text-base text-gray-700 leading-relaxed mb-4">
-          当サイトで取り扱っているダイエットインソール3商品は、いずれも足裏アーチをサポートし姿勢改善効果が期待できます。猫背改善の観点から、それぞれの特徴を解説します。
+          当サイトで取り扱っているダイエットインソール3商品について、公式で確認できる仕様を整理します。
         </p>
         <p className="text-sm md:text-base text-gray-700 leading-relaxed mb-6">
           なお、ここで紹介するインソールは「ダイエットインソール」として販売されていますが、足裏のアーチを支える設計です。姿勢を意識するきっかけにはなりますが、猫背の改善効果を示す公開データは確認できていません。
@@ -357,7 +357,7 @@ export default function PostureCorrectionPage() {
         {/* ピットソール */}
         <div className="border-2 border-[#8a6a4f] rounded-xl p-5 md:p-6 mb-6 relative">
           <span className="absolute -top-3 left-4 bg-[#8a6a4f] text-white text-xs font-bold px-3 py-1 rounded-full">
-            姿勢矯正おすすめ No.1
+            特許表記あり
           </span>
           <h3 className="font-bold text-gray-900 text-base md:text-lg mt-2 mb-3">
             ピットソール（Pitsole）
@@ -365,12 +365,12 @@ export default function PostureCorrectionPage() {
           <div className="grid md:grid-cols-2 gap-4 mb-4">
             <div>
               <p className="text-sm text-gray-700 leading-relaxed mb-3">
-                BMZ社の<strong>世界特許技術</strong>を搭載した高機能インソール。足裏の立方骨（キュボイド）を的確にサポートすることで、骨格レベルから姿勢を矯正します。累計200万足（2025年4月時点）の販売実績が効果の証明です。
+                BMZ社の足裏アーチサポート構造の特許（株式会社セレスの公式ニュースリリース 2022年4月）を採用したインソールです。累計200万足（2025年4月時点）の販売実績は株式会社セレスの公式リリースによるもので、効果を示すものではありません。
               </p>
               <ul className="space-y-1 text-sm text-gray-600">
-                <li>-- 世界特許取得のアーチサポート技術</li>
+                <li>-- 特許（BMZ社）の足裏アーチサポート構造</li>
                 <li>-- サイズ展開：XS〜L（21.0〜27.5cm）</li>
-                <li>-- 3点アーチサポートで立ち方・歩き方を安定させる設計</li>
+                <li>-- 3点アーチサポートの設計</li>
               </ul>
             </div>
             <div className="bg-gray-50 rounded-lg p-4">
@@ -404,19 +404,18 @@ export default function PostureCorrectionPage() {
           <div className="grid md:grid-cols-2 gap-4 mb-4">
             <div>
               <p className="text-sm text-gray-700 leading-relaxed mb-3">
-                <strong>3点アーチサポート</strong>で足裏全体のバランスを整える設計。美姿勢にフォーカスした商品コンセプトで、猫背改善と美しい立ち姿を目指す方に人気です。特に女性向けの設計が特徴的です。
+                <strong>3点アーチサポート</strong>の設計。公式（FLORe）は「足元から身体バランスを整える機能性インソール」と案内しています。
               </p>
               <ul className="space-y-1 text-sm text-gray-600">
                 <li>-- 3点アーチサポート構造</li>
-                <li>-- サイズ展開：M・L（22.5〜25cm）</li>
-                <li>-- 美姿勢サポートに特化</li>
-              </ul>
+                <li>-- サイズ展開：M（22.5〜23.5cm）・L（24.0〜25.0cm）</li>
+                              </ul>
             </div>
             <div className="bg-gray-50 rounded-lg p-4">
               <p className="text-xs text-gray-500 mb-1">特許技術</p>
               <p className="text-sm font-medium text-gray-900 mb-2">なし（独自設計）</p>
               <p className="text-xs text-gray-500 mb-1">価格（税込）</p>
-              <p className="text-sm font-medium text-gray-900">1足あたり 4,950円〜</p>
+              <p className="text-sm font-medium text-gray-900">1足6,980円（FLORe公式ショップ楽天市場店・2026年11月10日確認）</p>
             </div>
           </div>
           <div className="flex flex-wrap gap-3">
@@ -443,13 +442,12 @@ export default function PostureCorrectionPage() {
           <div className="grid md:grid-cols-2 gap-4 mb-4">
             <div>
               <p className="text-sm text-gray-700 leading-relaxed mb-3">
-                <strong>美容整体師監修</strong>の姿勢改善インソール。整体の知見を活かした設計で、足裏から骨盤・背骨のラインを整えます。専門家監修という信頼性の高さが魅力です。
+                公式通販（一番星）は美容整体師「<strong>井上剛志監修</strong>」と案内しています。監修の具体的な内容や姿勢への効果の記載はありません。
               </p>
               <ul className="space-y-1 text-sm text-gray-600">
                 <li>-- 美容整体師監修の設計</li>
                 <li>-- S（23.0〜24.5cm）/M（25.0〜26.5cm）の2サイズ展開</li>
-                <li>-- 骨盤矯正アプローチ</li>
-              </ul>
+                              </ul>
             </div>
             <div className="bg-gray-50 rounded-lg p-4">
               <p className="text-xs text-gray-500 mb-1">特許技術</p>
@@ -494,10 +492,10 @@ export default function PostureCorrectionPage() {
         </h2>
 
         <p className="text-sm md:text-base text-gray-700 leading-relaxed mb-4">
-          インソールによる足元からのアプローチに加えて、以下の方法を組み合わせることで猫背改善の効果をさらに高められます。
+          インソール以外に、日常で取り入れやすい方法を紹介します。痛みがある場合や症状が続く場合は、医療機関に相談してください。
         </p>
         <p className="text-sm md:text-base text-gray-700 leading-relaxed mb-6">
-          猫背は長年の生活習慣で身体に染みついたクセです。インソールで足元の土台を整えつつ、筋力・柔軟性・環境の3方面からアプローチすることで、より早く・より確実に姿勢を改善できます。以下の方法から、取り入れやすいものから始めてみてください。
+          猫背は長年の生活習慣で身体に染みついたクセです。以下の方法から、取り入れやすいものから始めてみてください。
         </p>
 
         <div className="space-y-4">
@@ -506,7 +504,7 @@ export default function PostureCorrectionPage() {
               胸椎ストレッチ
             </h3>
             <p className="text-sm text-gray-700 leading-relaxed">
-              猫背で固まった胸椎（背中の中間部分）の柔軟性を取り戻すストレッチです。フォームローラーを背中の下に置いて仰向けになり、胸を反らす動きを10回ほど繰り返してください。毎日1〜2分で効果が出始めます。デスクワークの合間にも、椅子の背もたれを使った簡易ストレッチが有効です。
+              猫背で固まった胸椎（背中の中間部分）の柔軟性を取り戻すストレッチです。フォームローラーを背中の下に置いて仰向けになり、胸を反らす動きを10回ほど繰り返してください。デスクワークの合間にも、椅子の背もたれを使った簡易ストレッチが有効です。
             </p>
           </div>
           <div className="bg-white border border-gray-200 rounded-xl p-5">
@@ -514,7 +512,7 @@ export default function PostureCorrectionPage() {
               体幹トレーニング
             </h3>
             <p className="text-sm text-gray-700 leading-relaxed">
-              正しい姿勢を維持するための筋力をつけてください。プランク（30秒〜1分）やデッドバグ（左右10回ずつ）は、猫背改善に特に効果的なエクササイズです。インナーマッスルが強化されると、インソールとの相乗効果で姿勢の改善スピードが上がります。
+              正しい姿勢を維持するための筋力をつけてください。プランク（30秒〜1分）やデッドバグ（左右10回ずつ）など、体幹を使う運動があります。無理のない範囲で行ってください。
             </p>
           </div>
           <div className="bg-white border border-gray-200 rounded-xl p-5">
@@ -530,7 +528,7 @@ export default function PostureCorrectionPage() {
               正しい歩き方の意識
             </h3>
             <p className="text-sm text-gray-700 leading-relaxed">
-              インソールを入れた靴で歩く際は、かかとから着地し、足の指で地面を蹴り出す意識を持ってください。目線はやや前方を見て、胸を軽く張ると自然と姿勢が良くなります。インソールが正しい歩行をサポートしてくれるので、意識と道具の両面からアプローチできます。
+              インソールを入れた靴で歩く際は、かかとから着地し、足の指で地面を蹴り出す意識を持ってください。目線はやや前方を見て、胸を軽く張ると自然と姿勢が良くなります。
             </p>
           </div>
           <div className="bg-white border border-gray-200 rounded-xl p-5">
@@ -538,7 +536,7 @@ export default function PostureCorrectionPage() {
               整体・カイロプラクティック
             </h3>
             <p className="text-sm text-gray-700 leading-relaxed">
-              猫背が長期間定着している場合は、専門家による施術も有効です。筋膜リリースや骨格調整で身体のバランスを整えた上で、インソールで正しい姿勢を維持するという組み合わせが最も効果的です。月1〜2回の通院と日常のインソール使用で、効率的に猫背を改善できます。
+              猫背が長期間続いている場合や痛みを伴う場合は、まず整形外科など医療機関に相談してください。
             </p>
           </div>
         </div>
@@ -556,7 +554,7 @@ export default function PostureCorrectionPage() {
               Q. インソールだけで猫背は治りますか？
             </h3>
             <p className="text-sm text-gray-700 leading-relaxed">
-              A. インソール単体で完全に猫背を治すことは難しいですが、足元のバランスを整えることで正しい姿勢を取りやすくなります。ストレッチや筋トレと併用することで、より高い改善効果が期待できます。インソールは「姿勢改善の土台づくり」と考えるのがよいでしょう。日常的に履く靴に入れるだけなので、意識せずとも継続できるのが最大の強みです。
+              A. インソールで猫背が治ることを示す公開データは、当サイトが取り扱う3商品の公式サイトでは確認できません。姿勢を整える手段としては、医療機関・専門家への相談やストレッチ・筋力づくりが中心で、インソールは足元の補助として考えてください。
             </p>
           </div>
           <div className="border border-gray-200 rounded-xl p-5">
@@ -564,7 +562,7 @@ export default function PostureCorrectionPage() {
               Q. 姿勢矯正インソールはどのくらいで効果を感じますか？
             </h3>
             <p className="text-sm text-gray-700 leading-relaxed">
-              A. 個人差がありますが、歩行時の姿勢変化は1〜2週間で実感する方が多く見られます。猫背の改善を実感するには2〜3ヶ月の継続使用が目安です。最初は足裏に軽い違和感を覚えることもありますが、これは正しいアーチが形成されている証拠です。毎日の使用と意識的な姿勢改善の組み合わせが重要です。
+              A. 猫背の改善が感じられるまでの期間について、当サイトが取り扱う3商品の公式サイトに記載はありません。なお、ピットソールの公式の臨床試験は「週5日以上・3か月」装着した被験者39名を対象にした脚部骨格筋と体重の結果で、姿勢や猫背の結果ではありません。
             </p>
           </div>
           <div className="border border-gray-200 rounded-xl p-5">
@@ -572,7 +570,7 @@ export default function PostureCorrectionPage() {
               Q. 猫背改善インソールはどんな靴に使えますか？
             </h3>
             <p className="text-sm text-gray-700 leading-relaxed">
-              A. スニーカー、ウォーキングシューズ、ビジネスシューズなど、インソールが取り外せるタイプの靴であれば使用可能です。パンプスやヒールは靴内のスペースが限られるため、薄型タイプを選ぶか、スニーカーでの使用がおすすめです。
+              A. スニーカー、ウォーキングシューズ、ビジネスシューズなど、インソールが取り外せるタイプの靴であれば使用可能です。対応する靴の種類は商品ごとに異なるため、購入前に各公式サイトの案内をご確認ください。
             </p>
           </div>
           <div className="border border-gray-200 rounded-xl p-5">
@@ -580,7 +578,7 @@ export default function PostureCorrectionPage() {
               Q. 整体と姿勢矯正インソールはどちらが効果的ですか？
             </h3>
             <p className="text-sm text-gray-700 leading-relaxed">
-              A. アプローチが異なるため、併用が最も効果的です。整体は筋肉のこわばりや骨格のズレを直接調整し、インソールは日常生活で正しい姿勢をキープする役割を果たします。整体で整えた状態をインソールで維持するイメージです。
+              A. 整体とインソールの効果を比べた公開データは確認できていないため、どちらが効果的かは当サイトでは判断できません。姿勢の悩みが続く場合は、整形外科など医療機関への相談をおすすめします。
             </p>
           </div>
           <div className="border border-gray-200 rounded-xl p-5">
@@ -588,7 +586,7 @@ export default function PostureCorrectionPage() {
               Q. 子どもの猫背にもインソールは効果がありますか？
             </h3>
             <p className="text-sm text-gray-700 leading-relaxed">
-              A. 成長期の子どもにも姿勢矯正インソールは有効です。近年はタブレット学習やゲームの普及により、子どもの猫背が増加しています。ただし、子どもの足は成長途中のため、サイズの合ったものを選び、3〜6ヶ月ごとにサイズを見直すことが大切です。ピットソールはXSサイズ（21cm〜）から対応しているので、小学校高学年以上のお子さんにもお使いいただけます。
+              A. 子どもの猫背に対するインソールの効果を示す公開データは確認できていません。子どもの足は成長途中のため、使う場合はサイズの合ったものを選び、定期的にサイズを見直してください。ピットソールの公式サイズはXS（21.0〜22.5cm）からです。
             </p>
           </div>
         </div>
@@ -601,7 +599,7 @@ export default function PostureCorrectionPage() {
         </h2>
 
         <p className="text-sm md:text-base text-gray-700 leading-relaxed mb-4">
-          猫背の改善は、足元からのアプローチが非常に効果的です。この記事では、猫背と足元の関係から姿勢矯正インソールの仕組み、選び方、おすすめ商品までを詳しく解説してきました。姿勢矯正インソールは足裏アーチを補整し、骨盤の位置を正し、体幹筋肉を活性化させることで、身体全体の姿勢を下から整えてくれます。
+          この記事では、猫背と足元の関係、インソールの選び方、取り扱う3商品の公式仕様を整理しました。インソールで猫背が治ることを示す公開データは確認できていないため、足元の補助として考え、悩みが続く場合は医療機関に相談してください。
         </p>
 
         <div className="bg-[#faf7f3] border border-[#e8ded6] rounded-xl p-5 md:p-6 mb-6">
@@ -609,32 +607,28 @@ export default function PostureCorrectionPage() {
           <ul className="space-y-2 text-sm text-gray-700">
             <li className="flex items-start gap-2">
               <span className="text-[#8a6a4f] font-bold shrink-0">--</span>
-              <span>猫背の根本原因は足裏アーチの崩れにあることが多い</span>
+              <span>姿勢には筋力・生活習慣・足元など複数の要因が関わる</span>
             </li>
             <li className="flex items-start gap-2">
               <span className="text-[#8a6a4f] font-bold shrink-0">--</span>
-              <span>姿勢矯正インソールは足元から自然に姿勢を改善できる</span>
+              <span>インソールで猫背が治ることを示す公開データは確認できていない</span>
             </li>
             <li className="flex items-start gap-2">
               <span className="text-[#8a6a4f] font-bold shrink-0">--</span>
-              <span>選ぶ際はアーチサポート構造・かかとの安定性・エビデンスを重視</span>
+              <span>選ぶ際はアーチサポート構造・サイズ・公式に確認できる情報を見る</span>
             </li>
             <li className="flex items-start gap-2">
               <span className="text-[#8a6a4f] font-bold shrink-0">--</span>
-              <span>特許技術と実績で選ぶならピットソールがおすすめ</span>
+              <span>特許の表記があるのはピットソール（特許は構造についてで、効果の保証ではない）</span>
             </li>
             <li className="flex items-start gap-2">
               <span className="text-[#8a6a4f] font-bold shrink-0">--</span>
-              <span>ストレッチや筋トレとの併用で改善効果がさらにアップ</span>
+              <span>痛みや悩みが続く場合は医療機関に相談する</span>
             </li>
           </ul>
         </div>
-
-        <p className="text-sm md:text-base text-gray-700 leading-relaxed mb-4">
-          猫背は放置すると肩こりや腰痛が慢性化するだけでなく、見た目の印象にも大きく影響します。猫背の人は実年齢よりも5〜10歳老けて見えるという調査結果もあり、ビジネスシーンでもプライベートでも印象を左右する重要な要素です。
-        </p>
         <p className="text-sm md:text-base text-gray-700 leading-relaxed mb-6">
-          まずは足元から姿勢を見直してみませんか？インソールを取り入れた姿勢改善は、日常生活に無理なく組み込める方法です。今日から靴にインソールを入れるだけで、あなたの姿勢改善の第一歩が始まります。正しい姿勢で過ごす毎日は、見た目の変化だけでなく、肩こりや腰痛の軽減、呼吸の改善、さらには気分の向上まで、想像以上に多くのメリットをもたらしてくれるでしょう。
+          インソールを選ぶときは、公式で確認できる仕様・サイズ・価格を比べてから決めてください。
         </p>
 
         <div className="flex flex-col sm:flex-row gap-3 justify-center">
