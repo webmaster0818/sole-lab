@@ -713,7 +713,7 @@ export default function PelvisCorrectionPage() {
               <p className="text-sm font-semibold text-gray-900">猫背が気になる人のインソールの選び方</p>
             </Link>
             <Link href="/articles/leg-slimming/" className="block p-4 border border-[#e8ded6] rounded-xl hover:bg-[#faf7f3] transition-colors">
-              <p className="text-sm font-semibold text-gray-900">脚痩せしたい人のインソール選びガイド</p>
+              <p className="text-sm font-semibold text-gray-900">脚痩せが気になる人のインソールの選び方【公式で確かめられる範囲】</p>
             </Link>
             <Link href="/articles/flat-feet/" className="block p-4 border border-[#e8ded6] rounded-xl hover:bg-[#faf7f3] transition-colors">
               <p className="text-sm font-semibold text-gray-900">扁平足・浮き指にインソールは効果ある？おすすめ3選</p>

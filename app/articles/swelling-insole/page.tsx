@@ -632,7 +632,7 @@ export default function SwellingInsolePage() {
               className="block p-4 border border-[#e8ded6] rounded-xl hover:bg-[#faf7f3] transition-colors"
             >
               <p className="text-sm font-semibold text-gray-900">
-                脚痩せしたい人のインソール選びガイド
+                脚痩せが気になる人のインソールの選び方【公式で確かめられる範囲】
               </p>
             </Link>
             <Link

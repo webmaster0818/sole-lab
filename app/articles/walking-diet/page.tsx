@@ -540,7 +540,7 @@ export default function WalkingDietPage() {
               <p className="text-sm font-semibold text-gray-900">猫背が気になる人のインソールの選び方</p>
             </Link>
             <Link href="/articles/leg-slimming/" className="block p-4 border border-[#e8ded6] rounded-xl hover:bg-[#faf7f3] transition-colors">
-              <p className="text-sm font-semibold text-gray-900">脚痩せしたい人のインソール選びガイド</p>
+              <p className="text-sm font-semibold text-gray-900">脚痩せが気になる人のインソールの選び方【公式で確かめられる範囲】</p>
             </Link>
             <Link href="/articles/insole-truth/" className="block p-4 border border-[#e8ded6] rounded-xl hover:bg-[#faf7f3] transition-colors">
               <p className="text-sm font-semibold text-gray-900">ダイエットインソールは嘘？効果の科学的根拠を検証</p>

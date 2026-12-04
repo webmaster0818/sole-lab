@@ -4,9 +4,9 @@ import Link from "next/link";
 import Breadcrumb from "../../components/Breadcrumb";
 
 export const metadata: Metadata = {
-  title: "脚痩せしたい人のインソール選びガイド",
+  title: "脚痩せが気になる人のインソールの選び方【公式で確かめられる範囲】",
   description:
-    "脚痩せ・下半身痩せにインソールが効果的な理由を解説。脚が太くなる原因からインソールの選び方、おすすめ商品3選、脚痩せ習慣まで。正しい歩行姿勢で美脚を目指す方法をまとめました。",
+    "脚痩せ・下半身痩せとインソールの関係、選び方、取り扱う3商品の公式仕様を整理。インソールで脚が細くなると示す公開データは確認できていない点も明記したガイド。",
   keywords: [
     "脚痩せ インソール",
     "下半身痩せ インソール おすすめ",
@@ -22,9 +22,9 @@ export const metadata: Metadata = {
 const structuredData = {
   "@context": "https://schema.org",
   "@type": "Article", image: "https://sole-laboratory.com/og-image.png",
-  headline: "脚痩せしたい人のインソール選びガイド",
+  headline: "脚痩せが気になる人のインソールの選び方【公式で確かめられる範囲】",
   description:
-    "脚痩せ・下半身痩せにインソールが効果的な理由を解説。脚が太くなる原因からインソールの選び方、おすすめ商品3選、脚痩せ習慣まで。",
+    "脚痩せとインソールの関係、選び方、取り扱う3商品の公式仕様を整理したガイド。",
   author: { "@type": "Organization", name: "ソールラボ 編集部", url: "https://sole-laboratory.com/about/" },
   publisher: {
     "@type": "Organization",
@@ -32,7 +32,7 @@ const structuredData = {
     url: "https://sole-laboratory.com",
   },
   datePublished: "2026-04-08",
-  dateModified: "2026-04-08",
+  dateModified: "2026-12-04",
 };
 
 const faqStructuredData = {
@@ -44,15 +44,15 @@ const faqStructuredData = {
       name: "インソールだけで脚痩せできますか？",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "インソール単体で劇的に脚が細くなることは期待できません。ただし、歩行姿勢を整えることで下半身の筋肉バランスが改善され、むくみの軽減や脚のラインが整う効果が期待できます。食事管理やストレッチとの併用がおすすめです。",
+        text: "インソールで脚が細くなることを示す公開データは、当サイトが取り扱う3商品の公式サイトでは確認できません。脚痩せを目指す場合は、食事や運動など生活全体の見直しが中心で、インソールは足元の補助として考えてください。",
       },
     },
     {
       "@type": "Question",
-      name: "脚痩せインソールの効果はいつ頃から実感できますか？",
+      name: "脚痩せインソールの変化はいつ頃から感じられますか？",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "個人差がありますが、歩行時の姿勢変化は数日で感じられることが多く見られます。脚のラインやむくみの変化は2〜3ヶ月の継続使用で実感する方が多い傾向です。毎日の通勤や日常歩行で使い続けることが大切です。",
+        text: "脚のラインやむくみの変化が感じられるまでの期間について、当サイトが取り扱う3商品の公式サイトに記載はありません。期間を示す公開データも確認できていません。",
       },
     },
     {
@@ -60,7 +60,7 @@ const faqStructuredData = {
       name: "パンプスやヒールにも使えますか？",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "商品によってはパンプス対応のものもありますが、基本的にはスニーカーやウォーキングシューズなどインソールが取り外せる靴での使用が推奨されます。",
+        text: "対応する靴の種類は商品ごとに異なります。ランウェイキュアソール・スリムアップインソールの公式サイトには対応する靴の記載がないため、購入前に各公式サイトの案内をご確認ください。",
       },
     },
     {
@@ -68,15 +68,15 @@ const faqStructuredData = {
       name: "O脚やX脚でも使えますか？",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "はい、使用可能です。むしろO脚・X脚は脚が太く見える原因のひとつであり、足裏アーチをサポートするインソールで骨格アライメントを整えることで改善が期待できます。重度の場合は整形外科への相談も併せておすすめします。",
+        text: "O脚・X脚の方の使用を禁止する記載は、当サイトが取り扱う3商品の公式サイトにはありません。ただし、インソールでO脚・X脚が改善することを示す公開データは確認できていません。脚の形が気になる場合や痛みがある場合は、整形外科などの専門家にご相談ください。",
       },
     },
     {
       "@type": "Question",
-      name: "男性でも脚痩せインソールの効果はありますか？",
+      name: "男性でも脚痩せインソールは使えますか？",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "はい、男女問わず効果が期待できます。男性の場合も姿勢改善による下半身の筋肉バランス改善やむくみ軽減が見込めます。サイズ展開が豊富な商品を選べば問題なく使用できます。",
+        text: "男性の効果を示す公開データは確認できていません。使えるかどうかはサイズで決まります。ピットソールの公式サイズはXS（21.0〜22.5cm）〜L（26.5〜27.5cm）、ランウェイキュアソールはM（22.5〜23.5cm）・L（24.0〜25.0cm）の2サイズです。",
       },
     },
   ],
@@ -87,13 +87,13 @@ const recommendedProducts = [
     rank: 1,
     name: "ピットソール",
     description:
-      "世界特許取得のキュボイド理論に基づく骨格矯正インソール。足裏の立方骨を支えることで骨盤の位置を整え、下半身全体の筋肉バランスを改善します。脚痩せに直結する正しい歩行姿勢を根本からサポートするため、本格的に美脚を目指したい方に最適です。",
+      "BMZ社の足裏アーチサポート構造の特許（株式会社セレスの公式ニュースリリース 2022年4月）を採用したインソール。特許は構造についてのもので、脚痩せの効果を保証するものではありません。",
     points: [
-      "世界特許取得の独自構造",
+      "特許表記あり（BMZ社の構造）",
       "累計200万足突破（2025年4月時点）の実績",
-      "内もも・ヒップの筋肉を効率的に活性化",
+      "公式サイズ XS〜L（21.0〜27.5cm）",
     ],
-    price: "1,771円〜/月",
+    price: "1足6,578円（税込）〜",
     href: "/pitsole/",
     accent: "#8a6a4f",
   },
@@ -101,13 +101,13 @@ const recommendedProducts = [
     rank: 2,
     name: "ランウェイキュアソール",
     description:
-      "3つのアーチ（内側縦アーチ・外側縦アーチ・横アーチ）を同時にサポートする美姿勢インソール。日常的に歩く時間が長い方や、手軽に脚のラインを整えたい方におすすめです。",
+      "3点アーチサポートの設計。公式（FLORe）は「足元から身体バランスを整える機能性インソール」と案内しています。脚痩せの効果について公式の記載はありません。",
     points: [
-      "3つのアーチを同時サポート",
+      "3点アーチサポートの設計",
       "M・Lの2サイズ（22.5〜25.0cm）・女性向け",
-      "美しい歩行姿勢をサポート",
+      "FLORe公式ショップ楽天市場店で販売",
     ],
-    price: "1,650円〜/月",
+    price: "1足6,980円（税込）",
     href: "/runway-cure-sole/",
     accent: "#8a6a4f",
   },
@@ -115,13 +115,12 @@ const recommendedProducts = [
     rank: 3,
     name: "スリムアップインソール",
     description:
-      "手頃な価格で始められるダイエットインソール。シンプルな設計ながら足裏アーチをしっかりサポートし、正しい歩行を促します。初めてインソールを試す方や、まずはコストを抑えて脚痩せ効果を試したい方にぴったりのエントリーモデルです。",
+      "公式通販（一番星）は美容整体師「井上剛志監修」と案内しています。監修の具体的な内容や脚痩せへの効果の記載はありません。",
     points: [
-      "手頃な価格で始めやすい",
-      "シンプルで使いやすい設計",
-      "初めての方にもおすすめ",
-    ],
-    price: "1,100円〜/月",
+      "美容整体師監修（公式通販の表記）",
+      "公式通販は単品6,980円（セット販売の記載なし）",
+          ],
+    price: "1足6,980円（税込）",
     href: "/slim-up-insole/",
     accent: "#a67a56",
   },
@@ -131,27 +130,27 @@ const faqs = [
   {
     question: "インソールだけで脚痩せできますか？",
     answer:
-      "インソール単体で劇的に脚が細くなることは期待できません。ただし、歩行姿勢を整えることで下半身の筋肉バランスが改善され、むくみの軽減や脚のラインが整う効果が期待できます。食事管理やストレッチとの併用で、より効果を実感しやすくなります。",
+      "インソールで脚が細くなることを示す公開データは、当サイトが取り扱う3商品の公式サイトでは確認できません。脚痩せを目指す場合は、食事や運動など生活全体の見直しが中心で、インソールは足元の補助として考えてください。",
   },
   {
-    question: "脚痩せインソールの効果はいつ頃から実感できますか？",
+    question: "脚痩せインソールの変化はいつ頃から感じられますか？",
     answer:
-      "個人差がありますが、歩行時の姿勢変化は数日で感じられることが多く見られます。脚のラインやむくみの変化は2〜3ヶ月の継続使用で実感する方が多い傾向にあります。毎日の通勤や日常歩行で使い続けることが大切です。",
+      "脚のラインやむくみの変化が感じられるまでの期間について、当サイトが取り扱う3商品の公式サイトに記載はありません。期間を示す公開データも確認できていません。",
   },
   {
     question: "パンプスやヒールにも使えますか？",
     answer:
-      "商品によってはパンプス対応のものもありますが、基本的にはスニーカーやウォーキングシューズなどインソールが取り外せる靴での使用が推奨されます。",
+      "対応する靴の種類は商品ごとに異なります。ランウェイキュアソール・スリムアップインソールの公式サイトには対応する靴の記載がないため、購入前に各公式サイトの案内をご確認ください。",
   },
   {
     question: "O脚やX脚でも使えますか？",
     answer:
-      "はい、使用可能です。むしろO脚・X脚は脚が太く見える原因のひとつであり、足裏アーチをサポートするインソールで骨格アライメントを整えることで改善が期待できます。重度の場合は整形外科への相談も併せておすすめします。",
+      "O脚・X脚の方の使用を禁止する記載は、当サイトが取り扱う3商品の公式サイトにはありません。ただし、インソールでO脚・X脚が改善することを示す公開データは確認できていません。脚の形が気になる場合や痛みがある場合は、整形外科などの専門家にご相談ください。",
   },
   {
-    question: "男性でも脚痩せインソールの効果はありますか？",
+    question: "男性でも脚痩せインソールは使えますか？",
     answer:
-      "はい、男女問わず効果が期待できます。男性の場合も姿勢改善による下半身の筋肉バランス改善やむくみ軽減が見込めます。サイズ展開が豊富な商品を選べば問題なく使用できます。",
+      "男性の効果を示す公開データは確認できていません。使えるかどうかはサイズで決まります。ピットソールの公式サイズはXS（21.0〜22.5cm）〜L（26.5〜27.5cm）、ランウェイキュアソールはM（22.5〜23.5cm）・L（24.0〜25.0cm）の2サイズです。",
   },
 ];
 
@@ -159,27 +158,27 @@ const habits = [
   {
     title: "正しいウォーキング",
     description:
-      "インソールを入れた靴で1日20〜30分のウォーキングを習慣に。かかとから着地し、つま先で蹴り出す正しい歩行を意識すると、内ももやヒップの筋肉が効率的に使われます。",
+      "インソールを入れた靴で1日20〜30分のウォーキングを習慣に。かかとから着地し、つま先で蹴り出す歩き方を意識してみてください。",
   },
   {
     title: "ふくらはぎのマッサージ",
     description:
-      "就寝前にふくらはぎを下から上へ揉み上げるマッサージを5分間行ってください。リンパの流れが改善され、むくみの解消に効果的です。インソールで改善した血行をさらに促進できます。",
+      "就寝前にふくらはぎを下から上へ揉み上げるマッサージを5分間行ってください。脚の疲れを感じる日のセルフケアとして取り入れやすい習慣です。",
   },
   {
     title: "内もものストレッチ",
     description:
-      "開脚ストレッチやワイドスクワットで内転筋を刺激してください。内ももの筋肉が鍛えられると脚のラインが引き締まり、O脚の改善にもつながります。",
+      "開脚ストレッチやワイドスクワットで内転筋を刺激してください。痛みが出ない範囲で、無理なく続けてください。",
   },
   {
     title: "足首回し・つま先立ち",
     description:
-      "デスクワークの合間に足首を回したり、つま先立ちを繰り返す簡単なエクササイズを。ふくらはぎのポンプ機能を活性化し、下半身のむくみを予防できます。",
+      "デスクワークの合間に足首を回したり、つま先立ちを繰り返す簡単なエクササイズを。座りっぱなしの時間を区切るきっかけになります。",
   },
   {
     title: "塩分・水分バランスの管理",
     description:
-      "塩分の摂りすぎはむくみの大敵です。1日の塩分摂取量を6g以下に抑え、水分はこまめに1.5〜2リットルを目安に摂取してください。カリウムを多く含むバナナやアボカドもおすすめです。",
+      "塩分の摂りすぎに気をつけ、水分もこまめにとってください。",
   },
 ];
 
@@ -203,15 +202,14 @@ export default function LegSlimmingArticlePage() {
             お悩み別ガイド
           </p>
           <h1 className="text-2xl md:text-4xl font-bold text-gray-900 leading-tight mb-4">
-            脚痩せしたい人の
+            脚痩せが気になる人の
             <br className="md:hidden" />
-            <span className="text-[#8a6a4f]">インソール選び</span>
-            ガイド
+            <span className="text-[#8a6a4f]">インソールの選び方</span>
           </h1>
           <p className="text-gray-600 text-sm md:text-base leading-relaxed mb-6">
             「脚が太い」「下半身だけ痩せない」と悩んでいませんか？
             実はその原因、歩き方や姿勢の崩れにあるかもしれません。
-            この記事では、インソールで脚痩せを目指す方法を解説します。
+            この記事では、脚痩せとインソールの関係と、公式で確かめられる範囲での選び方を整理します。
           </p>
           <div className="flex flex-wrap gap-2 text-xs">
             <span className="bg-[#f3ece4] text-[#8a6a4f] px-3 py-1 rounded-full font-medium">
@@ -221,10 +219,10 @@ export default function LegSlimmingArticlePage() {
               下半身痩せ
             </span>
             <span className="bg-[#f3ece4] text-[#8a6a4f] px-3 py-1 rounded-full font-medium">
-              むくみ改善
+              選び方
             </span>
             <span className="bg-gray-100 text-gray-600 px-3 py-1 rounded-full">
-              2026年4月更新
+              2026年12月更新
             </span>
           </div>
         </div>
@@ -234,7 +232,7 @@ export default function LegSlimmingArticlePage() {
       <div className="max-w-4xl mx-auto px-4 mt-4">
         <div className="bg-[#faf7f3] border-l-4 border-[#8a6a4f] p-4 rounded-r-lg text-sm text-gray-700">
           <p className="font-bold text-gray-900 mb-1">この記事の結論</p>
-          <p>脚痩せにインソールが効果的な理由は、足裏アーチを正しくサポートすることで歩行時の筋肉の使い方が変わり、普段使われていない脚の筋肉が活性化されるためです。ただし、インソール単体での即効的な脚痩せは期待できず、正しい歩行習慣との併用が必要です。</p>
+          <p>インソールで脚が細くなることを示す公開データは、当サイトが取り扱う3商品の公式サイトでは確認できません。インソールは足裏のアーチを支える製品で、脚痩せを目指す場合は食事や運動など生活全体の見直しが中心になります。選ぶときは、構造・サイズ・価格を公式の記載で比べてください。</p>
         </div>
       </div>
 
@@ -260,7 +258,7 @@ export default function LegSlimmingArticlePage() {
                     href="#mechanism"
                     className="text-[#8a6a4f] hover:underline"
                   >
-                    2. インソールで脚痩せできる仕組み
+                    2. インソールでできること・できないこと
                   </a>
                 </li>
                 <li>
@@ -276,7 +274,7 @@ export default function LegSlimmingArticlePage() {
                     href="#recommended"
                     className="text-[#8a6a4f] hover:underline"
                   >
-                    4. 脚痩せにおすすめのインソール3選
+                    4. 脚痩せが気になる人が比べたいインソール3商品
                   </a>
                 </li>
                 <li>
@@ -370,83 +368,24 @@ export default function LegSlimmingArticlePage() {
       >
         <div className="max-w-4xl mx-auto px-4">
           <h2 className="text-xl md:text-2xl font-bold text-gray-900 mb-6">
-            インソールで脚痩せできる仕組み
+            インソールでできること・できないこと
           </h2>
           <div className="space-y-4">
             <p className="text-sm md:text-base text-gray-700 leading-relaxed">
-              ダイエットインソールは「履くだけで脂肪が燃える」という魔法のアイテムではありません。しかし、足裏から体の使い方を変えることで、脚痩せにつながる複数のメカニズムが働きます。
+              当サイトが取り扱う3商品の公式サイトで確認できるのは、足裏のアーチを支える構造・サイズ・価格です。脚が細くなる・むくみが減る・内ももやヒップの筋肉が使われるといった脚痩せの効果について、公式の記載や公開データは確認できていません。
             </p>
-
-            <div className="space-y-4">
-              <div className="card">
-                <div className="flex items-start gap-4">
-                  <span className="flex-shrink-0 w-10 h-10 bg-[#f3ece4] text-[#8a6a4f] rounded-full flex items-center justify-center font-bold text-lg">
-                    1
-                  </span>
-                  <div>
-                    <h3 className="text-base font-bold text-gray-900 mb-2">
-                      足裏アーチの補整で正しい体重分散
-                    </h3>
-                    <p className="text-sm text-gray-600 leading-relaxed">
-                      インソールが内側縦アーチ・外側縦アーチ・横アーチの3つを支えることで、足裏全体で体重を均等に分散させます。これにより、特定の筋肉への過度な負担が軽減され、脚全体の筋肉をバランスよく使えるようになります。前ももや外ももの張りが和らぎ、すっきりとした脚のラインに近づきます。
-                    </p>
-                  </div>
-                </div>
-              </div>
-
-              <div className="card">
-                <div className="flex items-start gap-4">
-                  <span className="flex-shrink-0 w-10 h-10 bg-[#f3ece4] text-[#8a6a4f] rounded-full flex items-center justify-center font-bold text-lg">
-                    2
-                  </span>
-                  <div>
-                    <h3 className="text-base font-bold text-gray-900 mb-2">
-                      骨盤の安定で内もも・ヒップを活性化
-                    </h3>
-                    <p className="text-sm text-gray-600 leading-relaxed">
-                      足裏から骨格アライメントが整うと、骨盤が正しい位置に安定します。骨盤が安定することで内転筋（内もも）や大殿筋（ヒップ）が正しく機能し、歩くたびにこれらの筋肉が効率的に使われます。普段使われにくい筋肉を活性化させることで、引き締まった美脚ラインを目指せます。
-                    </p>
-                  </div>
-                </div>
-              </div>
-
-              <div className="card">
-                <div className="flex items-start gap-4">
-                  <span className="flex-shrink-0 w-10 h-10 bg-[#f3ece4] text-[#8a6a4f] rounded-full flex items-center justify-center font-bold text-lg">
-                    3
-                  </span>
-                  <div>
-                    <h3 className="text-base font-bold text-gray-900 mb-2">
-                      血行促進でむくみを軽減
-                    </h3>
-                    <p className="text-sm text-gray-600 leading-relaxed">
-                      正しい歩行姿勢により、ふくらはぎの筋肉が効率的に収縮・弛緩を繰り返します。ふくらはぎは「第二の心臓」と呼ばれ、このポンプ作用が下半身の血液やリンパを心臓に戻す役割を担っています。ポンプ機能が正常に働くことで、夕方の脚のだるさやパンパンなむくみの軽減が期待できます。
-                    </p>
-                  </div>
-                </div>
-              </div>
-
-              <div className="card">
-                <div className="flex items-start gap-4">
-                  <span className="flex-shrink-0 w-10 h-10 bg-[#f3ece4] text-[#8a6a4f] rounded-full flex items-center justify-center font-bold text-lg">
-                    4
-                  </span>
-                  <div>
-                    <h3 className="text-base font-bold text-gray-900 mb-2">
-                      歩行効率の向上でカロリー消費をサポート
-                    </h3>
-                    <p className="text-sm text-gray-600 leading-relaxed">
-                      正しい姿勢で歩くことで、体幹を含めた全身の筋肉が連動して動きます。普段の通勤や買い物など日常歩行の質が上がり、同じ歩数でもより多くの筋肉を使うことになります。即効性はありませんが、毎日の積み重ねが下半身全体の引き締めにつながります。
-                    </p>
-                  </div>
-                </div>
-              </div>
+            <div className="card">
+              <h3 className="text-base font-bold text-gray-900 mb-2">公式で確かめられること</h3>
+              <ul className="space-y-1 text-sm text-gray-600 leading-relaxed">
+                <li>ピットソール：BMZ社の足裏アーチサポート構造の特許を採用（株式会社セレスの公式ニュースリリース 2022年4月）</li>
+                <li>ランウェイキュアソール：3点アーチサポートの設計（公式：FLORe）</li>
+                <li>スリムアップインソール：美容整体師「井上剛志監修」（公式通販：一番星）</li>
+              </ul>
             </div>
-
             <div className="bg-amber-50 border border-amber-200 rounded-lg p-4 mt-6">
               <p className="text-sm text-amber-800 leading-relaxed">
                 <strong>注意：</strong>
-                インソールは医療機器ではなく、効果には個人差があります。「履くだけで痩せる」という過度な期待は禁物です。正しい歩行習慣と合わせて使用することで、脚のラインが整う効果が期待できます。
+                インソールは医療機器ではありません。脚の痛みやしびれ、急なむくみがある場合は、インソールで様子を見ずに医療機関にご相談ください。
               </p>
             </div>
           </div>
@@ -470,16 +409,16 @@ export default function LegSlimmingArticlePage() {
                   1. 足裏アーチのサポート力
                 </h3>
                 <p className="text-sm text-gray-600 leading-relaxed">
-                  最も重要なのが3つのアーチ（内側縦・外側縦・横）をしっかり支える構造かどうかです。特に脚痩せには内側縦アーチのサポートが重要で、これが崩れると膝が内側に倒れ、O脚やX脚の原因になります。特許技術やエビデンスのある商品を選ぶと安心です。
+                  足裏のアーチをどこで支える構造かを、公式の説明（特許の有無・何点で支えるか）で比べてください。特許は構造についてのもので、効果を保証するものではありません。
                 </p>
               </div>
 
               <div className="card border-l-4 border-l-[#8a6a4f]">
                 <h3 className="text-base font-bold text-gray-900 mb-2">
-                  2. 骨盤サポート機能
+                  2. 公式の説明の確かさ
                 </h3>
                 <p className="text-sm text-gray-600 leading-relaxed">
-                  足裏だけでなく、骨盤の安定まで考慮された設計かどうかをチェックしてください。立方骨（キュボイド）を支える構造や、かかとのカップ形状が深い商品は骨盤の安定性が高く、下半身全体の筋肉バランス改善に効果的です。
+                  「骨盤が整う」「脚が細くなる」といった説明があっても、根拠となる試験やデータが公開されているかを確認してください。当サイトが取り扱う3商品では、脚痩せの効果を示す公開データは確認できていません。
                 </p>
               </div>
 
@@ -488,7 +427,7 @@ export default function LegSlimmingArticlePage() {
                   3. 使用シーンとの相性
                 </h3>
                 <p className="text-sm text-gray-600 leading-relaxed">
-                  毎日使い続けることが脚痩せの鍵です。通勤で使うなら薄型設計のもの、ウォーキング用ならクッション性の高いものを選ぶことをおすすめします。普段履く靴に合うかどうかを事前に確認することが大切です。
+                  普段履く靴に入るかどうかを事前に確認してください。対応する靴の種類は商品ごとに異なり、ランウェイキュアソール・スリムアップインソールの公式サイトには記載がありません。
                 </p>
               </div>
 
@@ -497,7 +436,7 @@ export default function LegSlimmingArticlePage() {
                   4. サイズ調整のしやすさ
                 </h3>
                 <p className="text-sm text-gray-600 leading-relaxed">
-                  インソールが靴の中でズレると効果が半減します。カット可能なタイプや、サイズ展開が細かい商品を選ぶと、自分の足にぴったりフィットさせられます。合わない場合の交換対応があるかもご確認ください。
+                  インソールが靴の中でズレないよう、サイズが合う商品を選んでください。ピットソールは公式でXS〜Lの4サイズ、ランウェイキュアソールはM・Lの2サイズです。合わない場合の返品・交換の条件も購入前にご確認ください。
                 </p>
               </div>
 
@@ -506,7 +445,7 @@ export default function LegSlimmingArticlePage() {
                   5. コストパフォーマンス
                 </h3>
                 <p className="text-sm text-gray-600 leading-relaxed">
-                  インソールの交換の目安は商品ごとに異なります（ピットソールの公式ショップは3〜6か月を目安としています）。月額に換算して無理のない価格帯の商品を選ぶことをおすすめします。まとめ買い割引がある商品は長期的にお得です。
+                  インソールの交換の目安は商品ごとに異なります（ピットソールの公式ショップは3〜6か月を目安としています）。続けやすい価格かどうかを、1足あたりの価格で比べてください。
                   <Link
                     href="/ranking/"
                     className="text-[#8a6a4f] hover:underline ml-1"
@@ -521,17 +460,17 @@ export default function LegSlimmingArticlePage() {
         </div>
       </section>
 
-      {/* 脚痩せにおすすめのインソール3選 */}
+      {/* 脚痩せが気になる人が比べたいインソール3商品 */}
       <section
         id="recommended"
         className="section-light py-12 md:py-16"
       >
         <div className="max-w-4xl mx-auto px-4">
           <h2 className="text-xl md:text-2xl font-bold text-gray-900 mb-3">
-            脚痩せにおすすめのインソール3選
+            脚痩せが気になる人が比べたいインソール3商品
           </h2>
           <p className="text-sm text-gray-500 mb-8">
-            当サイトで紹介しているダイエットインソールを、脚痩せの観点から評価しました
+            当サイトで紹介している3商品を、公式で確かめられる構造・サイズ・価格で整理しました（価格は税込・確認時点の公式店の表示）
           </p>
           <div className="space-y-6">
             {recommendedProducts.map((product) => (
@@ -590,7 +529,7 @@ export default function LegSlimmingArticlePage() {
             インソールと合わせたい脚痩せ習慣
           </h2>
           <p className="text-sm md:text-base text-gray-700 leading-relaxed mb-6">
-            インソールの効果を最大限に引き出すために、日常生活に取り入れたい習慣を紹介します。どれも特別な道具は不要で、今日から始められるものばかりです。
+            インソールとは別に、日常で取り入れやすい習慣を紹介します。いずれも脚痩せの効果を保証するものではありません。
           </p>
           <div className="space-y-4">
             {habits.map((habit, index) => (
@@ -615,7 +554,7 @@ export default function LegSlimmingArticlePage() {
           <div className="bg-[#faf7f3] border border-[#e8ded6] rounded-lg p-4 mt-6">
             <p className="text-sm text-[#6f543c] leading-relaxed">
               <strong>ポイント：</strong>
-              インソールで歩行姿勢を整えながら、上記の習慣を2〜3つ組み合わせることで、より早く脚のラインの変化を実感できます。無理のない範囲で続けることが最も大切です。
+              無理のない範囲で続けることが大切です。体重や体型の変化を目指す場合は、食事と運動を中心に考えてください。
             </p>
           </div>
         </div>
@@ -666,10 +605,10 @@ export default function LegSlimmingArticlePage() {
           </h2>
           <div className="space-y-4">
             <p className="text-sm md:text-base text-gray-700 leading-relaxed">
-              脚が太くなる原因の多くは、足裏のアーチ崩れや歩行姿勢の乱れから始まっています。インソールは足裏のアーチを支える製品ですが、むくみや脚のラインへの効果を示す公開データは製品ごとに異なり、確認できるものは限られています。
+              脚が太く見える原因は、脂肪・むくみ・筋肉のつき方などさまざまです。インソールは足裏のアーチを支える製品ですが、むくみや脚のラインへの効果を示す公開データは製品ごとに異なり、確認できるものは限られています。
             </p>
             <p className="text-sm md:text-base text-gray-700 leading-relaxed">
-              ただし、インソールは魔法のアイテムではありません。正しい歩行習慣やストレッチ、食事管理と組み合わせてこそ、本当の脚痩せ効果を発揮します。まずは自分の悩みや生活スタイルに合ったインソールを選び、毎日の歩行から変えていってください。
+              脚痩せを目指す場合は、食事や運動など生活全体の見直しが中心です。インソールを選ぶときは、構造・サイズ・価格・返品条件を公式の記載で比べてください。
             </p>
 
             <div className="card bg-gray-50">
@@ -681,7 +620,7 @@ export default function LegSlimmingArticlePage() {
                   <span className="text-[#8a6a4f] mt-0.5 shrink-0">
                     &#10003;
                   </span>
-                  脚太りの原因は筋肉のアンバランス・むくみ・骨盤の歪みが複合的に絡む
+                  脚が太く見える原因は脂肪・むくみ・筋肉のつき方などさまざま
                 </li>
                 <li className="flex items-start gap-2 text-sm text-gray-600">
                   <span className="text-[#8a6a4f] mt-0.5 shrink-0">
@@ -693,19 +632,19 @@ export default function LegSlimmingArticlePage() {
                   <span className="text-[#8a6a4f] mt-0.5 shrink-0">
                     &#10003;
                   </span>
-                  選び方はアーチサポート力・骨盤サポート・使用シーンの3つが重要
+                  選ぶときは構造・サイズ・価格を公式の記載で比べる
                 </li>
                 <li className="flex items-start gap-2 text-sm text-gray-600">
                   <span className="text-[#8a6a4f] mt-0.5 shrink-0">
                     &#10003;
                   </span>
-                  ストレッチやウォーキングとの併用で効果を最大化
+                  脚痩せの効果を示す公開データは、取り扱う3商品では確認できていない
                 </li>
                 <li className="flex items-start gap-2 text-sm text-gray-600">
                   <span className="text-[#8a6a4f] mt-0.5 shrink-0">
                     &#10003;
                   </span>
-                  2〜3ヶ月の継続使用が脚痩せ実感の目安
+                  変化が感じられるまでの期間は、公式に記載がない
                 </li>
               </ul>
             </div>
@@ -717,17 +656,17 @@ export default function LegSlimmingArticlePage() {
       <section className="section-primary-light py-12 md:py-16">
         <div className="max-w-3xl mx-auto px-4 text-center">
           <h2 className="text-xl md:text-2xl font-bold text-gray-900 mb-4">
-            あなたに合ったインソールで美脚を目指そう
+            3商品の公式仕様を比べる
           </h2>
           <p className="text-sm text-gray-600 mb-8 leading-relaxed">
-            3つのダイエットインソールを比較して、脚痩せに最適な一足を見つけてください。
+            構造・サイズ・価格を一覧で比べられます。
           </p>
           <div className="flex flex-col sm:flex-row gap-3 justify-center">
             <Link href="/ranking/" className="btn-cta text-base">
               おすすめランキングを見る
             </Link>
             <Link href="/pitsole/" className="btn-outline text-base">
-              一番人気のピットソールを見る
+              ピットソールの詳細を見る
             </Link>
           </div>
         </div>
@@ -738,7 +677,7 @@ export default function LegSlimmingArticlePage() {
           <h2 className="text-xl font-bold text-gray-900 mb-6">関連記事</h2>
           <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
             <Link href="/articles/walking-diet/" className="block p-4 border border-[#e8ded6] rounded-xl hover:bg-[#faf7f3] transition-colors">
-              <p className="text-sm font-semibold text-gray-900">歩くだけダイエットは本当に効果ある？インソールで効率UP</p>
+              <p className="text-sm font-semibold text-gray-900">歩くだけダイエットの効果と正しい歩き方｜インソールの役割も解説</p>
             </Link>
             <Link href="/articles/pelvis-correction/" className="block p-4 border border-[#e8ded6] rounded-xl hover:bg-[#faf7f3] transition-colors">
               <p className="text-sm font-semibold text-gray-900">骨盤矯正インソールの考え方と選び方</p>
