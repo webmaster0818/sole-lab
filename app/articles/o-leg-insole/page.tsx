@@ -6,17 +6,17 @@ import MedicalDisclaimer from "../../components/MedicalDisclaimer";
 
 export const metadata: Metadata = {
   title:
-    "O脚改善にインソールは効果ある？おすすめと選び方ガイド",
+    "O脚が気になる人のインソールの選び方【公式で確かめられる範囲】",
   description:
-    "O脚の原因・タイプを解説し、インソールでO脚が改善するメカニズムを図解。ダイエットインソール3商品のO脚改善効果を比較し、選び方3ポイントと注意点をまとめたガイドです。",
+    "O脚の原因・タイプ、インソールでできること・できないこと、取り扱う3商品の公式仕様を整理。インソールでO脚が改善すると示す公開データは確認できていない点も明記したガイド。",
   alternates: {
     canonical: "https://sole-laboratory.com/articles/o-leg-insole/",
   },
   openGraph: { images: ["/og-default.png"],
     title:
-      "O脚改善にインソールは効果ある？おすすめと選び方ガイド｜ソールラボ",
+      "O脚が気になる人のインソールの選び方【公式で確かめられる範囲】｜ソールラボ",
     description:
-      "O脚の原因とインソールによる改善メカニズムを解説。ダイエットインソール3商品のO脚改善効果を比較。",
+      "O脚の原因とタイプ、インソールでできること・できないこと、3商品の公式仕様を整理したガイド。",
     url: "https://sole-laboratory.com/articles/o-leg-insole/",
     type: "article",
   },
@@ -26,9 +26,9 @@ const structuredData = {
   "@context": "https://schema.org",
   "@type": "Article", image: "https://sole-laboratory.com/og-image.png",
   headline:
-    "O脚改善にインソールは効果ある？おすすめと選び方ガイド",
+    "O脚が気になる人のインソールの選び方【公式で確かめられる範囲】",
   description:
-    "O脚の原因・タイプを解説し、インソールでO脚が改善するメカニズム・おすすめの選び方をまとめたガイド。「逆効果になるのでは？」という不安への回答、避けるべき使い方も紹介します。",
+    "O脚の原因とタイプ、インソールでできること・できないこと、選び方と避けたい使い方を整理したガイド。",
   author: { "@type": "Organization", name: "ソールラボ 編集部", url: "https://sole-laboratory.com/about/" },
   publisher: {
     "@type": "Organization",
@@ -36,34 +36,34 @@ const structuredData = {
     url: "https://sole-laboratory.com",
   },
   datePublished: "2026-04-16",
-  dateModified: "2026-11-26",
+  dateModified: "2026-12-05",
 };
 
 const faqs = [
   {
-    question: "O脚はインソールだけで完全に治りますか？",
+    question: "O脚はインソールで治りますか？",
     answer:
-      "軽度〜中等度の機能的O脚であれば、インソールの継続使用とストレッチ・筋トレの併用で大幅な改善が期待できます。ただし、骨格の変形を伴う構造的O脚はインソールだけでは改善が難しく、整形外科での診察が必要です。インソールはあくまでサポートツールであり、治療器具ではありません。",
+      "インソールでO脚が改善することを示す公開データは、当サイトが取り扱う3商品の公式サイトでは確認できません。インソールは医療機器ではなく、骨格の変形は変わりません。O脚が気になる場合や膝に痛みがある場合は、整形外科にご相談ください。",
   },
   {
-    question: "O脚改善用のインソールはどれくらいで効果を感じますか？",
+    question: "インソールでO脚の変化はいつ頃から感じられますか？",
     answer:
-      "歩行バランスの変化は1〜2週間で感じ始める方が多く見られます。膝の隙間の改善など見た目の変化を実感するには、毎日の使用に加えてストレッチや筋トレも併用して2〜3ヶ月の継続が目安です。歩行量が多い方ほど効果を感じやすい傾向があります。",
+      "O脚の見た目が変わるまでの期間について、当サイトが取り扱う3商品の公式サイトに記載はありません。期間を示す公開データも確認できていません。",
   },
   {
-    question: "O脚改善にはどんなインソールを選べばいいですか？",
+    question: "O脚が気になる場合、どんなインソールを選べばいいですか？",
     answer:
-      "O脚改善には、内側縦アーチのサポートが充実しているインソールが効果的です。また、かかと部分にヒールカップがあり踵骨を正しい位置で安定させる設計のものが望ましいです。足裏3点アーチサポート搭載のダイエットインソールは、O脚改善とダイエット効果の両方が期待できます。",
+      "足裏のアーチをどこで支える構造か・サイズ・価格・返品条件を、公式の記載で比べてください。「O脚が治る」といった説明がある場合は、根拠となる試験やデータが公開されているかを確認してください。",
   },
   {
-    question: "O脚の人がインソールなしで歩き続けるとどうなりますか？",
+    question: "O脚のまま歩き続けても大丈夫ですか？",
     answer:
-      "O脚の状態で歩き続けると、膝の内側に過度な負荷がかかり、将来的に変形性膝関節症のリスクが高まります。また、足首・腰・股関節にも連鎖的な負担がかかり、慢性的な痛みの原因になる可能性があります。早めの対策が将来の健康を守ることにつながります。",
+      "膝や股関節に痛みがある、膝の隙間が広がってきたなど気になる変化がある場合は、整形外科で状態を確認してもらってください。インソールで様子を見るより、まず受診を優先してください。",
   },
   {
     question: "子どものO脚にもインソールは使えますか？",
     answer:
-      "2歳頃までの乳幼児O脚は生理的なもので自然に改善されることがほとんどです。3歳以降もO脚が続く場合は小児整形外科での診察が推奨されます。学童期以降のO脚にはインソールが有効な場合がありますが、成長期の足は変化が大きいため、3〜6ヶ月ごとにサイズを見直す必要があります。",
+      "子どものO脚は成長の過程で見られることもあります。気になる場合は、インソールを試す前に小児科や整形外科にご相談ください。当サイトが取り扱う3商品の公式サイトに、子どもの使用についての記載はありません。",
   },
   {
     question: "O脚矯正インソールは逆効果になることがありますか？",
@@ -104,7 +104,7 @@ const breadcrumbStructuredData = {
     {
       "@type": "ListItem",
       position: 3,
-      name: "O脚改善",
+      name: "O脚とインソール",
       item: "https://sole-laboratory.com/articles/o-leg-insole/",
     },
   ],
@@ -130,7 +130,7 @@ export default function OLegInsolePage() {
       <Breadcrumb
         items={[
           { label: "知識・コラム", href: "/articles/" },
-          { label: "O脚改善" },
+          { label: "O脚とインソール" },
         ]}
       />
 
@@ -141,23 +141,22 @@ export default function OLegInsolePage() {
             足のお悩み解決ガイド
           </p>
           <h1 className="text-2xl md:text-4xl font-bold text-gray-900 leading-tight mb-4">
-            O脚改善にインソールは効果ある？
+            O脚が気になる人の
             <br />
-            <span className="text-[#8a6a4f]">おすすめと選び方</span>
-            ガイド
+            <span className="text-[#8a6a4f]">インソールの選び方</span>
           </h1>
           <p className="text-gray-600 text-sm md:text-base leading-relaxed mb-6">
-            「まっすぐ立っても膝がつかない」「スカートやスキニーパンツが似合わない」。O脚の悩みは見た目だけでなく、膝や腰への負担にもつながります。本記事ではO脚の原因とタイプを解説し、インソールによる改善メカニズム、ダイエットインソール3商品のO脚への効果比較、選び方のポイントをまとめました。競合サイトではO脚専用インソールのランキングが中心ですが、ここではダイエットインソールのO脚改善効果に着目して差別化しています。
+            「まっすぐ立っても膝がつかない」「スカートやスキニーパンツが似合わない」。O脚が気になる方に向けて、O脚の原因とタイプ、インソールでできること・できないこと、公式で確かめられる範囲での選び方を整理します。インソールでO脚が改善することを示す公開データは、当サイトが取り扱う3商品の公式サイトでは確認できません。
           </p>
           <div className="flex flex-wrap gap-2 text-xs">
             <span className="bg-[#faf7f3] text-[#8a6a4f] px-3 py-1 rounded-full font-medium border border-[#e8ded6]">
-              O脚 改善 インソール
+              O脚 インソール
             </span>
             <span className="bg-[#faf7f3] text-[#8a6a4f] px-3 py-1 rounded-full font-medium border border-[#e8ded6]">
-              おすすめ
+              選び方
             </span>
             <span className="bg-gray-100 text-gray-600 px-3 py-1 rounded-full">
-              2026年4月更新
+              2026年12月更新
             </span>
           </div>
         </div>
@@ -179,10 +178,10 @@ export default function OLegInsolePage() {
           </h2>
           <div className="space-y-4 text-gray-700 text-sm md:text-base leading-relaxed">
             <p>
-              O脚（内反膝）とは、まっすぐ立ったときに両膝の間に隙間ができ、脚全体がアルファベットの「O」の字に見える状態を指します。日本人女性の約80%が何らかのO脚傾向を持つと言われるほど、非常にポピュラーな脚の悩みです。
+              O脚（内反膝）とは、まっすぐ立ったときに両膝の間に隙間ができ、脚全体がアルファベットの「O」の字に見える状態を指します。
             </p>
             <p>
-              O脚には大きく分けて「構造的O脚」と「機能的O脚」の2つのタイプがあり、インソールでの改善が期待できるのは主に機能的O脚です。
+              O脚には大きく分けて「構造的O脚」と「機能的O脚」の2つのタイプがあるとされます。どちらに当たるかは医療機関での判断によります。
             </p>
           </div>
 
@@ -199,7 +198,7 @@ export default function OLegInsolePage() {
                 <ul className="text-sm text-gray-600 space-y-1">
                   <li>・骨格自体に変形がある</li>
                   <li>・力を入れても膝が寄らない</li>
-                  <li>・インソールだけでは改善が難しい</li>
+                  <li>・インソールで骨格の変形は変わらない</li>
                   <li>・整形外科での診察が推奨される</li>
                 </ul>
               </div>
@@ -217,8 +216,7 @@ export default function OLegInsolePage() {
                 <ul className="text-sm text-gray-600 space-y-1">
                   <li>・骨格に変形はない</li>
                   <li>・意識すれば膝を寄せられることが多い</li>
-                  <li>・インソール＋ストレッチで改善が期待できる</li>
-                  <li>・日本人のO脚の多くがこのタイプ</li>
+                  <li>・医療機関で判断してもらうと確実</li>
                 </ul>
               </div>
             </div>
@@ -263,142 +261,85 @@ export default function OLegInsolePage() {
         </div>
       </section>
 
-      {/* インソールでO脚が改善するメカニズム */}
+      {/* インソールでできること・できないこと */}
       <section className="py-12 md:py-16 bg-gray-50">
         <div className="max-w-4xl mx-auto px-4">
           <h2 className="text-xl md:text-2xl font-bold text-gray-900 mb-6">
-            インソールでO脚が改善するメカニズム
+            インソールでできること・できないこと
           </h2>
           <div className="space-y-4 text-gray-700 text-sm md:text-base leading-relaxed mb-8">
             <p>
-              「インソールを入れるだけでO脚が改善する」と聞くと不思議に感じるかもしれませんが、そのメカニズムは「足元から膝・骨盤へと連鎖的にアライメントを整える」という明確な理屈があります。
+              当サイトが取り扱う3商品の公式サイトで確認できるのは、足裏のアーチを支える構造・サイズ・価格です。インソールでO脚が改善することを示す公開データは、当サイトが取り扱う3商品の公式サイトでは確認できません。足首・膝・骨盤の位置が変わるといった説明についても、根拠となる公開データは確認できていません。
             </p>
           </div>
-
-          <div className="space-y-4">
-            {[
-              {
-                step: "STEP 1",
-                title: "アーチサポートで足裏を正しい位置に",
-                desc: "インソールの内側縦アーチサポートが、崩れた足裏アーチを正しい高さに持ち上げます。これにより、扁平足や回内足による足首の内側への傾きが補整されます。足裏のアーチは「建物の基礎」のようなもので、ここが正されることで上部構造の改善が始まります。",
-              },
-              {
-                step: "STEP 2",
-                title: "足首の回内を矯正",
-                desc: "足裏アーチが正しい位置にサポートされると、足首が過度に内側に倒れる「回内」が矯正されます。足首が正しい角度に戻ることで、脛骨（すねの骨）のアライメントが改善され、膝への影響が変化します。",
-              },
-              {
-                step: "STEP 3",
-                title: "膝の内旋が改善し、膝が正しい位置に",
-                desc: "足首から脛骨のアライメントが改善されると、膝の内旋（ねじれ）が軽減されます。膝が正しい軸で動くようになり、歩行時の膝の軌道が改善されます。これがO脚の「膝が外側に開く」という症状の改善につながります。",
-              },
-              {
-                step: "STEP 4",
-                title: "骨盤アライメントの改善",
-                desc: "膝のアライメントが改善されると、股関節を介して骨盤のバランスも整いやすくなります。骨盤の前傾や開きが補整されることで、O脚の根本原因の一つである「骨盤のアライメント不良」も改善方向に向かいます。",
-              },
-            ].map((item) => (
-              <div key={item.step} className="card">
-                <div className="flex items-start gap-3">
-                  <span className="bg-[#8a6a4f] text-white text-xs font-bold px-3 py-1 rounded-full shrink-0">
-                    {item.step}
-                  </span>
-                  <div>
-                    <h3 className="text-base font-bold text-gray-900 mb-2">
-                      {item.title}
-                    </h3>
-                    <p className="text-sm text-gray-600 leading-relaxed">
-                      {item.desc}
-                    </p>
-                  </div>
-                </div>
-              </div>
-            ))}
+          <div className="card">
+            <h3 className="text-base font-bold text-gray-900 mb-2">公式で確かめられること</h3>
+            <ul className="space-y-1 text-sm text-gray-600 leading-relaxed">
+              <li>ピットソール：BMZ社の足裏アーチサポート構造の特許を採用（株式会社セレスの公式ニュースリリース 2022年4月）</li>
+              <li>ランウェイキュアソール：3点アーチサポートの設計（公式：FLORe）</li>
+              <li>スリムアップインソール：美容整体師「井上剛志監修」（公式通販：一番星）</li>
+            </ul>
           </div>
-
           <div className="space-y-4 text-gray-700 text-sm md:text-base leading-relaxed mt-8">
             <p>
-              このように、インソールによるO脚改善は「足裏→足首→膝→骨盤」という下から上へのキネティックチェーン（運動連鎖）を利用したアプローチです。足元の小さな変化が、全身のアライメントに波及するのです。
-            </p>
-            <p>
-              ただし、インソールだけでO脚が完全に改善するわけではありません。内転筋やお尻の筋肉（中殿筋）のトレーニングを併用することで、より効果的な改善が期待できます。
+              インソールは医療機器ではありません。骨格の変形が疑われる場合や、膝・股関節に痛みがある場合は、インソールで様子を見ずに整形外科にご相談ください。
             </p>
           </div>
         </div>
       </section>
 
-      {/* ダイエットインソール3商品のO脚への効果比較 */}
+      {/* 取り扱う3商品の公式仕様 */}
       <section className="py-12 md:py-16">
         <div className="max-w-4xl mx-auto px-4">
           <h2 className="text-xl md:text-2xl font-bold text-gray-900 mb-6">
-            ダイエットインソール3商品のO脚改善効果を比較
+            O脚が気になる人が比べたいインソール3商品
           </h2>
           <div className="space-y-4 text-gray-700 text-sm md:text-base leading-relaxed mb-8">
             <p>
-              競合サイトではO脚専用インソールのランキングが多いですが、ダイエットインソールにもO脚改善効果が期待できる製品があります。ここではダイエット効果とO脚改善効果の両方の観点から、3商品を比較します。
+              当サイトで紹介している3商品を、公式で確かめられる構造・サイズ・価格で整理しました（価格は税込・確認時点の公式店の表示）。O脚への効果について、3商品とも公式の記載はありません。
             </p>
           </div>
 
           <div className="space-y-6">
             {[
               {
-                rank: "1",
                 name: "ピットソール（Pitsole）",
-                olegScore: "O脚改善効果：高い",
                 reason:
-                  "世界特許のキュボイドサポート技術により、足裏の立方骨を支点にアーチを高剛性でサポートします。内側縦アーチのサポートが特に強力で、回内足の矯正力が高いため、O脚の改善にも大きな効果が期待できます。かかと部分のヒールカップも深型で、踵骨の安定性も確保されています。",
+                  "BMZ社の足裏アーチサポート構造の特許（株式会社セレスの公式ニュースリリース 2022年4月）を採用したインソール。特許は構造についてのもので、O脚への効果を保証するものではありません。",
                 points: [
-                  "3点アーチサポートで回内足を強力に矯正",
-                  "高剛性素材で歩行中もアーチが崩れにくい",
-                  "深型ヒールカップで踵骨を安定化",
+                  "特許表記あり（BMZ社の構造）",
+                  "公式サイズ XS〜L（21.0〜27.5cm）",
+                  "1足6,578円（税込）〜",
                 ],
-                caution: "アーチサポートが強めなので、初日から長時間使用すると足裏が痛くなる場合があります。最初は2〜3時間から慣らしていってください。",
               },
               {
-                rank: "2",
                 name: "ランウェイキュアソール",
-                olegScore: "O脚改善効果：中程度",
                 reason:
-                  "3点アーチサポート設計で、足裏から姿勢を整えることでO脚の見え方の改善をサポートします。アーチサポートはピットソールほど強力ではありませんが、足裏の3点を支えることで立ち方・歩き方を安定させる設計です。薄型設計のためパンプスにも使えるのが利点です。",
+                  "3点アーチサポートの設計。公式（FLORe）は「足元から身体バランスを整える機能性インソール」と案内しています。O脚への効果について公式の記載はありません。",
                 points: [
-                  "3点アーチサポート設計で足裏から姿勢を整える",
-                  "薄型でパンプス・ヒール靴にも対応",
-                  "姿勢改善効果がO脚にもプラスに作用",
+                  "3点アーチサポートの設計",
+                  "M（22.5〜23.5cm）・L（24.0〜25.0cm）の2サイズ",
+                  "1足6,980円（税込）・FLORe公式ショップ楽天市場店で販売",
                 ],
-                caution: "薄型設計のためアーチサポートの強度はやや控えめです。重度のO脚には物足りなく感じる場合があります。",
               },
               {
-                rank: "3",
                 name: "スリムアップインソール",
-                olegScore: "O脚改善効果：限定的",
                 reason:
-                  "傾斜設計で歩行時の筋肉を刺激する設計ですが、O脚改善に特化したアーチサポートやヒールカップの設計は限定的です。価格が手頃なため「まずインソールを試してみたい」という方には向いていますが、O脚改善を主目的とするならピットソールやランウェイキュアソールの方がおすすめです。",
+                  "公式通販（一番星）は美容整体師「井上剛志監修」と案内しています。監修の具体的な内容やO脚への効果の記載はありません。",
                 points: [
-                  "傾斜設計で内側の筋肉を活性化",
-                  "手頃な価格で試しやすい",
-                  "基本的なアーチサポート機能あり",
+                  "美容整体師監修（公式通販の表記）",
+                  "公式通販は単品6,980円（税込）",
                 ],
-                caution: "O脚改善を主目的とする場合は、上位2商品と比べるとサポート力に差があります。",
               },
             ].map((item) => (
-              <div key={item.rank} className="card">
-                <div className="flex items-start gap-4 mb-4">
-                  <span className="text-3xl font-bold text-[#8a6a4f] shrink-0">
-                    {item.rank}位
-                  </span>
-                  <div>
-                    <h3 className="text-base md:text-lg font-bold text-gray-900">
-                      {item.name}
-                    </h3>
-                    <span className="text-sm font-medium text-[#8a6a4f]">
-                      {item.olegScore}
-                    </span>
-                  </div>
-                </div>
+              <div key={item.name} className="card">
+                <h3 className="text-base md:text-lg font-bold text-gray-900 mb-3">
+                  {item.name}
+                </h3>
                 <p className="text-sm text-gray-600 leading-relaxed mb-4">
                   {item.reason}
                 </p>
-                <ul className="space-y-1 mb-4">
+                <ul className="space-y-1">
                   {item.points.map((point) => (
                     <li
                       key={point}
@@ -411,12 +352,6 @@ export default function OLegInsolePage() {
                     </li>
                   ))}
                 </ul>
-                <div className="bg-amber-50 rounded-lg p-3">
-                  <p className="text-xs font-bold text-amber-700 mb-1">
-                    注意点
-                  </p>
-                  <p className="text-sm text-amber-800">{item.caution}</p>
-                </div>
               </div>
             ))}
           </div>
@@ -426,7 +361,7 @@ export default function OLegInsolePage() {
               href="/ranking/"
               className="inline-block bg-[#8a6a4f] hover:bg-[#6f543c] text-white font-medium px-8 py-3 rounded-lg transition-colors text-sm md:text-base"
             >
-              ダイエットインソールランキングをもっと見る
+              3商品の公式仕様を比べる
             </Link>
           </div>
         </div>
@@ -436,11 +371,11 @@ export default function OLegInsolePage() {
       <section className="py-12 md:py-16 bg-gray-50">
         <div className="max-w-4xl mx-auto px-4">
           <h2 className="text-xl md:text-2xl font-bold text-gray-900 mb-6">
-            O脚改善インソールの選び方3ポイント
+            O脚が気になる人のインソールの選び方3ポイント
           </h2>
           <div className="space-y-4 text-gray-700 text-sm md:text-base leading-relaxed mb-8">
             <p>
-              O脚改善を目的としたインソールを選ぶ際は、以下の3つのポイントをご確認ください。
+              インソールを選ぶ際は、以下の3つを公式の記載でご確認ください。
             </p>
           </div>
 
@@ -448,18 +383,18 @@ export default function OLegInsolePage() {
             {[
               {
                 num: "01",
-                title: "内側縦アーチのサポート力",
-                desc: "O脚改善の最重要ポイントです。内側縦アーチ（土踏まず）をしっかり支えるインソールを選ぶことをおすすめします。アーチ部分を指で押してみて、簡単に潰れてしまうものはサポート力が不十分です。体重をかけても形状が維持される硬度のものが理想です。",
+                title: "アーチを支える構造",
+                desc: "足裏のアーチをどこで支える構造かを、公式の説明（特許の有無・何点で支えるか）で比べてください。特許は構造についてのもので、O脚への効果を保証するものではありません。",
               },
               {
                 num: "02",
-                title: "かかとの安定性（ヒールカップ）",
-                desc: "かかとが左右にブレると、せっかくのアーチサポートも効果が半減します。深型のヒールカップがあり、踵骨をしっかり包み込むインソールを選ぶことをおすすめします。かかとが安定することで、足首→膝→骨盤への連鎖的なアライメント補整がスムーズになります。",
+                title: "公式の説明の確かさ",
+                desc: "「O脚が治る」「骨盤が整う」といった説明があっても、根拠となる試験やデータが公開されているかを確認してください。当サイトが取り扱う3商品では、O脚の改善を示す公開データは確認できていません。",
               },
               {
                 num: "03",
-                title: "正しいサイズ選び",
-                desc: "大きすぎるインソールは靴の中でズレてアーチのサポート位置がずれます。小さすぎると足全体をカバーできません。購入後にカットして調整できるタイプを選び、自分の足サイズに正確に合わせてください。靴に入れたときにインソールが浮いたりシワにならないか確認してください。",
+                title: "サイズと返品条件",
+                desc: "大きすぎるインソールは靴の中でズレ、小さすぎると足全体をカバーできません。ピットソールは公式でXS〜L（21.0〜27.5cm）の4サイズ、ランウェイキュアソールはM（22.5〜23.5cm）・L（24.0〜25.0cm）の2サイズです。合わない場合の返品・交換の条件も購入前にご確認ください。",
               },
             ].map((item) => (
               <div key={item.num} className="card">
@@ -478,15 +413,15 @@ export default function OLegInsolePage() {
         </div>
       </section>
 
-      {/* O脚改善のためのセルフケア */}
+      {/* セルフケア */}
       <section className="py-12 md:py-16">
         <div className="max-w-4xl mx-auto px-4">
           <h2 className="text-xl md:text-2xl font-bold text-gray-900 mb-6">
-            インソールと併用したいO脚改善セルフケア
+            日常で取り入れやすいセルフケア
           </h2>
           <div className="space-y-4 text-gray-700 text-sm md:text-base leading-relaxed mb-8">
             <p>
-              インソールはO脚改善の強力なサポートツールですが、ストレッチや筋トレを併用することでさらに効果的です。以下のセルフケアを日常に取り入れてください。
+              インソールとは別に、日常で取り入れやすい運動を紹介します。いずれもO脚の改善を保証するものではありません。膝や股関節に痛みがある場合は、運動の前に医療機関にご相談ください。
             </p>
           </div>
 
@@ -494,19 +429,19 @@ export default function OLegInsolePage() {
             {[
               {
                 title: "内転筋のトレーニング（ワイドスクワット）",
-                desc: "足を肩幅より広く開き、つま先を外側に向けてスクワットします。太ももの内側（内転筋）を意識して行うことで、膝を内側に引き寄せる力が強化されます。1日10回×3セットを目安にしてください。",
+                desc: "足を肩幅より広く開き、つま先を外側に向けてスクワットします。太ももの内側（内転筋）を使う運動です。膝に痛みが出ない範囲で、無理のない回数から始めてください。",
               },
               {
                 title: "中殿筋のトレーニング（横向きレッグレイズ）",
-                desc: "横向きに寝て、上側の脚をゆっくり上げ下げします。お尻の横の筋肉（中殿筋）が鍛えられ、骨盤の安定性が向上します。左右各15回×2セットが目安です。",
+                desc: "横向きに寝て、上側の脚をゆっくり上げ下げします。お尻の横の筋肉（中殿筋）を使う運動です。無理のない回数から始めてください。",
               },
               {
                 title: "外側広筋のストレッチ（太もも外側）",
-                desc: "太ももの外側の筋肉（外側広筋）が硬くなると膝が外側に引っ張られます。フォームローラーやテニスボールで太ももの外側をほぐすストレッチを行ってください。",
+                desc: "太ももの外側をフォームローラーやテニスボールでほぐすストレッチです。痛みが出ない範囲で行ってください。",
               },
               {
                 title: "足裏のアーチトレーニング（タオルギャザー）",
-                desc: "床にタオルを敷き、足の指でタオルをたぐり寄せます。足裏の筋肉が鍛えられ、アーチの維持力が向上します。インソールのサポートと併せることで、自力でのアーチ保持力も育ててください。",
+                desc: "床にタオルを敷き、足の指でタオルをたぐり寄せます。足裏の筋肉を使う運動として、日常に取り入れやすい方法です。",
               },
             ].map((item) => (
               <div key={item.title} className="card">
@@ -526,11 +461,11 @@ export default function OLegInsolePage() {
       <section className="py-12 md:py-16 bg-gray-50">
         <div className="max-w-4xl mx-auto px-4">
           <h2 className="text-xl md:text-2xl font-bold text-gray-900 mb-6">
-            あなたのO脚の程度は？セルフチェック法
+            O脚かどうかのセルフチェック法
           </h2>
           <div className="space-y-4 text-gray-700 text-sm md:text-base leading-relaxed mb-8">
             <p>
-              自分のO脚がどの程度なのかを知ることは、適切な対策を選ぶ上で重要です。以下のセルフチェック方法で、ご自身のO脚の程度を確認してみてください。
+              ご自身の脚の状態を知る目安として、自宅でできる確認方法を紹介します。診断ではありませんので、気になる場合は整形外科にご相談ください。
             </p>
           </div>
 
@@ -538,7 +473,7 @@ export default function OLegInsolePage() {
             {[
               {
                 title: "膝の隙間チェック（スタンディングテスト）",
-                desc: "裸足でまっすぐ立ち、両足のくるぶし同士をくっつけます。この状態で両膝の間の隙間を確認します。指1本分（約2cm）以内なら軽度、指2本分（約4cm）なら中等度、指3本分（約6cm）以上なら重度のO脚の目安です。鏡の前で行うとより正確に確認できます。",
+                desc: "裸足でまっすぐ立ち、両足のくるぶし同士をくっつけます。この状態で両膝の間に隙間ができるかを確認します。鏡の前で行うと確認しやすくなります。隙間の大きさで程度を分ける基準は、医療機関での判断によります。",
               },
               {
                 title: "靴底の減り方チェック",
@@ -560,61 +495,7 @@ export default function OLegInsolePage() {
             ))}
           </div>
 
-          <div className="card mt-6">
-            <h3 className="text-base font-bold text-gray-900 mb-4">
-              O脚の程度別おすすめ対策
-            </h3>
-            <div className="overflow-x-auto">
-              <table className="w-full text-sm">
-                <thead>
-                  <tr className="border-b-2 border-[#e8ded6]">
-                    <th className="py-2 text-left text-gray-500 font-medium">
-                      程度
-                    </th>
-                    <th className="py-2 text-left text-gray-500 font-medium">
-                      膝の隙間
-                    </th>
-                    <th className="py-2 text-left text-gray-500 font-medium">
-                      おすすめ対策
-                    </th>
-                  </tr>
-                </thead>
-                <tbody>
-                  {[
-                    {
-                      degree: "軽度",
-                      gap: "指1本分以内",
-                      action:
-                        "インソール＋ストレッチで改善が期待できる",
-                    },
-                    {
-                      degree: "中等度",
-                      gap: "指1〜2本分",
-                      action:
-                        "インソール＋ストレッチ＋筋トレを併用。改善が見られない場合は整形外科も検討",
-                    },
-                    {
-                      degree: "重度",
-                      gap: "指3本分以上",
-                      action:
-                        "まず整形外科を受診。医師の指導のもとインソール（オルソティクス含む）を検討",
-                    },
-                  ].map((row) => (
-                    <tr
-                      key={row.degree}
-                      className="border-b border-gray-100"
-                    >
-                      <td className="py-2 text-gray-900 font-medium">
-                        {row.degree}
-                      </td>
-                      <td className="py-2 text-gray-600">{row.gap}</td>
-                      <td className="py-2 text-gray-600">{row.action}</td>
-                    </tr>
-                  ))}
-                </tbody>
-              </table>
-            </div>
-          </div>
+
         </div>
       </section>
 
@@ -622,17 +503,17 @@ export default function OLegInsolePage() {
       <section className="py-12 md:py-16">
         <div className="max-w-4xl mx-auto px-4">
           <h2 className="text-xl md:text-2xl font-bold text-gray-900 mb-6">
-            O脚改善インソールの注意点
+            インソールを使うときの注意点
           </h2>
           <div className="space-y-4">
             {[
               {
-                title: "重度のO脚はインソールだけでは不十分",
-                desc: "膝の隙間が指3本以上開く重度のO脚や、膝に痛みがある場合は、インソールだけでの改善は期待できません。整形外科を受診し、レントゲン検査で骨格の状態を確認してもらってください。医療用のオーダーメイドインソール（オルソティクス）が必要な場合もあります。",
+                title: "膝の隙間が大きい・痛みがあるときは受診を優先",
+                desc: "膝の隙間が大きいO脚や、膝に痛みがある場合は、まず整形外科を受診し、骨格の状態を確認してもらってください。医療用のオーダーメイドインソール（オルソティクス）を勧められる場合もあります。",
               },
               {
                 title: "最初は短時間から慣らす",
-                desc: "アーチサポートの形状に足が慣れていないうちは、長時間使うと足や膝に違和感が出ることがあります。最初は2〜3時間から始め、1週間かけて徐々に使用時間を延ばしていってください。",
+                desc: "アーチサポートの形状に足が慣れていないうちは、長時間使うと足や膝に違和感が出ることがあります。短い時間から始め、違和感がないことを確かめながら使用時間を延ばしてください。慣らし方について公式の案内がある場合は、そちらを優先してください。",
               },
               {
                 title: "靴との相性を確認する",
@@ -656,34 +537,7 @@ export default function OLegInsolePage() {
         </div>
       </section>
 
-      {/* O脚の程度別インソール効果 */}
-      <section className="py-12 md:py-16 bg-gray-50">
-        <div className="max-w-4xl mx-auto px-4">
-          <h3 className="text-lg md:text-xl font-bold text-gray-900 mb-4">
-            O脚の程度別インソール効果の期待度
-          </h3>
-          <p className="text-gray-700 leading-relaxed mb-4">
-            O脚の程度によって、インソールに期待できる効果は異なります。自分の状態を確認し、適切な対策を選ぶことをおすすめします。
-          </p>
-          <div className="space-y-3 mb-4">
-            <div className="bg-green-50 p-4 rounded-lg">
-              <h4 className="font-bold text-green-800 mb-1">軽度O脚（膝の隙間が指2本程度）</h4>
-              <p className="text-gray-700 text-sm">インソール＋ストレッチで改善が大いに期待できます。日常的な使用で徐々に脚のラインが整っていくでしょう。</p>
-            </div>
-            <div className="bg-yellow-50 p-4 rounded-lg">
-              <h4 className="font-bold text-yellow-800 mb-1">中度O脚（膝の隙間が指3〜4本）</h4>
-              <p className="text-gray-700 text-sm">インソール＋運動療法の併用を推奨します。インソールだけでなく、筋力トレーニングやストレッチを組み合わせることが重要です。</p>
-            </div>
-            <div className="bg-red-50 p-4 rounded-lg">
-              <h4 className="font-bold text-red-800 mb-1">重度O脚</h4>
-              <p className="text-gray-700 text-sm">整形外科の受診を優先してください。インソールは補助的な役割にとどまり、専門的な治療が必要です。</p>
-            </div>
-          </div>
-          <p className="text-gray-600 text-sm bg-[#faf7f3] p-3 rounded-lg">
-            いずれの程度でも、かかとの安定感とアーチサポートの両方があるインソールを選ぶことが重要です。
-          </p>
-        </div>
-      </section>
+
 
       {/* FAQ */}
       <section className="py-12 md:py-16">
@@ -719,7 +573,7 @@ export default function OLegInsolePage() {
           O脚矯正インソールが「逆効果」になるケースと避け方
         </h2>
         <p className="text-sm text-gray-600 leading-relaxed mb-4">
-          「O脚 矯正インソール 逆効果」と検索される方が増えています。インソール自体が有害というわけではなく、<strong>使い方・選び方が合っていない場合に不調につながる</strong>ことがあります。代表的なケースと避け方を整理します。
+          「O脚 矯正インソール 逆効果」という不安に答えます。インソール自体が有害というわけではなく、<strong>使い方・選び方が合っていない場合に不調につながる</strong>ことがあります。代表的なケースと避け方を整理します。
         </p>
         <div className="space-y-3 mb-6">
           <div className="bg-white border border-gray-200 rounded-xl p-4">
@@ -748,13 +602,10 @@ export default function OLegInsolePage() {
           </h2>
           <div className="space-y-4 text-gray-700 text-sm md:text-base leading-relaxed">
             <p>
-              O脚の改善にインソールは効果的なアプローチです。特に機能的O脚に対しては、足裏アーチサポートによる「足首→膝→骨盤」の連鎖的なアライメント補整が科学的にも理に適ったメカニズムです。
+              インソールでO脚が改善することを示す公開データは、当サイトが取り扱う3商品の公式サイトでは確認できません。O脚の見た目が変わるかどうか、どのくらいの期間で変わるかについても、公式の記載や公開データは確認できていません。
             </p>
             <p>
-              ダイエットインソール3商品の中では、3点アーチサポートと深型ヒールカップを備えたピットソールがO脚改善にも最も適しています。ランウェイキュアソールは足裏3点を支えて立ち方・歩き方を安定させる設計です。
-            </p>
-            <p>
-              ただし、重度のO脚は医療機関の受診が必要です。また、インソールだけでなく内転筋や中殿筋のトレーニングを併用することで、より効果的な改善が期待できます。O脚の改善は見た目の改善だけでなく、膝や腰の将来的な健康を守る投資でもあります。
+              インソールを選ぶときは、足裏のアーチをどこで支える構造か・サイズ・価格・返品条件を公式の記載で比べてください。骨格の変形が疑われる場合や、膝・股関節に痛みがある場合は、インソールで様子を見ずに整形外科にご相談ください。
             </p>
           </div>
 
@@ -787,7 +638,7 @@ export default function OLegInsolePage() {
               className="block p-4 border border-[#e8ded6] rounded-xl hover:bg-[#faf7f3] transition-colors"
             >
               <p className="text-sm font-semibold text-gray-900">
-                インソールで骨盤矯正はできる？正しい知識と選び方
+                骨盤矯正インソールの考え方と選び方｜効果の出典の有無も確認
               </p>
             </Link>
             <Link

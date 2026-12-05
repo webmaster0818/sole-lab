@@ -46,7 +46,7 @@ const breadcrumbStructuredData = {
 };
 
 const points = [{"t": "衝撃吸収で関節をいたわる", "b": "着地衝撃が股関節に響くため、かかとのクッション性が高いインソールが向いています。"}, {"t": "アーチサポートで歩行を安定", "b": "土踏まずを支えると足元が安定し、骨盤・股関節の余計な傾きを抑える助けになります。"}, {"t": "左右差への配慮は専門家と", "b": "脚長差が疑われる場合、自己流の補高は逆効果になりがちです。整形外科や義肢装具士の指導のもとで調整してください。"}];
-const related = [{"href": "/articles/o-leg-insole/", "label": "O脚改善インソール"}, {"href": "/articles/pelvis-correction/", "label": "骨盤のインソール"}, {"href": "/articles/sciatica-insole/", "label": "坐骨神経痛のインソール"}, {"href": "/articles/knee-pain/", "label": "膝の痛みのインソール"}];
+const related = [{"href": "/articles/o-leg-insole/", "label": "O脚が気になる人のインソールの選び方"}, {"href": "/articles/pelvis-correction/", "label": "骨盤のインソール"}, {"href": "/articles/sciatica-insole/", "label": "坐骨神経痛のインソール"}, {"href": "/articles/knee-pain/", "label": "膝の痛みのインソール"}];
 
 export default function HipPainPage() {
   return (

@@ -803,7 +803,7 @@ export default function BunionInsolePage() {
               className="block p-4 border border-[#e8ded6] rounded-xl hover:bg-[#faf7f3] transition-colors"
             >
               <p className="text-sm font-semibold text-gray-900">
-                O脚改善にインソールは効果ある？おすすめと選び方ガイド
+                O脚が気になる人のインソールの選び方【公式で確かめられる範囲】
               </p>
             </Link>
             <Link
