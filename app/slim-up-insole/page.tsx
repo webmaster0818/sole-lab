@@ -5,6 +5,7 @@ import Breadcrumb from "../components/Breadcrumb";
 import OfficialCTA from "../components/OfficialCTA";
 import KeihyoNote from "../components/KeihyoNote";
 import VerificationNote from "../components/VerificationNote";
+import SupervisorSource from "../components/SupervisorSource";
 
 export const metadata: Metadata = {
   title:
@@ -218,6 +219,7 @@ export default function SlimUpInsolePage() {
         <div className="bg-[#faf7f3] border-l-4 border-[#8a6a4f] p-4 rounded-r-lg text-sm text-gray-700">
           <p className="font-bold text-gray-900 mb-1">この記事の結論</p>
           <p>スリムアップインソールは美容整体師・井上剛志氏監修のインソールです。土踏まずのサポートにより普段使わない足の筋肉を活性化し、歩行時の姿勢改善をサポートします。価格は単品6,980円（税込）。</p>
+          <SupervisorSource className="mt-2" />
         </div>
         <div className="text-center my-8">
           <OfficialCTA product="slimup" />
@@ -440,6 +442,7 @@ export default function SlimUpInsolePage() {
           <p className="text-sm text-emerald-700 leading-relaxed">
             第三者の口コミが少ない現時点では、監修者（美容整体師・井上剛志氏）の情報がYouTubeで公開されていること、公式の返品ポリシー・サイズ案内が明示されていることなど、確認できる事実を判断材料にするのが現実的です。口コミの蓄積状況は今後も定期的に確認し、本ページを更新します。
           </p>
+          <SupervisorSource className="mt-2 !text-emerald-700" />
         </div>
       </section>
 
@@ -456,7 +459,7 @@ export default function SlimUpInsolePage() {
                 監修者：美容整体師 井上剛志とは
               </h3>
               <p className="text-sm text-gray-600 leading-relaxed">
-                井上剛志氏はYouTubeチャンネル「アピアランスTV」を運営する美容整体師で、チャンネル登録者数は136万人超です（公式の商品ページの表記。注記として「2024年4月2日時点・メーカー調べ」とあります）。公式の商品ページには「美容整体師『井上剛志監修』」と明記されています（2026年11月25日確認）。
+                井上剛志氏はYouTubeチャンネル「アピアランスTV」を運営する美容整体師で、チャンネル登録者数は136万人超です（公式の商品ページの表記。注記として「2024年4月2日時点・メーカー調べ」とあります）。公式の商品ページには「美容整体師『井上剛志監修』」と明記されています（2026年12月7日確認）。
               </p>
             </div>
 
