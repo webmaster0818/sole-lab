@@ -1102,38 +1102,9 @@ export default function RankingPage() {
             <h3 className="text-base md:text-lg font-bold text-gray-900 mb-4">
               (5) 効果実感までの期間
             </h3>
-            <p className="text-sm text-gray-600 leading-relaxed mb-3">
-              効果実感までの期間は個人差が大きいですが、口コミを分析すると以下の傾向が見られます。
-            </p>
-            <ul className="space-y-2 text-sm text-gray-600 mb-3">
-              <li className="flex items-start gap-2">
-                <span className="text-[#8a6a4f] mt-0.5 shrink-0 font-bold">
-                  1〜2週間
-                </span>
-                <span>
-                  歩行時の感覚の変化、姿勢の意識向上を実感する方が多い時期
-                </span>
-              </li>
-              <li className="flex items-start gap-2">
-                <span className="text-[#8a6a4f] mt-0.5 shrink-0 font-bold">
-                  1〜2ヶ月
-                </span>
-                <span>
-                  足の疲れの軽減、歩行の安定感を実感。周囲から姿勢の変化を指摘されるケースも
-                </span>
-              </li>
-              <li className="flex items-start gap-2">
-                <span className="text-[#8a6a4f] mt-0.5 shrink-0 font-bold">
-                  2〜3ヶ月
-                </span>
-                <span>
-                  ボディラインの変化を感じ始める方も。ただし食事管理・運動との併用が前提
-                </span>
-              </li>
-            </ul>
             <p className="text-sm text-gray-600 leading-relaxed">
-              いずれの商品も「最低1〜3ヶ月の継続使用」が推奨されています。
-              毎日の通勤や買い物など、歩く機会が多い方ほど効果を実感しやすい傾向があります。
+              効果を実感するまでの期間について、当サイトでは出典を示せる目安を確認できていないため、期間の目安は記載していません（当サイトは商品を使用しておらず、口コミの集計もしていません）。
+              交換の目安としては、ピットソールの公式ショップが3〜6か月を案内しています（2026年11月21日確認）。
             </p>
           </div>
 
@@ -1460,18 +1431,16 @@ export default function RankingPage() {
               <p className="text-sm text-gray-600 leading-relaxed">
                 インソール単体に頼るのではなく、バランスの良い食事や適度な運動と組み合わせることで、
                 より効果的なダイエットにつながります。
-                インソールで姿勢が改善されると、運動のフォームも改善され、トレーニング効果もアップします。
               </p>
             </div>
 
             <div className="bg-white border border-gray-200 rounded-lg p-5">
               <p className="text-sm font-bold text-gray-900 mb-2">
-                最低3ヶ月は継続する
+                短い期間で判断しない
               </p>
               <p className="text-sm text-gray-600 leading-relaxed">
-                1〜2週間で効果が感じられなくても、すぐに諦めないでください。
-                姿勢の変化は徐々に起こるものです。多くの口コミでも、効果を実感するまでに2〜3ヶ月かかったという声が多数あります。
-                まずは3ヶ月間、毎日使い続けることを目標にしてください。
+                効果を実感するまでの期間について、当サイトは出典を示せる目安を確認できていません。
+                使い始めて間もない時期の感じ方だけで判断せず、違和感や痛みがある場合は使用を中止してください。
               </p>
             </div>
           </div>
