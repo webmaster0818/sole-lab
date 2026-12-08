@@ -7,20 +7,20 @@ import FootArchDiagram from "../../components/FootArchDiagram";
 import InsoleTypeGuide from "../../components/InsoleTypeGuide";
 
 export const metadata: Metadata = {
-  title: "足底筋膜炎とインソール｜痛みを軽減する選び方ガイド",
-  description: "足底筋膜炎とインソールの関係を解説。足底筋膜炎の原因、インソールによる痛み軽減の仕組み、選び方のポイント、セルフケア方法まで紹介。ピットソール・ランウェイキュアソール・スリムアップインソールの比較も。",
+  title: "足底筋膜炎とインソール｜選び方・使い方と受診の目安",
+  description: "足底筋膜炎とインソールの関係を解説。インソールを選ぶときに見る点、使い始めの注意、整形外科を受診する目安を紹介。当サイトで扱う3商品の公式に足底筋膜炎への効果の記載がないことも明記しています。",
   alternates: { canonical: "https://sole-laboratory.com/articles/plantar-fasciitis/" },
-  openGraph: { images: ["/og-default.png"], title: "足底筋膜炎とインソール｜痛みを軽減する選び方ガイド", description: "足底筋膜炎とインソールの関係を解説。痛みを軽減するインソールの選び方ガイド。", url: "https://sole-laboratory.com/articles/plantar-fasciitis/", type: "article" },
+  openGraph: { images: ["/og-default.png"], title: "足底筋膜炎とインソール｜選び方・使い方と受診の目安", description: "足底筋膜炎とインソールの関係を解説。選び方・使い方と受診の目安。", url: "https://sole-laboratory.com/articles/plantar-fasciitis/", type: "article" },
 };
 
-const structuredData = { "@context": "https://schema.org", "@type": "Article", image: "https://sole-laboratory.com/og-image.png", headline: "足底筋膜炎とインソール｜痛みを軽減する選び方ガイド", description: "足底筋膜炎とインソールの関係を解説。痛みを軽減するインソールの選び方ガイド。", author: { "@type": "Organization", name: "ソールラボ 編集部", url: "https://sole-laboratory.com/about/" }, publisher: { "@type": "Organization", name: "ソールラボ", url: "https://sole-laboratory.com" }, datePublished: "2026-05-17", dateModified: "2026-05-17" };
+const structuredData = { "@context": "https://schema.org", "@type": "Article", image: "https://sole-laboratory.com/og-image.png", headline: "足底筋膜炎とインソール｜選び方・使い方と受診の目安", description: "足底筋膜炎とインソールの関係を解説。選び方・使い方と受診の目安。", author: { "@type": "Organization", name: "ソールラボ 編集部", url: "https://sole-laboratory.com/about/" }, publisher: { "@type": "Organization", name: "ソールラボ", url: "https://sole-laboratory.com" }, datePublished: "2026-05-17", dateModified: "2026-12-08" };
 
 const faqStructuredData = { "@context": "https://schema.org", "@type": "FAQPage", mainEntity: [
-  { "@type": "Question", name: "足底筋膜炎にインソールは効果がありますか？", acceptedAnswer: { "@type": "Answer", text: "はい、適切なインソールは足底筋膜炎の痛み軽減に効果的です。アーチサポートにより足底筋膜への過度な牽引力を軽減し、クッション性のある素材がかかとへの衝撃を吸収します。ただし重症の場合はインソールだけでなく医療機関での治療が必要です。" } },
-  { "@type": "Question", name: "足底筋膜炎用のインソールはどんな特徴がありますか？", acceptedAnswer: { "@type": "Answer", text: "足底筋膜炎用のインソールに求められる特徴は、適度な硬さの内側縦アーチサポート、かかと部分の厚いクッション材、深めのヒールカップによるかかとの安定化、足底筋膜の伸張を抑えるやや硬めの中足部です。柔らかすぎるインソールは逆効果になることもあります。" } },
-  { "@type": "Question", name: "足底筋膜炎の朝一歩目の痛みにインソールは効きますか？", acceptedAnswer: { "@type": "Answer", text: "朝一歩目の痛み（ファーストステップペイン）は足底筋膜炎の代表的な症状です。インソールは就寝中に短縮した足底筋膜への急激なストレスを緩和する効果があります。起床後すぐにインソール入りの室内履きを使用することで、朝の痛みを軽減できます。" } },
-  { "@type": "Question", name: "足底筋膜炎はどのくらいで治りますか？", acceptedAnswer: { "@type": "Answer", text: "足底筋膜炎の回復期間は個人差が大きく、軽度であれば2〜4週間、中等度で2〜3ヶ月、重度の場合は6ヶ月以上かかることもあります。インソールの使用、ストレッチ、生活習慣の改善を組み合わせることで回復を早めることができます。" } },
-  { "@type": "Question", name: "足底筋膜炎の予防方法はありますか？", acceptedAnswer: { "@type": "Answer", text: "予防にはアーチサポート付きインソールの使用、ふくらはぎと足底のストレッチ、適切な体重管理、クッション性のある靴の着用、急激な運動量の増加を避けることが効果的です。立ち仕事の方は特に日頃からのケアが重要です。" } },
+  { "@type": "Question", name: "足底筋膜炎にインソールは効果がありますか？", acceptedAnswer: { "@type": "Answer", text: "インソールで痛みが変わるかは足の形や症状によって異なり、当サイトでは効果を言い切れません。当サイトで扱う3商品（ピットソール・ランウェイキュアソール・スリムアップインソール）の公式サイトにも、足底筋膜炎への効果の記載はありません（2026年12月8日確認）。痛みが続く場合は整形外科を受診してください。" } },
+  { "@type": "Question", name: "足底筋膜炎用のインソールはどんな特徴がありますか？", acceptedAnswer: { "@type": "Answer", text: "足底筋膜炎向けとして販売されているインソールでは、土踏まずを支えるアーチサポート、かかとのクッション、かかとを包む形状などがよく挙げられます。どれが自分に合うかは症状によって違うため、医療機関でインソール（足底板）について相談する方法もあります。" } },
+  { "@type": "Question", name: "足底筋膜炎の朝一歩目の痛みにインソールは効きますか？", acceptedAnswer: { "@type": "Answer", text: "朝起きて最初の一歩が痛むのは足底筋膜炎でよく知られる症状ですが、インソールで和らぐかどうかは当サイトでは言い切れません。痛みが続く・強くなる場合は整形外科を受診してください。" } },
+  { "@type": "Question", name: "足底筋膜炎はどのくらいで治りますか？", acceptedAnswer: { "@type": "Answer", text: "回復までの期間は症状や原因によって大きく異なり、当サイトでは目安の期間を示せません。治療の方針と期間は整形外科で確認してください。" } },
+  { "@type": "Question", name: "足底筋膜炎の予防方法はありますか？", acceptedAnswer: { "@type": "Answer", text: "一般には、足に合った靴を選ぶ、急に運動量を増やさない、ふくらはぎや足裏をストレッチするといった方法が挙げられます。インソールで予防できるかは当サイトでは言い切れません。" } },
 ] };
 
 const breadcrumbStructuredData = { "@context": "https://schema.org", "@type": "BreadcrumbList", itemListElement: [
@@ -47,9 +47,9 @@ export default function PlantarFasciitisPage() {
             痛みを軽減する選び方ガイド
           </h1>
           <p className="text-sm md:text-base text-gray-600 max-w-2xl mx-auto leading-relaxed">
-            朝起きた瞬間のかかとの激痛。足底筋膜炎は正しいケアで改善できます。
+            朝起きた瞬間のかかとの痛み。インソールを選ぶ前に知っておきたいこと。
             <br className="hidden md:block" />
-            インソールによる痛み軽減の仕組みと選び方を詳しく解説します。
+            インソールの選び方・使い方と、整形外科を受診する目安をまとめます。
           </p>
         </div>
       </section>
@@ -63,7 +63,7 @@ export default function PlantarFasciitisPage() {
       <div className="max-w-4xl mx-auto px-4 mt-4">
         <div className="bg-[#faf7f3] border-l-4 border-[#8a6a4f] p-4 rounded-r-lg text-sm text-gray-700">
           <p className="font-bold text-gray-900 mb-1">この記事の結論</p>
-          <p>足底筋膜炎にインソールは効果的です。アーチサポートで足裏の負荷を分散し、かかとへの衝撃を吸収することで痛みを軽減できます。ただし、症状が改善しない場合は整形外科を受診してください。</p>
+          <p>インソールで足底筋膜炎の痛みが変わるかは足の形や症状によって異なり、当サイトでは効果を言い切れません。当サイトで扱う3商品の公式サイトにも足底筋膜炎への効果の記載はありません（2026年12月8日確認）。痛みが続く場合は、インソールを選ぶ前に整形外科を受診してください。</p>
         </div>
       </div>
 
@@ -111,20 +111,20 @@ export default function PlantarFasciitisPage() {
         </section>
 
         <section id="mechanism" className="mb-14">
-          <h2 className="text-lg md:text-2xl font-bold text-gray-900 border-l-4 border-[#8a6a4f] pl-3 mb-6">インソールが足底筋膜炎に効く仕組み</h2>
-          <p className="text-sm md:text-base text-gray-700 leading-relaxed mb-6">インソールは以下のメカニズムで足底筋膜炎の症状を軽減します。</p>
+          <h2 className="text-lg md:text-2xl font-bold text-gray-900 border-l-4 border-[#8a6a4f] pl-3 mb-6">足底筋膜炎向けインソールがねらっていること</h2>
+          <p className="text-sm md:text-base text-gray-700 leading-relaxed mb-6">足底筋膜炎向けとして販売されているインソールは、一般に次の4点をねらった作りになっています。実際に痛みが変わるかは人によって異なり、当サイトでは言い切れません。</p>
 
           <h3 className="text-base md:text-lg font-bold text-gray-900 mb-3">アーチサポートによる牽引力の軽減</h3>
-          <p className="text-sm md:text-base text-gray-700 leading-relaxed mb-4">足底筋膜炎の痛みの主原因は、アーチが低下した状態で足底筋膜が過度に引き伸ばされることです。内側縦アーチをサポートするインソールは、アーチを適切な高さで支えることで足底筋膜への牽引力を軽減し、炎症部位へのストレスを減少させます。</p>
+          <p className="text-sm md:text-base text-gray-700 leading-relaxed mb-4">足底筋膜炎の痛みの主原因は、アーチが低下した状態で足底筋膜が過度に引き伸ばされることです。内側縦アーチを支えるインソールは、足底筋膜が引き伸ばされる負担を減らすことをねらった作りです。</p>
 
           <h3 className="text-base md:text-lg font-bold text-gray-900 mb-3">かかとへの衝撃吸収</h3>
-          <p className="text-sm md:text-base text-gray-700 leading-relaxed mb-4">足底筋膜炎では、かかとの付着部に最も強い痛みが出ます。かかと部分に厚いクッション素材が配置されたインソールは、着地時の衝撃を吸収し、痛みの発生点であるかかとの付着部への負荷を直接軽減します。</p>
+          <p className="text-sm md:text-base text-gray-700 leading-relaxed mb-4">足底筋膜炎では、かかとの付着部に最も強い痛みが出ます。かかと部分にクッション素材を使ったインソールは、着地時の衝撃をやわらげることをねらった作りです。</p>
 
           <h3 className="text-base md:text-lg font-bold text-gray-900 mb-3">荷重分散による負担の均等化</h3>
-          <p className="text-sm md:text-base text-gray-700 leading-relaxed mb-4">インソールは足裏全体で均等に体重を支えるよう設計されています。かかとに集中していた荷重が足裏全体に分散されることで、足底筋膜の付着部への集中的なストレスが緩和されます。</p>
+          <p className="text-sm md:text-base text-gray-700 leading-relaxed mb-4">足裏全体で体重を受けるように作られたインソールは、かかとに荷重が集中しないようにすることをねらっています。</p>
 
           <h3 className="text-base md:text-lg font-bold text-gray-900 mb-3">ヒールカップによるかかとの安定化</h3>
-          <p className="text-sm md:text-base text-gray-700 leading-relaxed mb-6">深めのヒールカップはかかとの脂肪パッドを集めて厚くする効果があります。加齢で薄くなったかかとの脂肪パッドを補い、天然のクッション機能を補強します。またかかとの左右のブレを防止し、安定した着地を実現します。</p>
+          <p className="text-sm md:text-base text-gray-700 leading-relaxed mb-6">深めのヒールカップは、かかとを包んで着地時の左右のブレを抑えることをねらった形状です。</p>
         </section>
 
         <section id="choose" className="mb-14">
@@ -132,11 +132,11 @@ export default function PlantarFasciitisPage() {
           <div className="space-y-4">
             <div className="bg-white border border-gray-200 rounded-xl p-5 md:p-6 shadow-sm">
               <div className="flex items-center gap-3 mb-3"><span className="flex-shrink-0 w-8 h-8 bg-[#8a6a4f] text-white rounded-full flex items-center justify-center text-sm font-bold">1</span><h3 className="text-base md:text-lg font-bold text-gray-900">適度な硬さのアーチサポート</h3></div>
-              <p className="text-sm md:text-base text-gray-700 leading-relaxed">足底筋膜炎には、やや硬めのアーチサポートが効果的です。柔らかすぎるとアーチが沈み込んで足底筋膜の牽引を防げません。逆に硬すぎると足裏に痛みが出る場合があります。手で押してやや抵抗を感じる程度の硬さが理想的です。</p>
+              <p className="text-sm md:text-base text-gray-700 leading-relaxed">足底筋膜炎向けの商品では、やや硬めのアーチサポートを特徴にしたものが多く見られます。柔らかすぎるとアーチが沈み込んで足底筋膜の牽引を防げません。逆に硬すぎると足裏に痛みが出る場合があります。合う硬さは人によって違うため、痛みが出る場合は使用をやめてください。</p>
             </div>
             <div className="bg-white border border-gray-200 rounded-xl p-5 md:p-6 shadow-sm">
               <div className="flex items-center gap-3 mb-3"><span className="flex-shrink-0 w-8 h-8 bg-[#8a6a4f] text-white rounded-full flex items-center justify-center text-sm font-bold">2</span><h3 className="text-base md:text-lg font-bold text-gray-900">かかと部分の十分なクッション</h3></div>
-              <p className="text-sm md:text-base text-gray-700 leading-relaxed">かかとは痛みの中心部です。かかと部分に厚みのある衝撃吸収素材（EVA、ジェル、高密度フォームなど）が配置されていることが必須条件です。かかとへの衝撃を最低20%以上軽減できる素材が理想的です。</p>
+              <p className="text-sm md:text-base text-gray-700 leading-relaxed">かかとは痛みの中心部です。かかと部分に衝撃吸収素材（EVA、ジェル、高密度フォームなど）が使われているかを、商品の仕様で確認してください。</p>
             </div>
             <div className="bg-white border border-gray-200 rounded-xl p-5 md:p-6 shadow-sm">
               <div className="flex items-center gap-3 mb-3"><span className="flex-shrink-0 w-8 h-8 bg-[#8a6a4f] text-white rounded-full flex items-center justify-center text-sm font-bold">3</span><h3 className="text-base md:text-lg font-bold text-gray-900">深めのヒールカップ</h3></div>
@@ -144,7 +144,7 @@ export default function PlantarFasciitisPage() {
             </div>
             <div className="bg-white border border-gray-200 rounded-xl p-5 md:p-6 shadow-sm">
               <div className="flex items-center gap-3 mb-3"><span className="flex-shrink-0 w-8 h-8 bg-[#8a6a4f] text-white rounded-full flex items-center justify-center text-sm font-bold">4</span><h3 className="text-base md:text-lg font-bold text-gray-900">フルレングス（全長）タイプ</h3></div>
-              <p className="text-sm md:text-base text-gray-700 leading-relaxed">足底筋膜はかかとから足指の付け根まで伸びているため、足裏全体をカバーするフルレングスタイプのインソールが効果的です。ハーフインソール（かかとだけ）では足底筋膜全体へのサポートが不十分になります。</p>
+              <p className="text-sm md:text-base text-gray-700 leading-relaxed">足底筋膜はかかとから足指の付け根まで伸びているため、足裏全体をカバーするフルレングスタイプのインソールを選ぶ人が多くいます。ハーフインソール（かかとだけ）では足底筋膜全体へのサポートが不十分になります。</p>
             </div>
           </div>
         </section>
@@ -153,88 +153,52 @@ export default function PlantarFasciitisPage() {
           <h2 className="text-lg md:text-2xl font-bold text-gray-900 border-l-4 border-[#8a6a4f] pl-3 mb-6">インソールの正しい使い方と注意点</h2>
           <div className="space-y-4">
             <div className="bg-white border border-gray-200 rounded-lg p-4"><h3 className="text-sm md:text-base font-bold text-gray-900 mb-2">最初は短時間から始める</h3><p className="text-sm text-gray-700 leading-relaxed">足底筋膜炎の痛みがある状態で急にインソールを終日使用すると、かえって症状が悪化することがあります。最初は1〜2時間から始め、3〜5日かけて徐々に使用時間を延ばしていってください。</p></div>
-            <div className="bg-white border border-gray-200 rounded-lg p-4"><h3 className="text-sm md:text-base font-bold text-gray-900 mb-2">室内履きにもインソールを入れる</h3><p className="text-sm text-gray-700 leading-relaxed">自宅でのフローリング上の素足歩行は足底筋膜炎を悪化させます。室内用スリッパやサンダルにもインソールを入れるか、アーチサポート付きの室内履きを使用してください。特に朝起きてすぐの歩行時にサポートがあると、ファーストステップペインの軽減に効果的です。</p></div>
-            <div className="bg-white border border-gray-200 rounded-lg p-4"><h3 className="text-sm md:text-base font-bold text-gray-900 mb-2">靴の選び方も見直す</h3><p className="text-sm text-gray-700 leading-relaxed">いくら良いインソールを入れても、靴自体に問題があると効果が半減します。靴底が薄くクッション性のない靴、履き古してソールがすり減った靴は避けてください。インソールの効果を最大限に発揮するには、ある程度クッション性のあるスニーカータイプの靴がおすすめです。</p></div>
+            <div className="bg-white border border-gray-200 rounded-lg p-4"><h3 className="text-sm md:text-base font-bold text-gray-900 mb-2">室内履きにもインソールを入れる</h3><p className="text-sm text-gray-700 leading-relaxed">自宅での素足歩行が負担になると感じる場合は、室内用スリッパやサンダルにインソールを入れるか、アーチサポート付きの室内履きを使う方法があります。</p></div>
+            <div className="bg-white border border-gray-200 rounded-lg p-4"><h3 className="text-sm md:text-base font-bold text-gray-900 mb-2">靴の選び方も見直す</h3><p className="text-sm text-gray-700 leading-relaxed">インソールを入れても、靴自体が合っていないと足への負担は変わりにくくなります。靴底が薄くクッション性のない靴、履き古してソールがすり減った靴は避けてください。インソールを使うなら、ある程度クッション性のあるスニーカータイプの靴が組み合わせやすいです。</p></div>
             <div className="bg-white border border-gray-200 rounded-lg p-4"><h3 className="text-sm md:text-base font-bold text-gray-900 mb-2">痛みが増す場合は使用を中止する</h3><p className="text-sm text-gray-700 leading-relaxed">インソール使用後に痛みが以前より強くなった場合は、アーチサポートの高さや硬さが合っていない可能性があります。一旦使用を中止し、別のインソールを試すか、医療機関でオーダーメイドインソールの作製を相談してください。</p></div>
           </div>
         </section>
 
         <section id="self-care" className="mb-14">
           <h2 className="text-lg md:text-2xl font-bold text-gray-900 border-l-4 border-[#8a6a4f] pl-3 mb-6">インソールと併用したいセルフケア</h2>
-          <p className="text-sm md:text-base text-gray-700 leading-relaxed mb-6">インソールだけでなく、以下のセルフケアを組み合わせることで回復を早められます。</p>
+          <p className="text-sm md:text-base text-gray-700 leading-relaxed mb-6">一般に紹介されているセルフケアです。痛みが強いときは無理に行わず、整形外科で相談してください。</p>
           <div className="space-y-4">
-            <div className="bg-white border border-gray-200 rounded-lg p-4"><h3 className="text-sm md:text-base font-bold text-gray-900 mb-2">足底筋膜ストレッチ</h3><p className="text-sm text-gray-700 leading-relaxed">椅子に座った状態で痛い方の足を反対側の膝の上に乗せ、手で足指を反らせて土踏まずが伸びるのを感じましょう。30秒キープを5回、朝・昼・夜の3回行います。特に朝起きる前にベッドの中で行うと、ファーストステップペインの予防に効果的です。</p></div>
-            <div className="bg-white border border-gray-200 rounded-lg p-4"><h3 className="text-sm md:text-base font-bold text-gray-900 mb-2">ふくらはぎのストレッチ</h3><p className="text-sm text-gray-700 leading-relaxed">ふくらはぎ（腓腹筋とヒラメ筋）の硬さは足底筋膜炎の大きな要因です。壁に手をつき、伸ばしたい方の足を後ろに引いてふくらはぎを伸ばします。膝を伸ばした状態で30秒、膝を軽く曲げた状態で30秒、それぞれ3セット行ってください。</p></div>
-            <div className="bg-white border border-gray-200 rounded-lg p-4"><h3 className="text-sm md:text-base font-bold text-gray-900 mb-2">ゴルフボールマッサージ</h3><p className="text-sm text-gray-700 leading-relaxed">ゴルフボールを足裏の下に置き、前後に転がしてセルフマッサージを行います。足底筋膜の血流を改善し、硬くなった組織をほぐす効果があります。痛みを感じない程度の圧で、片足2〜3分ずつ行ってください。冷凍したペットボトルを使うとアイシング効果も得られます。</p></div>
-            <div className="bg-white border border-gray-200 rounded-lg p-4"><h3 className="text-sm md:text-base font-bold text-gray-900 mb-2">体重管理</h3><p className="text-sm text-gray-700 leading-relaxed">体重が増加すると足底筋膜への負荷が直接的に増加します。1kg体重が減ると足底にかかる荷重は歩行時に1.5kg、ランニング時に3kg軽減されます。適正体重の維持は足底筋膜炎の予防と治療の両面で重要です。</p></div>
+            <div className="bg-white border border-gray-200 rounded-lg p-4"><h3 className="text-sm md:text-base font-bold text-gray-900 mb-2">足底筋膜ストレッチ</h3><p className="text-sm text-gray-700 leading-relaxed">椅子に座った状態で痛い方の足を反対側の膝の上に乗せ、手で足指を反らせて土踏まずが伸びるのを感じましょう。30秒キープを5回、朝・昼・夜の3回行います。朝起きる前にベッドの中で行う方法もよく紹介されています。</p></div>
+            <div className="bg-white border border-gray-200 rounded-lg p-4"><h3 className="text-sm md:text-base font-bold text-gray-900 mb-2">ふくらはぎのストレッチ</h3><p className="text-sm text-gray-700 leading-relaxed">ふくらはぎ（腓腹筋とヒラメ筋）が硬いことは、足底筋膜炎と関係がある要因の一つとして挙げられます。壁に手をつき、伸ばしたい方の足を後ろに引いてふくらはぎを伸ばします。膝を伸ばした状態で30秒、膝を軽く曲げた状態で30秒、それぞれ3セット行ってください。</p></div>
+            <div className="bg-white border border-gray-200 rounded-lg p-4"><h3 className="text-sm md:text-base font-bold text-gray-900 mb-2">ゴルフボールマッサージ</h3><p className="text-sm text-gray-700 leading-relaxed">ゴルフボールを足裏の下に置き、前後に転がしてセルフマッサージを行います。足裏をほぐす方法として紹介されています。痛みを感じない程度の圧で、片足2〜3分ずつ行ってください。冷凍したペットボトルを使うとアイシング効果も得られます。</p></div>
+            <div className="bg-white border border-gray-200 rounded-lg p-4"><h3 className="text-sm md:text-base font-bold text-gray-900 mb-2">体重管理</h3><p className="text-sm text-gray-700 leading-relaxed">体重が増加すると足底筋膜への負荷が直接的に増加します。体重の管理は、足への負担を考えるうえで一般に挙げられる項目です。</p></div>
           </div>
         </section>
 
         <section id="recommend" className="mb-14">
-          <h2 className="text-lg md:text-2xl font-bold text-gray-900 border-l-4 border-[#8a6a4f] pl-3 mb-6">おすすめインソール3選</h2>
-          <p className="text-sm md:text-base text-gray-700 leading-relaxed mb-6">足底筋膜炎のケアに適したインソールを紹介します。</p>
-
-          <div className="bg-white border-2 border-[#8a6a4f] rounded-xl p-5 md:p-6 mb-6 shadow-sm relative">
-            <span className="absolute -top-3 left-4 bg-[#8a6a4f] text-white text-xs font-bold px-3 py-1 rounded-full">足底筋膜炎ケアに</span>
-            <h3 className="text-base md:text-xl font-bold text-gray-900 mt-2 mb-3">ピットソール（Pitsole）</h3>
-            <p className="text-sm md:text-base text-gray-700 leading-relaxed mb-3">世界特許の3点サポート構造が内側縦アーチを適切に支え、足底筋膜への過度な牽引力を軽減します。足底筋膜炎の根本原因であるアーチの崩れを包括的にケアし、痛みの軽減と再発予防の両方に役立つ設計です。</p>
-            <ul className="text-sm text-gray-700 space-y-1 mb-4">
-              <li className="flex items-start gap-2"><span className="text-[#8a6a4f] font-bold mt-0.5">+</span><span>3点サポートで足底筋膜への牽引力を効果的に軽減</span></li>
-              <li className="flex items-start gap-2"><span className="text-[#8a6a4f] font-bold mt-0.5">+</span><span>アーチ崩れの根本原因にアプローチ</span></li>
-              <li className="flex items-start gap-2"><span className="text-[#8a6a4f] font-bold mt-0.5">+</span><span>3点サポートでアーチを支える設計</span></li>
-            </ul>
-            <Link href="/pitsole/" className="inline-block text-sm font-bold text-[#8a6a4f] hover:underline">ピットソールの詳細レビューを見る &rarr;</Link>
-          </div>
-
-          <div className="bg-white border-2 border-gray-200 rounded-xl p-5 md:p-6 mb-6 shadow-sm relative">
-            <span className="absolute -top-3 left-4 bg-gray-700 text-white text-xs font-bold px-3 py-1 rounded-full">姿勢改善でケア</span>
-            <h3 className="text-base md:text-xl font-bold text-gray-900 mt-2 mb-3">ランウェイキュアソール（RUNWAY CURE SOLE）</h3>
-            <p className="text-sm md:text-base text-gray-700 leading-relaxed mb-3">歩行姿勢の改善により足裏への荷重パターンを最適化し、足底筋膜の特定部位に集中するストレスを分散します。</p>
-            <ul className="text-sm text-gray-700 space-y-1 mb-4">
-              <li className="flex items-start gap-2"><span className="text-[#8a6a4f] font-bold mt-0.5">+</span><span>歩行姿勢改善で足底への荷重パターンを最適化</span></li>
-              <li className="flex items-start gap-2"><span className="text-[#8a6a4f] font-bold mt-0.5">+</span><span>M（22.5〜23.5cm）・L（24.0〜25.0cm）の2サイズ展開</span></li>
-              <li className="flex items-start gap-2"><span className="text-[#8a6a4f] font-bold mt-0.5">+</span><span>日中の長時間使用でも快適</span></li>
-            </ul>
-            <Link href="/runway-cure-sole/" className="inline-block text-sm font-bold text-[#8a6a4f] hover:underline">ランウェイキュアソールの詳細レビューを見る &rarr;</Link>
-          </div>
-
-          <div className="bg-white border-2 border-gray-200 rounded-xl p-5 md:p-6 mb-6 shadow-sm relative">
-            <span className="absolute -top-3 left-4 bg-gray-700 text-white text-xs font-bold px-3 py-1 rounded-full">重心改善</span>
-            <h3 className="text-base md:text-xl font-bold text-gray-900 mt-2 mb-3">スリムアップインソール（Slim Up Insole）</h3>
-            <p className="text-sm md:text-base text-gray-700 leading-relaxed mb-3">美容整体師監修の正しい重心移動により、かかとへの荷重集中を防ぎ、足底筋膜の付着部へのストレスを軽減します。体重管理（ダイエット）効果も期待でき、足底筋膜炎の原因の一つである体重増加対策にもなります。</p>
-            <ul className="text-sm text-gray-700 space-y-1 mb-4">
-              <li className="flex items-start gap-2"><span className="text-[#8a6a4f] font-bold mt-0.5">+</span><span>重心改善でかかと付着部へのストレスを軽減</span></li>
-              <li className="flex items-start gap-2"><span className="text-[#8a6a4f] font-bold mt-0.5">+</span><span>ダイエット効果で体重管理にも貢献</span></li>
-              <li className="flex items-start gap-2"><span className="text-[#8a6a4f] font-bold mt-0.5">+</span><span>足底筋膜炎の複合的な原因にアプローチ</span></li>
-            </ul>
-            <Link href="/slim-up-insole/" className="inline-block text-sm font-bold text-[#8a6a4f] hover:underline">スリムアップインソールの詳細レビューを見る &rarr;</Link>
-          </div>
-
+          <h2 className="text-lg md:text-2xl font-bold text-gray-900 border-l-4 border-[#8a6a4f] pl-3 mb-6">当サイトで扱う3商品と足底筋膜炎</h2>
+          <p className="text-sm md:text-base text-gray-700 leading-relaxed mb-4">当サイトで扱う3商品は、いずれも公式サイトに足底筋膜炎への効果の記載がありません（2026年12月8日確認）。足底筋膜炎の対策として選ぶ商品ではないため、痛みがある方は整形外科で相談してください。公式に記載のある範囲の仕様は次のとおりです。</p>
+          <ul className="text-sm md:text-base text-gray-700 space-y-2 mb-6">
+            <li><Link href="/pitsole/" className="text-[#8a6a4f] font-bold hover:underline">ピットソール</Link>：3点で足裏を支える構造（特許取得）。サイズはXS〜Lの4サイズ（21.0〜27.5cm）。</li>
+            <li><Link href="/runway-cure-sole/" className="text-[#8a6a4f] font-bold hover:underline">ランウェイキュアソール</Link>：3点アーチサポート設計。サイズはM（22.5〜23.5cm）・L（24.0〜25.0cm）の2サイズ。</li>
+            <li><Link href="/slim-up-insole/" className="text-[#8a6a4f] font-bold hover:underline">スリムアップインソール</Link>：美容整体師「井上剛志監修」と公式に記載。</li>
+          </ul>
           <div className="bg-[#faf7f3] border border-[#e8ded6] rounded-lg p-4"><p className="text-sm text-gray-700 leading-relaxed">3商品の料金・機能・口コミを一覧で比較したい方は<Link href="/ranking/" className="text-[#8a6a4f] font-bold hover:underline">おすすめランキングページ</Link>をご覧ください。</p></div>
         </section>
 
         <section id="faq" className="mb-14">
           <h2 className="text-lg md:text-2xl font-bold text-gray-900 border-l-4 border-[#8a6a4f] pl-3 mb-6">よくある質問（FAQ）</h2>
           <div className="space-y-4">
-            <details className="group bg-white border border-gray-200 rounded-lg"><summary className="cursor-pointer p-4 text-sm md:text-base font-bold text-gray-900 flex items-center justify-between">足底筋膜炎にインソールは効果がありますか？<span className="ml-2 text-gray-400 group-open:rotate-180 transition-transform">&#9662;</span></summary><div className="px-4 pb-4 text-sm text-gray-700 leading-relaxed">はい、適切なインソールは足底筋膜炎の痛み軽減に効果的です。アーチサポートにより足底筋膜への牽引力を軽減し、クッション素材がかかとへの衝撃を吸収します。重症の場合は医療機関での治療も必要です。</div></details>
-            <details className="group bg-white border border-gray-200 rounded-lg"><summary className="cursor-pointer p-4 text-sm md:text-base font-bold text-gray-900 flex items-center justify-between">足底筋膜炎用のインソールはどんな特徴がありますか？<span className="ml-2 text-gray-400 group-open:rotate-180 transition-transform">&#9662;</span></summary><div className="px-4 pb-4 text-sm text-gray-700 leading-relaxed">適度な硬さのアーチサポート、かかと部分の厚いクッション材、深めのヒールカップ、やや硬めの中足部が特徴です。柔らかすぎるインソールは逆効果になることもあります。</div></details>
-            <details className="group bg-white border border-gray-200 rounded-lg"><summary className="cursor-pointer p-4 text-sm md:text-base font-bold text-gray-900 flex items-center justify-between">足底筋膜炎の朝一歩目の痛みにインソールは効きますか？<span className="ml-2 text-gray-400 group-open:rotate-180 transition-transform">&#9662;</span></summary><div className="px-4 pb-4 text-sm text-gray-700 leading-relaxed">起床後すぐにインソール入りの室内履きを使用することで、朝一歩目の痛みを軽減できます。就寝中に短縮した足底筋膜への急激なストレスを緩和する効果があります。</div></details>
-            <details className="group bg-white border border-gray-200 rounded-lg"><summary className="cursor-pointer p-4 text-sm md:text-base font-bold text-gray-900 flex items-center justify-between">足底筋膜炎はどのくらいで治りますか？<span className="ml-2 text-gray-400 group-open:rotate-180 transition-transform">&#9662;</span></summary><div className="px-4 pb-4 text-sm text-gray-700 leading-relaxed">軽度で2〜4週間、中等度で2〜3ヶ月、重度では6ヶ月以上かかることもあります。インソール、ストレッチ、生活習慣の改善を組み合わせると回復を早められます。</div></details>
-            <details className="group bg-white border border-gray-200 rounded-lg"><summary className="cursor-pointer p-4 text-sm md:text-base font-bold text-gray-900 flex items-center justify-between">足底筋膜炎の予防方法はありますか？<span className="ml-2 text-gray-400 group-open:rotate-180 transition-transform">&#9662;</span></summary><div className="px-4 pb-4 text-sm text-gray-700 leading-relaxed">アーチサポート付きインソールの使用、ふくらはぎと足底のストレッチ、適切な体重管理、クッション性のある靴の着用、急激な運動量の増加を避けることが効果的です。</div></details>
+            <details className="group bg-white border border-gray-200 rounded-lg"><summary className="cursor-pointer p-4 text-sm md:text-base font-bold text-gray-900 flex items-center justify-between">足底筋膜炎にインソールは効果がありますか？<span className="ml-2 text-gray-400 group-open:rotate-180 transition-transform">&#9662;</span></summary><div className="px-4 pb-4 text-sm text-gray-700 leading-relaxed">インソールで痛みが変わるかは足の形や症状によって異なり、当サイトでは効果を言い切れません。当サイトで扱う3商品（ピットソール・ランウェイキュアソール・スリムアップインソール）の公式サイトにも、足底筋膜炎への効果の記載はありません（2026年12月8日確認）。痛みが続く場合は整形外科を受診してください。</div></details>
+            <details className="group bg-white border border-gray-200 rounded-lg"><summary className="cursor-pointer p-4 text-sm md:text-base font-bold text-gray-900 flex items-center justify-between">足底筋膜炎用のインソールはどんな特徴がありますか？<span className="ml-2 text-gray-400 group-open:rotate-180 transition-transform">&#9662;</span></summary><div className="px-4 pb-4 text-sm text-gray-700 leading-relaxed">足底筋膜炎向けとして販売されているインソールでは、土踏まずを支えるアーチサポート、かかとのクッション、かかとを包む形状などがよく挙げられます。どれが自分に合うかは症状によって違うため、医療機関でインソール（足底板）について相談する方法もあります。</div></details>
+            <details className="group bg-white border border-gray-200 rounded-lg"><summary className="cursor-pointer p-4 text-sm md:text-base font-bold text-gray-900 flex items-center justify-between">足底筋膜炎の朝一歩目の痛みにインソールは効きますか？<span className="ml-2 text-gray-400 group-open:rotate-180 transition-transform">&#9662;</span></summary><div className="px-4 pb-4 text-sm text-gray-700 leading-relaxed">朝起きて最初の一歩が痛むのは足底筋膜炎でよく知られる症状ですが、インソールで和らぐかどうかは当サイトでは言い切れません。痛みが続く・強くなる場合は整形外科を受診してください。</div></details>
+            <details className="group bg-white border border-gray-200 rounded-lg"><summary className="cursor-pointer p-4 text-sm md:text-base font-bold text-gray-900 flex items-center justify-between">足底筋膜炎はどのくらいで治りますか？<span className="ml-2 text-gray-400 group-open:rotate-180 transition-transform">&#9662;</span></summary><div className="px-4 pb-4 text-sm text-gray-700 leading-relaxed">回復までの期間は症状や原因によって大きく異なり、当サイトでは目安の期間を示せません。治療の方針と期間は整形外科で確認してください。</div></details>
+            <details className="group bg-white border border-gray-200 rounded-lg"><summary className="cursor-pointer p-4 text-sm md:text-base font-bold text-gray-900 flex items-center justify-between">足底筋膜炎の予防方法はありますか？<span className="ml-2 text-gray-400 group-open:rotate-180 transition-transform">&#9662;</span></summary><div className="px-4 pb-4 text-sm text-gray-700 leading-relaxed">一般には、足に合った靴を選ぶ、急に運動量を増やさない、ふくらはぎや足裏をストレッチするといった方法が挙げられます。インソールで予防できるかは当サイトでは言い切れません。</div></details>
           </div>
         </section>
 
         <section id="summary" className="mb-14">
           <h2 className="text-lg md:text-2xl font-bold text-gray-900 border-l-4 border-[#8a6a4f] pl-3 mb-6">まとめ</h2>
-          <p className="text-sm md:text-base text-gray-700 leading-relaxed mb-4">足底筋膜炎は適切なケアで改善できる症状です。インソールによるアーチサポートと衝撃吸収は、痛みの軽減と再発予防の両方に効果的です。ストレッチや体重管理と組み合わせることで、回復をさらに早めることができます。</p>
-          <p className="text-sm md:text-base text-gray-700 leading-relaxed mb-6">痛みを我慢して放置すると慢性化し、治療期間が長引きます。早めのインソール導入とセルフケアの開始で、快適な歩行を取り戻してください。</p>
+          <p className="text-sm md:text-base text-gray-700 leading-relaxed mb-4">インソールで足底筋膜炎の痛みが変わるかは人によって異なり、当サイトでは効果を言い切れません。インソールを選ぶときは、アーチサポート・かかとのクッション・長さ（フルレングスか）を商品の仕様で確認し、使い始めは短時間から試してください。</p>
+          <p className="text-sm md:text-base text-gray-700 leading-relaxed mb-6">痛みが続く・強くなる場合は、自己判断で続けずに整形外科を受診してください。</p>
           <div className="bg-gray-50 border border-gray-200 rounded-xl p-5 md:p-6 mb-6">
-            <p className="text-sm font-bold text-gray-900 mb-3">足底筋膜炎ケアにおすすめのインソール</p>
-            <ul className="text-sm text-gray-700 space-y-2">
-              <li><Link href="/pitsole/" className="text-[#8a6a4f] font-bold hover:underline">ピットソール</Link>：3点サポートでアーチ崩れの根本原因にアプローチ。</li>
-              <li><Link href="/runway-cure-sole/" className="text-[#8a6a4f] font-bold hover:underline">ランウェイキュアソール</Link>：歩行姿勢改善で足底への荷重を最適化。</li>
-              <li><Link href="/slim-up-insole/" className="text-[#8a6a4f] font-bold hover:underline">スリムアップインソール</Link>：重心改善とダイエット効果で複合的にケア。</li>
-            </ul>
+            <p className="text-sm font-bold text-gray-900 mb-3">当サイトで扱う3商品について</p>
+            <p className="text-sm text-gray-700">3商品とも公式に足底筋膜炎への効果の記載はありません。仕様と価格は各商品ページ（<Link href="/pitsole/" className="text-[#8a6a4f] font-bold hover:underline">ピットソール</Link>・<Link href="/runway-cure-sole/" className="text-[#8a6a4f] font-bold hover:underline">ランウェイキュアソール</Link>・<Link href="/slim-up-insole/" className="text-[#8a6a4f] font-bold hover:underline">スリムアップインソール</Link>）でご確認ください。</p>
           </div>
           <div className="text-center"><Link href="/ranking/" className="inline-block bg-[#8a6a4f] text-white font-bold text-sm md:text-base px-8 py-3 rounded-full hover:bg-[#8a6a4f] transition-colors shadow-md">3商品の詳細比較ランキングを見る</Link></div>
         </section>
