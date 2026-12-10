@@ -804,7 +804,7 @@ export default function DietMechanismPage() {
                 </p>
                 <div className="flex flex-wrap gap-2 mt-3">
                   <span className="text-xs bg-[#faf7f3] text-[#c9a76c] px-2 py-1 rounded">
-                    整体師監修
+                    3アーチサポート
                   </span>
                   <span className="text-xs bg-[#faf7f3] text-[#c9a76c] px-2 py-1 rounded">
                     美姿勢サポート
@@ -901,7 +901,7 @@ export default function DietMechanismPage() {
                       設計の考え方
                     </td>
                     <td className="py-2 text-gray-900">特許技術（BMZ社）</td>
-                    <td className="py-2 text-gray-900">整体師監修</td>
+                    <td className="py-2 text-gray-900">3つのアーチを支える設計</td>
                     <td className="py-2 text-gray-900">傾斜理論</td>
                   </tr>
                   <tr className="border-b border-gray-100">
