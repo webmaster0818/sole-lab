@@ -15,10 +15,10 @@ const structuredData = { "@context": "https://schema.org", "@type": "Article", i
 
 const faqStructuredData = { "@context": "https://schema.org", "@type": "FAQPage", mainEntity: [
   { "@type": "Question", name: "外反母趾はなぜ女性に多いのですか？", acceptedAnswer: { "@type": "Answer", text: "女性に多い主な理由は、ヒールやパンプスなど先の細い靴の着用頻度が高いこと、女性ホルモンの影響で靭帯が柔らかく伸びやすいこと、男性に比べて筋力が弱く足のアーチを維持しにくいことの3点です。ただし近年は男性の外反母趾も増加傾向にあります。" } },
-  { "@type": "Question", name: "外反母趾はインソールで治りますか？", acceptedAnswer: { "@type": "Answer", text: "インソールで外反母趾を「完治」させることは困難ですが、進行を遅らせる、痛みを軽減する、さらなる悪化を予防するといった効果は期待できます。特に横アーチのサポートにより、中足骨の開きを抑制し、母趾への圧力を分散させることが重要です。" } },
+  { "@type": "Question", name: "外反母趾はインソールで治りますか？", acceptedAnswer: { "@type": "Answer", text: "インソールで外反母趾が治るとは言えません。インソールは足裏のアーチを下から支える道具で、症状にどの程度役立つかは人によって異なります。痛みや変形がある場合は、使う前に整形外科で相談してください。" } },
   { "@type": "Question", name: "外反母趾の初期症状はどのようなものですか？", acceptedAnswer: { "@type": "Answer", text: "初期症状としては、親指の付け根が少し外側に膨らんでいる、長時間歩くと親指の付け根が痛む、靴の内側が親指の付け根に当たって赤くなる、足の幅が以前より広がった気がする、などが挙げられます。角度が15度以上になると外反母趾と診断されます。" } },
   { "@type": "Question", name: "外反母趾を予防するための靴選びのポイントは？", acceptedAnswer: { "@type": "Answer", text: "つま先に1〜1.5cmの余裕がある靴を選ぶ、幅広タイプで足指が自由に動ける空間を確保する、ヒールは3cm以下に抑える、紐やベルトで足の甲をしっかり固定できるものを選ぶ、の4点が重要です。先の尖ったポインテッドトゥは避けてください。" } },
-  { "@type": "Question", name: "外反母趾の進行を止めるにはどうすればよいですか？", acceptedAnswer: { "@type": "Answer", text: "進行を止めるには、横アーチをサポートするインソールの使用、足指のグーパー体操やタオルギャザーなどの足指トレーニング、適切な靴選び、足指セパレーターの使用の4点を組み合わせることが効果的です。すでに痛みが強い場合は整形外科の受診をおすすめします。" } },
+  { "@type": "Question", name: "外反母趾の進行を止めるにはどうすればよいですか？", acceptedAnswer: { "@type": "Answer", text: "進行を確実に止める方法はありません。足に合う靴を選ぶこと、足指の運動、インソールや足指セパレーターの使用などを、整形外科で相談しながら組み合わせてください。すでに痛みが強い場合は早めに受診してください。" } },
 ] };
 
 const breadcrumbStructuredData = { "@context": "https://schema.org", "@type": "BreadcrumbList", itemListElement: [
@@ -61,7 +61,7 @@ export default function HalluxValgusPreventionPage() {
             <li><a href="#insole" className="hover:text-[#8a6a4f] transition-colors">3. インソールによる外反母趾ケア</a></li>
             <li><a href="#training" className="hover:text-[#8a6a4f] transition-colors">4. 足指トレーニングで予防する</a></li>
             <li><a href="#daily" className="hover:text-[#8a6a4f] transition-colors">5. 日常生活での予防ポイント</a></li>
-            <li><a href="#recommend" className="hover:text-[#8a6a4f] transition-colors">6. おすすめインソール3選</a></li>
+            <li><a href="#recommend" className="hover:text-[#8a6a4f] transition-colors">6. 当サイトで紹介しているインソール3商品</a></li>
             <li><a href="#faq" className="hover:text-[#8a6a4f] transition-colors">7. よくある質問（FAQ）</a></li>
             <li><a href="#summary" className="hover:text-[#8a6a4f] transition-colors">8. まとめ</a></li>
           </ol>
@@ -103,18 +103,18 @@ export default function HalluxValgusPreventionPage() {
 
         <section id="insole" className="mb-14">
           <h2 className="text-lg md:text-2xl font-bold text-gray-900 border-l-4 border-[#8a6a4f] pl-3 mb-6">インソールによる外反母趾ケア</h2>
-          <p className="text-sm md:text-base text-gray-700 leading-relaxed mb-4">インソールは外反母趾の予防と進行抑制に効果的なアイテムです。特に横アーチのサポート機能が重要です。</p>
+          <p className="text-sm md:text-base text-gray-700 leading-relaxed mb-4">インソールは足裏のアーチを下から支える道具です。外反母趾にどの程度役立つかは症状や人によって異なり、当サイトでは効果を確かめていません。使う前に整形外科で相談してください。</p>
           <h3 className="text-base md:text-lg font-bold text-gray-900 mb-3">横アーチサポートで開張足を防ぐ</h3>
-          <p className="text-sm md:text-base text-gray-700 leading-relaxed mb-4">中足骨パッド（メタタルサルパッド）が配置されたインソールは、崩れた横アーチを下から支え、中足骨の扇状の広がりを抑制します。これにより母趾への引っ張り力が軽減され、外反の進行を遅らせる効果が期待できます。</p>
-          <h3 className="text-base md:text-lg font-bold text-gray-900 mb-3">3点サポートで全体のバランスを改善</h3>
-          <p className="text-sm md:text-base text-gray-700 leading-relaxed mb-4">横アーチだけでなく、内側縦アーチと外側縦アーチも含めた3点サポートにより、足裏全体の荷重バランスを改善します。特定の部位に荷重が集中することを防ぎ、外反母趾だけでなく足全体のトラブルを包括的に予防できます。</p>
+          <p className="text-sm md:text-base text-gray-700 leading-relaxed mb-4">中足骨パッド（メタタルサルパッド）が配置されたインソールは、崩れた横アーチを下から支え、中足骨の扇状の広がりを抑制します。外反母趾の進行に対する効果は人によって異なります。</p>
+          <h3 className="text-base md:text-lg font-bold text-gray-900 mb-3">3つのアーチを支える設計</h3>
+          <p className="text-sm md:text-base text-gray-700 leading-relaxed mb-4">横アーチに加えて内側縦アーチ・外側縦アーチも支える設計のインソールがあります。足のトラブルの予防につながるかは症状によって異なります。</p>
           <h3 className="text-base md:text-lg font-bold text-gray-900 mb-3">前足部への荷重分散</h3>
-          <p className="text-sm md:text-base text-gray-700 leading-relaxed mb-6">母趾球に集中していた荷重を足裏全体に分散させることで、母趾の付け根関節へのストレスを軽減します。これにより痛みの軽減と炎症の抑制が期待できます。</p>
+          <p className="text-sm md:text-base text-gray-700 leading-relaxed mb-6">足裏全体で体重を受けるように支える設計のものもあります。痛みや炎症がある場合は、インソールで対処する前に整形外科で相談してください。</p>
         </section>
 
         <section id="training" className="mb-14">
           <h2 className="text-lg md:text-2xl font-bold text-gray-900 border-l-4 border-[#8a6a4f] pl-3 mb-6">足指トレーニングで予防する</h2>
-          <p className="text-sm md:text-base text-gray-700 leading-relaxed mb-6">足指の筋力を鍛えることで、外反母趾の予防と改善に効果があります。毎日続けることが重要です。</p>
+          <p className="text-sm md:text-base text-gray-700 leading-relaxed mb-6">足指を動かす運動は外反母趾の対策として紹介されることが多いものです。効果には個人差があるため、痛みがある場合は医師に相談のうえ行ってください。</p>
           <div className="space-y-4">
             <div className="bg-white border border-gray-200 rounded-lg p-4"><h3 className="text-sm md:text-base font-bold text-gray-900 mb-2">足指グーパー体操</h3><p className="text-sm text-gray-700 leading-relaxed">足指を大きく開いて（パー）5秒キープ、強く握って（グー）5秒キープを繰り返します。足指の筋力強化と可動域の維持に効果的です。20回を3セット、毎日行ってください。入浴後の温まった状態で行うとより効果的です。</p></div>
             <div className="bg-white border border-gray-200 rounded-lg p-4"><h3 className="text-sm md:text-base font-bold text-gray-900 mb-2">母趾外転トレーニング</h3><p className="text-sm text-gray-700 leading-relaxed">親指だけを他の4本の指から離すように外側に広げるトレーニングです。母趾外転筋を直接鍛え、母趾を正しい位置に保持する力を強化します。最初は難しいですが、毎日続けることで徐々にできるようになります。</p></div>
@@ -135,41 +135,41 @@ export default function HalluxValgusPreventionPage() {
         </section>
 
         <section id="recommend" className="mb-14">
-          <h2 className="text-lg md:text-2xl font-bold text-gray-900 border-l-4 border-[#8a6a4f] pl-3 mb-6">おすすめインソール3選</h2>
-          <p className="text-sm md:text-base text-gray-700 leading-relaxed mb-6">外反母趾予防に適したインソールを紹介します。</p>
+          <h2 className="text-lg md:text-2xl font-bold text-gray-900 border-l-4 border-[#8a6a4f] pl-3 mb-6">当サイトで紹介しているインソール3商品</h2>
+          <p className="text-sm md:text-base text-gray-700 leading-relaxed mb-6">当サイトで紹介している3商品について、公式に記載されている内容をまとめます。外反母趾への効果は公式に記載がありません（3商品とも）。気になる症状がある方は整形外科で相談してください。</p>
 
           <div className="bg-white border-2 border-[#8a6a4f] rounded-xl p-5 md:p-6 mb-6 shadow-sm relative">
             <span className="absolute -top-3 left-4 bg-[#8a6a4f] text-white text-xs font-bold px-3 py-1 rounded-full">横アーチもサポート</span>
             <h3 className="text-base md:text-xl font-bold text-gray-900 mt-2 mb-3">ピットソール（Pitsole）</h3>
-            <p className="text-sm md:text-base text-gray-700 leading-relaxed mb-3">世界特許の3点サポート構造が横アーチを含む3つのアーチを同時にサポート。開張足の進行を抑制し、母趾への圧力を分散することで外反母趾の予防に貢献します。足裏全体のバランスを整える包括的なアプローチが特徴です。</p>
+            <p className="text-sm md:text-base text-gray-700 leading-relaxed mb-3">3つのアーチを支える構造のインソールです（特許番号は販売元グループの株式会社セレスの公式リリースに記載）。外反母趾への効果は公式に記載がありません。</p>
             <ul className="text-sm text-gray-700 space-y-1 mb-4">
-              <li className="flex items-start gap-2"><span className="text-[#8a6a4f] font-bold mt-0.5">+</span><span>横アーチを含む3点サポートで開張足を抑制</span></li>
-              <li className="flex items-start gap-2"><span className="text-[#8a6a4f] font-bold mt-0.5">+</span><span>母趾への荷重集中を分散し外反を予防</span></li>
-              <li className="flex items-start gap-2"><span className="text-[#8a6a4f] font-bold mt-0.5">+</span><span>足裏全体のバランスを包括的に改善</span></li>
+              <li className="flex items-start gap-2"><span className="text-[#8a6a4f] font-bold mt-0.5">+</span><span>3つのアーチを支える構造</span></li>
+              <li className="flex items-start gap-2"><span className="text-[#8a6a4f] font-bold mt-0.5">+</span><span>サイズは公式の4サイズ（XS〜L）</span></li>
+              <li className="flex items-start gap-2"><span className="text-[#8a6a4f] font-bold mt-0.5">+</span><span>外反母趾への効果は公式に記載がありません</span></li>
             </ul>
             <Link href="/pitsole/" className="inline-block text-sm font-bold text-[#8a6a4f] hover:underline">ピットソールの詳細レビューを見る &rarr;</Link>
           </div>
 
           <div className="bg-white border-2 border-gray-200 rounded-xl p-5 md:p-6 mb-6 shadow-sm relative">
-            <span className="absolute -top-3 left-4 bg-gray-700 text-white text-xs font-bold px-3 py-1 rounded-full">パンプスにも対応</span>
+            <span className="absolute -top-3 left-4 bg-gray-700 text-white text-xs font-bold px-3 py-1 rounded-full">3点アーチサポート設計</span>
             <h3 className="text-base md:text-xl font-bold text-gray-900 mt-2 mb-3">ランウェイキュアソール（RUNWAY CURE SOLE）</h3>
-            <p className="text-sm md:text-base text-gray-700 leading-relaxed mb-3">ランウェイキュアソールは3点アーチサポート設計のインソールです。姿勢改善効果により前足部への荷重集中を軽減し、母趾への圧迫を和らげます。</p>
+            <p className="text-sm md:text-base text-gray-700 leading-relaxed mb-3">ランウェイキュアソールは3点アーチサポート設計のインソールです（FLORe公式）。外反母趾への効果は公式に記載がありません。</p>
             <ul className="text-sm text-gray-700 space-y-1 mb-4">
-              <li className="flex items-start gap-2"><span className="text-[#8a6a4f] font-bold mt-0.5">+</span><span>3点アーチサポート設計で足裏を支える</span></li>
-              <li className="flex items-start gap-2"><span className="text-[#8a6a4f] font-bold mt-0.5">+</span><span>姿勢改善で前足部への荷重集中を軽減</span></li>
-              <li className="flex items-start gap-2"><span className="text-[#8a6a4f] font-bold mt-0.5">+</span><span>女性の外反母趾予防に特に効果的</span></li>
+              <li className="flex items-start gap-2"><span className="text-[#8a6a4f] font-bold mt-0.5">+</span><span>3点アーチサポート設計（公式の説明）</span></li>
+              <li className="flex items-start gap-2"><span className="text-[#8a6a4f] font-bold mt-0.5">+</span><span>サイズはM・Lの2展開</span></li>
+              <li className="flex items-start gap-2"><span className="text-[#8a6a4f] font-bold mt-0.5">+</span><span>外反母趾への効果は公式に記載がありません</span></li>
             </ul>
             <Link href="/runway-cure-sole/" className="inline-block text-sm font-bold text-[#8a6a4f] hover:underline">ランウェイキュアソールの詳細レビューを見る &rarr;</Link>
           </div>
 
           <div className="bg-white border-2 border-gray-200 rounded-xl p-5 md:p-6 mb-6 shadow-sm relative">
-            <span className="absolute -top-3 left-4 bg-gray-700 text-white text-xs font-bold px-3 py-1 rounded-full">重心改善</span>
+            <span className="absolute -top-3 left-4 bg-gray-700 text-white text-xs font-bold px-3 py-1 rounded-full">3つの支点を支える構造</span>
             <h3 className="text-base md:text-xl font-bold text-gray-900 mt-2 mb-3">スリムアップインソール（Slim Up Insole）</h3>
-            <p className="text-sm md:text-base text-gray-700 leading-relaxed mb-3">正しい重心移動を促すことで、母趾球への過度な荷重集中を防ぎます。重心が適正な位置にあることで、歩行時の蹴り出しが母趾だけに頼らない自然なパターンになり、外反母趾の予防につながります。</p>
+            <p className="text-sm md:text-base text-gray-700 leading-relaxed mb-3">足指・アーチ・3つの支点を支える構造のインソールです（ロッピング公式ショップ 一番星の商品説明）。外反母趾への効果は公式に記載がありません。</p>
             <ul className="text-sm text-gray-700 space-y-1 mb-4">
-              <li className="flex items-start gap-2"><span className="text-[#8a6a4f] font-bold mt-0.5">+</span><span>重心改善で母趾球への過度な荷重を防止</span></li>
-              <li className="flex items-start gap-2"><span className="text-[#8a6a4f] font-bold mt-0.5">+</span><span>自然な蹴り出しパターンで母趾への負担を軽減</span></li>
-              <li className="flex items-start gap-2"><span className="text-[#8a6a4f] font-bold mt-0.5">+</span><span>ダイエット効果と外反母趾予防を同時に実現</span></li>
+              <li className="flex items-start gap-2"><span className="text-[#8a6a4f] font-bold mt-0.5">+</span><span>足指・アーチ・3つの支点を支える構造（公式の説明）</span></li>
+              <li className="flex items-start gap-2"><span className="text-[#8a6a4f] font-bold mt-0.5">+</span><span>単品価格は公式通販で6,980円</span></li>
+              <li className="flex items-start gap-2"><span className="text-[#8a6a4f] font-bold mt-0.5">+</span><span>外反母趾への効果は公式に記載がありません</span></li>
             </ul>
             <Link href="/slim-up-insole/" className="inline-block text-sm font-bold text-[#8a6a4f] hover:underline">スリムアップインソールの詳細レビューを見る &rarr;</Link>
           </div>
@@ -181,23 +181,23 @@ export default function HalluxValgusPreventionPage() {
           <h2 className="text-lg md:text-2xl font-bold text-gray-900 border-l-4 border-[#8a6a4f] pl-3 mb-6">よくある質問（FAQ）</h2>
           <div className="space-y-4">
             <details className="group bg-white border border-gray-200 rounded-lg"><summary className="cursor-pointer p-4 text-sm md:text-base font-bold text-gray-900 flex items-center justify-between">外反母趾はなぜ女性に多いのですか？<span className="ml-2 text-gray-400 group-open:rotate-180 transition-transform">&#9662;</span></summary><div className="px-4 pb-4 text-sm text-gray-700 leading-relaxed">ヒールやパンプスの着用頻度が高いこと、女性ホルモンの影響で靭帯が柔らかいこと、筋力が弱くアーチを維持しにくいことの3点が主な理由です。</div></details>
-            <details className="group bg-white border border-gray-200 rounded-lg"><summary className="cursor-pointer p-4 text-sm md:text-base font-bold text-gray-900 flex items-center justify-between">外反母趾はインソールで治りますか？<span className="ml-2 text-gray-400 group-open:rotate-180 transition-transform">&#9662;</span></summary><div className="px-4 pb-4 text-sm text-gray-700 leading-relaxed">完治は困難ですが、進行を遅らせる、痛みを軽減する、さらなる悪化を予防するといった効果は期待できます。横アーチのサポートが特に重要です。</div></details>
+            <details className="group bg-white border border-gray-200 rounded-lg"><summary className="cursor-pointer p-4 text-sm md:text-base font-bold text-gray-900 flex items-center justify-between">外反母趾はインソールで治りますか？<span className="ml-2 text-gray-400 group-open:rotate-180 transition-transform">&#9662;</span></summary><div className="px-4 pb-4 text-sm text-gray-700 leading-relaxed">インソールで治るとは言えません。症状にどの程度役立つかは人によって異なるため、痛みや変形がある場合は使う前に整形外科で相談してください。</div></details>
             <details className="group bg-white border border-gray-200 rounded-lg"><summary className="cursor-pointer p-4 text-sm md:text-base font-bold text-gray-900 flex items-center justify-between">外反母趾の初期症状はどのようなものですか？<span className="ml-2 text-gray-400 group-open:rotate-180 transition-transform">&#9662;</span></summary><div className="px-4 pb-4 text-sm text-gray-700 leading-relaxed">親指の付け根が少し外側に膨らんでいる、長時間歩くと痛む、靴が当たって赤くなる、足幅が広がった気がする、などが初期症状です。角度15度以上で外反母趾と診断されます。</div></details>
             <details className="group bg-white border border-gray-200 rounded-lg"><summary className="cursor-pointer p-4 text-sm md:text-base font-bold text-gray-900 flex items-center justify-between">外反母趾を予防するための靴選びのポイントは？<span className="ml-2 text-gray-400 group-open:rotate-180 transition-transform">&#9662;</span></summary><div className="px-4 pb-4 text-sm text-gray-700 leading-relaxed">つま先に1〜1.5cmの余裕、幅広タイプ、ヒール3cm以下、紐やベルトで甲を固定できるものが重要です。ポインテッドトゥは避けてください。</div></details>
-            <details className="group bg-white border border-gray-200 rounded-lg"><summary className="cursor-pointer p-4 text-sm md:text-base font-bold text-gray-900 flex items-center justify-between">外反母趾の進行を止めるにはどうすればよいですか？<span className="ml-2 text-gray-400 group-open:rotate-180 transition-transform">&#9662;</span></summary><div className="px-4 pb-4 text-sm text-gray-700 leading-relaxed">横アーチサポートのインソール、足指トレーニング、適切な靴選び、足指セパレーターの4点を組み合わせることが効果的です。痛みが強い場合は整形外科を受診してください。</div></details>
+            <details className="group bg-white border border-gray-200 rounded-lg"><summary className="cursor-pointer p-4 text-sm md:text-base font-bold text-gray-900 flex items-center justify-between">外反母趾の進行を止めるにはどうすればよいですか？<span className="ml-2 text-gray-400 group-open:rotate-180 transition-transform">&#9662;</span></summary><div className="px-4 pb-4 text-sm text-gray-700 leading-relaxed">確実に止める方法はありません。靴選び・足指の運動・インソールや足指セパレーターを、整形外科で相談しながら組み合わせてください。痛みが強い場合は早めに受診してください。</div></details>
           </div>
         </section>
 
         <section id="summary" className="mb-14">
           <h2 className="text-lg md:text-2xl font-bold text-gray-900 border-l-4 border-[#8a6a4f] pl-3 mb-6">まとめ</h2>
           <p className="text-sm md:text-base text-gray-700 leading-relaxed mb-4">外反母趾は横アーチの崩れ（開張足）を根本原因とする進行性の症状です。合わない靴、筋力低下、遺伝的要因が複合して発症・進行します。</p>
-          <p className="text-sm md:text-base text-gray-700 leading-relaxed mb-6">予防には「適切な靴選び」「横アーチサポート付きインソール」「足指トレーニング」「日常生活での注意」の4本柱で総合的にケアすることが重要です。早期の対策で進行を食い止めてください。</p>
+          <p className="text-sm md:text-base text-gray-700 leading-relaxed mb-6">予防には「適切な靴選び」「横アーチサポート付きインソール」「足指トレーニング」「日常生活での注意」の4本柱で総合的にケアすることが重要です。気になる症状があれば、早めに整形外科で相談してください。</p>
           <div className="bg-gray-50 border border-gray-200 rounded-xl p-5 md:p-6 mb-6">
-            <p className="text-sm font-bold text-gray-900 mb-3">外反母趾予防におすすめのインソール</p>
+            <p className="text-sm font-bold text-gray-900 mb-3">当サイトで紹介しているインソール</p>
             <ul className="text-sm text-gray-700 space-y-2">
-              <li><Link href="/pitsole/" className="text-[#8a6a4f] font-bold hover:underline">ピットソール</Link>：3点サポートで横アーチを含む全アーチをケア。</li>
-              <li><Link href="/runway-cure-sole/" className="text-[#8a6a4f] font-bold hover:underline">ランウェイキュアソール</Link>：3点アーチサポート設計。M・Lの2サイズ展開。</li>
-              <li><Link href="/slim-up-insole/" className="text-[#8a6a4f] font-bold hover:underline">スリムアップインソール</Link>：重心改善で母趾への過度な負担を防止。</li>
+              <li><Link href="/pitsole/" className="text-[#8a6a4f] font-bold hover:underline">ピットソール</Link>：3つのアーチを支える構造。外反母趾への効果は公式に記載なし。</li>
+              <li><Link href="/runway-cure-sole/" className="text-[#8a6a4f] font-bold hover:underline">ランウェイキュアソール</Link>：3点アーチサポート設計。M・Lの2サイズ展開。外反母趾への効果は公式に記載なし。</li>
+              <li><Link href="/slim-up-insole/" className="text-[#8a6a4f] font-bold hover:underline">スリムアップインソール</Link>：足指・アーチ・3つの支点を支える構造。外反母趾への効果は公式に記載なし。</li>
             </ul>
           </div>
           <div className="text-center"><Link href="/ranking/" className="inline-block bg-[#8a6a4f] text-white font-bold text-sm md:text-base px-8 py-3 rounded-full hover:bg-[#8a6a4f] transition-colors shadow-md">3商品の詳細比較ランキングを見る</Link></div>
