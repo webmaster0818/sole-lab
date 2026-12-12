@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import VerificationNote from "../../components/VerificationNote";
 import Link from "next/link";
 import Breadcrumb from "../../components/Breadcrumb";
+import SupervisorSource from "../../components/SupervisorSource";
 
 export const metadata: Metadata = {
   title: "ダイエットインソールを使うときの歩き方｜姿勢・歩幅・蹴り出しの基本",
@@ -274,6 +275,7 @@ export default function EffectiveWalkingPage() {
             <span className="absolute -top-3 left-4 bg-gray-700 text-white text-xs font-bold px-3 py-1 rounded-full">全身バランス</span>
             <h3 className="text-base md:text-xl font-bold text-gray-900 mt-2 mb-3">スリムアップインソール（Slim Up Insole）</h3>
             <p className="text-sm md:text-base text-gray-700 leading-relaxed mb-3">美容整体師の井上剛志氏が監修したと公式通販（一番星）が案内しているインソールです。カロリー消費や体型の変化についての具体的な案内は公式サイトにありません（2026年11月29日確認）。</p>
+            <SupervisorSource className="mt-2" />
             <ul className="text-sm text-gray-700 space-y-1 mb-4">
               <li className="flex items-start gap-2"><span className="text-[#8a6a4f] font-bold mt-0.5">+</span><span>美容整体師 井上剛志氏の監修（公式通販の記載）</span></li>
               <li className="flex items-start gap-2"><span className="text-[#8a6a4f] font-bold mt-0.5">+</span><span>公式通販の価格は1足6,980円（税込）</span></li>

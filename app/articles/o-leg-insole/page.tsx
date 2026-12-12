@@ -3,6 +3,7 @@ import VerificationNote from "../../components/VerificationNote";
 import Link from "next/link";
 import Breadcrumb from "../../components/Breadcrumb";
 import MedicalDisclaimer from "../../components/MedicalDisclaimer";
+import SupervisorSource from "../../components/SupervisorSource";
 
 export const metadata: Metadata = {
   title:
@@ -279,6 +280,7 @@ export default function OLegInsolePage() {
               <li>ランウェイキュアソール：3点アーチサポートの設計（公式：FLORe）</li>
               <li>スリムアップインソール：美容整体師「井上剛志監修」（公式通販：一番星）</li>
             </ul>
+            <SupervisorSource className="mt-2" />
           </div>
           <div className="space-y-4 text-gray-700 text-sm md:text-base leading-relaxed mt-8">
             <p>

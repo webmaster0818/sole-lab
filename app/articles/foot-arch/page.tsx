@@ -3,6 +3,7 @@ import VerificationNote from "../../components/VerificationNote";
 import Link from "next/link";
 import Breadcrumb from "../../components/Breadcrumb";
 import MedicalDisclaimer from "../../components/MedicalDisclaimer";
+import SupervisorSource from "../../components/SupervisorSource";
 
 export const metadata: Metadata = {
   title: "足のアーチとは？崩れる原因と対策｜インソールで矯正できる？",
@@ -247,6 +248,7 @@ export default function FootArchPage() {
             <span className="absolute -top-3 left-4 bg-gray-700 text-white text-xs font-bold px-3 py-1 rounded-full">重心改善</span>
             <h3 className="text-base md:text-xl font-bold text-gray-900 mt-2 mb-3">スリムアップインソール（Slim Up Insole）</h3>
             <p className="text-sm md:text-base text-gray-700 leading-relaxed mb-3">美容整体師監修のもと、正しい重心位置を促す設計でアーチへの負担を軽減します。重心が適正な位置にあることで、アーチにかかる力が均等化され、特定部位への過度なストレスを防ぎます。</p>
+            <SupervisorSource className="mt-2" />
             <ul className="text-sm text-gray-700 space-y-1 mb-4">
               <li className="flex items-start gap-2"><span className="text-[#8a6a4f] font-bold mt-0.5">+</span><span>正しい重心位置でアーチへの負担を均等化</span></li>
               <li className="flex items-start gap-2"><span className="text-[#8a6a4f] font-bold mt-0.5">+</span><span>美容整体師の知見に基づく科学的設計</span></li>

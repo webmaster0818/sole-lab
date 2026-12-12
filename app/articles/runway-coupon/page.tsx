@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import Breadcrumb from "../../components/Breadcrumb";
+import SupervisorSource from "../../components/SupervisorSource";
 
 export const metadata: Metadata = {
   title:
@@ -608,6 +609,7 @@ export default function RunwayCouponPage() {
             <p>
               セット購入時の1足あたりで比較すると、ピットソール（4,026円/足・6足セット、公式サイトにて2026年7月確認）の方が安く、ランウェイキュアソールは約5,987円/足です。スリムアップインソールは公式通販にセット販売の記載がなく、1足6,980円（税込）です（2026年11月2日確認）。ただしピットソールはエビデンスの強さ、スリムアップインソールは整体師監修という強みがあるため、価格だけでなく総合的に判断するのがおすすめです。
             </p>
+            <SupervisorSource className="mt-2" />
           </div>
         </div>
       </section>

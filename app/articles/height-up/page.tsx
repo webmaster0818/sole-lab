@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import Breadcrumb from "../../components/Breadcrumb";
+import SupervisorSource from "../../components/SupervisorSource";
 
 export const metadata: Metadata = {
   title: "インソールで身長アップ？シークレットインソールの効果と注意点",
@@ -526,6 +527,7 @@ export default function HeightUpPage() {
             <p className="text-sm md:text-base text-gray-700 leading-relaxed mb-3">
               美容整体師が監修し、正しい重心移動を促す設計が特徴です。歩行時に適切な筋肉を使いやすくすることで、自然と脚のラインが整い、スリムに見える効果が期待できます。ダイエット効果とスタイルアップを同時に追求する方におすすめです。
             </p>
+            <SupervisorSource className="mt-2" />
             <ul className="text-sm text-gray-700 space-y-1 mb-4">
               <li className="flex items-start gap-2">
                 <span className="text-[#8a6a4f] font-bold mt-0.5">+</span>

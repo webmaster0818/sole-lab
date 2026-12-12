@@ -3,6 +3,7 @@ import VerificationNote from "../../components/VerificationNote";
 import Link from "next/link";
 import Breadcrumb from "../../components/Breadcrumb";
 import MedicalDisclaimer from "../../components/MedicalDisclaimer";
+import SupervisorSource from "../../components/SupervisorSource";
 
 export const metadata: Metadata = {
   title:
@@ -265,6 +266,7 @@ export default function PostureCorrectionPage() {
             <p className="text-xs md:text-sm text-gray-600 leading-relaxed">
               公式通販（一番星）は美容整体師「井上剛志監修」と案内しています。監修の具体的な内容や、猫背への効果の記載はありません。
             </p>
+            <SupervisorSource className="mt-2" />
           </div>
         </div>
 

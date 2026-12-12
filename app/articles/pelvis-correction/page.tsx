@@ -3,6 +3,7 @@ import VerificationNote from "../../components/VerificationNote";
 import Link from "next/link";
 import Breadcrumb from "../../components/Breadcrumb";
 import MedicalDisclaimer from "../../components/MedicalDisclaimer";
+import SupervisorSource from "../../components/SupervisorSource";
 
 export const metadata: Metadata = {
   title:
@@ -500,6 +501,7 @@ export default function PelvisCorrectionPage() {
               <p className="text-sm text-gray-700 leading-relaxed mb-3">
                 <strong>美容整体師監修</strong>の骨盤矯正インソール。整体の知見を活かし、足裏から骨盤・背骨のラインを総合的に整える設計です。手頃な価格で骨盤矯正を始めたい方におすすめです。
               </p>
+              <SupervisorSource className="mt-2" />
               <ul className="space-y-1 text-sm text-gray-600">
                 <li>-- 美容整体師監修の骨盤矯正設計</li>
                 <li>-- 男女兼用の幅広いサイズ対応</li>

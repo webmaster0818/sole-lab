@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import VerificationNote from "../../components/VerificationNote";
 import Link from "next/link";
 import Breadcrumb from "../../components/Breadcrumb";
+import SupervisorSource from "../../components/SupervisorSource";
 
 export const metadata: Metadata = {
   title:
@@ -675,6 +676,7 @@ export default function PitsoleNotWorkingPage() {
             <p>
               整体師監修の設計や抗菌防臭を重視する方には、スリムアップインソール（単品6,980円・公式通販にセット販売の記載なし、2026年11月2日確認）という選択肢もあります。
             </p>
+            <SupervisorSource className="mt-2" />
           </div>
         </div>
       </section>

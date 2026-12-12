@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import Breadcrumb from "../../components/Breadcrumb";
+import SupervisorSource from "../../components/SupervisorSource";
 
 export const metadata: Metadata = {
   title: "インソールの素材比較｜EVA・TPU・コルク・ジェルの違いと選び方",
@@ -296,6 +297,7 @@ export default function MaterialComparisonPage() {
             <p className="text-sm md:text-base text-gray-700 leading-relaxed mb-3">
               美容整体師監修のもと、適度な硬さと柔軟性のバランスを追求した素材選定です。重心移動を適切にガイドするため、部位によって素材の硬度を変えた設計が特徴。クッション性と耐久性の両立を実現しています。
             </p>
+            <SupervisorSource className="mt-2" />
             <ul className="text-sm text-gray-700 space-y-1 mb-4">
               <li className="flex items-start gap-2"><span className="text-[#8a6a4f] font-bold mt-0.5">+</span><span>部位別の硬度調整で重心移動をガイド</span></li>
               <li className="flex items-start gap-2"><span className="text-[#8a6a4f] font-bold mt-0.5">+</span><span>クッション性と耐久性のバランスが良好</span></li>

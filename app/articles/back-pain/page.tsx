@@ -3,6 +3,7 @@ import VerificationNote from "../../components/VerificationNote";
 import Link from "next/link";
 import Breadcrumb from "../../components/Breadcrumb";
 import MedicalDisclaimer from "../../components/MedicalDisclaimer";
+import SupervisorSource from "../../components/SupervisorSource";
 
 export const metadata: Metadata = {
   title: "インソールと腰痛の関係｜選び方と、公式情報で確かめられること",
@@ -427,6 +428,7 @@ export default function BackPainPage() {
             <p className="text-sm md:text-base text-gray-700 leading-relaxed mb-3">
               公式通販（一番星）の商品説明に「美容整体師『井上剛志監修』」と記載があります。監修の具体的な内容や、腰への効果を示すデータは公式に案内がありません。公式通販の価格は1足6,980円（税込）です。
             </p>
+            <SupervisorSource className="mt-2" />
             <ul className="text-sm text-gray-700 space-y-1 mb-4">
               <li className="flex items-start gap-2"><span className="text-[#8a6a4f] font-bold mt-0.5">+</span><span>美容整体師 井上剛志氏の監修（公式通販の記載）</span></li>
               <li className="flex items-start gap-2"><span className="text-[#8a6a4f] font-bold mt-0.5">+</span><span>公式通販の価格は1足6,980円（税込）</span></li>

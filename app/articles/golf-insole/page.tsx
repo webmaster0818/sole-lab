@@ -3,6 +3,7 @@ import Link from "next/link";
 import Breadcrumb from "../../components/Breadcrumb";
 
 import ThemeArticles from "../../components/ThemeArticles";
+import SupervisorSource from "../../components/SupervisorSource";
 export const metadata: Metadata = {
   title: "ゴルフ用インソールおすすめ5選｜スイング安定の足元改善",
   description:
@@ -272,6 +273,7 @@ export default function GolfInsolePage() {
             <p className="text-sm md:text-base text-gray-700 leading-relaxed mb-3">
               美容整体師監修のインソールで、正しい重心移動を促す設計がゴルフに適しています。スイング時の体重移動がスムーズになり、パワーの伝達効率が向上します。男女兼用で幅広いサイズに対応しており、ゴルフシューズとの相性も良好です。
             </p>
+            <SupervisorSource className="mt-2" />
             <ul className="text-sm text-gray-700 space-y-1 mb-4">
               <li className="flex items-start gap-2"><span className="text-[#8a6a4f] font-bold mt-0.5">+</span><span>正しい重心移動を促しスイングの体重移動がスムーズに</span></li>
               <li className="flex items-start gap-2"><span className="text-[#8a6a4f] font-bold mt-0.5">+</span><span>美容整体師監修で全身のバランスを最適化</span></li>

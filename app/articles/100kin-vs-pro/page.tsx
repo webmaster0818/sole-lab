@@ -3,6 +3,7 @@ import Link from "next/link";
 import Breadcrumb from "../../components/Breadcrumb";
 
 import ThemeArticles from "../../components/ThemeArticles";
+import SupervisorSource from "../../components/SupervisorSource";
 export const metadata: Metadata = {
   title: "100均インソール vs 高機能インソール｜比較テスト",
   description:
@@ -391,6 +392,7 @@ export default function HyakkinVsProPage() {
           <p className="text-sm md:text-base text-gray-700 leading-relaxed mb-4">
             ランウェイキュアソールは、足裏の3つのアーチを同時に支えることで美姿勢をサポートする設計です。スリムアップインソールは美容整体師の監修による重心移動の最適化を主眼に置いたサポート構造です。
           </p>
+          <SupervisorSource className="mt-2 mb-4" />
 
           <p className="text-sm md:text-base text-gray-700 leading-relaxed mb-6">
             アーチサポートが体型や体重にどの程度影響するかを示す公開データは、当サイトでは確認できていません（2026年11月20日時点）。

@@ -5,6 +5,7 @@ import Breadcrumb from "../../components/Breadcrumb";
 import MedicalDisclaimer from "../../components/MedicalDisclaimer";
 import FootArchDiagram from "../../components/FootArchDiagram";
 import InsoleTypeGuide from "../../components/InsoleTypeGuide";
+import SupervisorSource from "../../components/SupervisorSource";
 
 export const metadata: Metadata = {
   title:
@@ -536,6 +537,7 @@ export default function FlatFeetPage() {
               <p className="text-sm text-gray-700 leading-relaxed mb-3">
                 美容整体師・井上剛志氏が監修したインソールです。公式は「姿勢を整え足裏刺激し、美脚を目指す特殊構造」と説明し、<strong>拇趾球・小趾球・踵骨の3つの支点を高めて重心を整える設計</strong>としています。表面は無地の薄いベージュで、抗菌防臭加工済みです。
               </p>
+              <SupervisorSource className="mt-2" />
               <p className="text-sm text-gray-700 leading-relaxed">
                 公式は構造の一つに「アーチプッシュアップ（アーチの押し上げ）」を挙げていますが、扁平足の程度別にどこまで向くかは公式に案内がありません。痛みが強い場合や足の変形が進んでいる場合は、インソールで様子を見るより先に整形外科でご相談ください。
               </p>

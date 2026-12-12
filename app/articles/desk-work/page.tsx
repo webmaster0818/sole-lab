@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import VerificationNote from "../../components/VerificationNote";
 import Link from "next/link";
 import Breadcrumb from "../../components/Breadcrumb";
+import SupervisorSource from "../../components/SupervisorSource";
 
 export const metadata: Metadata = {
   title:
@@ -383,6 +384,7 @@ export default function DeskWorkPage() {
               <p className="text-sm text-gray-600 leading-relaxed mb-3">
                 美容整体師の監修で、公式は「姿勢を整え足裏刺激し、美脚を目指す特殊構造」と説明しています。サイズはS（23.0〜24.5cm）とM（25.0〜26.5cm）の2サイズ展開（公式サイトにて2026年7月確認）。価格は公式通販で1足6,980円（税込）で、セット販売の記載はありません（2026年11月2日確認）。
               </p>
+              <SupervisorSource className="mt-2" />
               <div className="flex items-center gap-4 text-sm">
                 <span className="text-gray-500">単品：6,980円</span>
                 <span className="text-[#c9a76c] font-bold">セット：4,480円/足〜</span>

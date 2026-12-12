@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import Breadcrumb from "../../components/Breadcrumb";
+import SupervisorSource from "../../components/SupervisorSource";
 
 export const metadata: Metadata = {
   title: "ランニング用インソールおすすめ5選｜走る人向けの選び方ガイド",
@@ -400,6 +401,7 @@ export default function RunningInsolePage() {
             <p className="text-sm md:text-base text-gray-700 leading-relaxed mb-3">
               美容整体師が監修した機能性インソールで、正しい重心移動を促す設計が特徴です。ランニング時に適切な筋肉を使いやすくなるため、走行効率の向上と同時にダイエット効果も期待できます。サイズはS（23.0〜24.5cm）・M（25.0〜26.5cm）の2サイズです（公式サイトにて2026年7月確認）。
             </p>
+            <SupervisorSource className="mt-2" />
             <ul className="text-sm text-gray-700 space-y-1 mb-4">
               <li className="flex items-start gap-2">
                 <span className="text-[#8a6a4f] font-bold mt-0.5">+</span>

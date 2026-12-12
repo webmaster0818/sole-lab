@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import VerificationNote from "../../components/VerificationNote";
 import Link from "next/link";
 import Breadcrumb from "../../components/Breadcrumb";
+import SupervisorSource from "../../components/SupervisorSource";
 
 export const metadata: Metadata = {
   title:
@@ -594,6 +595,7 @@ export default function RunwayNotWorkingPage() {
                   ))}
                 </tbody>
               </table>
+              <SupervisorSource className="mt-2" />
             </div>
           </div>
 

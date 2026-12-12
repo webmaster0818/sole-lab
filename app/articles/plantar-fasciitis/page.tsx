@@ -5,6 +5,7 @@ import Breadcrumb from "../../components/Breadcrumb";
 import MedicalDisclaimer from "../../components/MedicalDisclaimer";
 import FootArchDiagram from "../../components/FootArchDiagram";
 import InsoleTypeGuide from "../../components/InsoleTypeGuide";
+import SupervisorSource from "../../components/SupervisorSource";
 
 export const metadata: Metadata = {
   title: "足底筋膜炎とインソール｜選び方・使い方と受診の目安",
@@ -178,6 +179,7 @@ export default function PlantarFasciitisPage() {
             <li><Link href="/runway-cure-sole/" className="text-[#8a6a4f] font-bold hover:underline">ランウェイキュアソール</Link>：3点アーチサポート設計。サイズはM（22.5〜23.5cm）・L（24.0〜25.0cm）の2サイズ。</li>
             <li><Link href="/slim-up-insole/" className="text-[#8a6a4f] font-bold hover:underline">スリムアップインソール</Link>：美容整体師「井上剛志監修」と公式に記載。</li>
           </ul>
+          <SupervisorSource className="mt-2" />
           <div className="bg-[#faf7f3] border border-[#e8ded6] rounded-lg p-4"><p className="text-sm text-gray-700 leading-relaxed">3商品の料金・機能・口コミを一覧で比較したい方は<Link href="/ranking/" className="text-[#8a6a4f] font-bold hover:underline">おすすめランキングページ</Link>をご覧ください。</p></div>
         </section>
 

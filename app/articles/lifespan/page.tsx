@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import Breadcrumb from "../../components/Breadcrumb";
+import SupervisorSource from "../../components/SupervisorSource";
 
 export const metadata: Metadata = {
   title: "インソールの寿命と交換時期｜何ヶ月で替えるべき？劣化サインも解説",
@@ -616,6 +617,7 @@ export default function LifespanPage() {
             <p className="text-sm md:text-base text-gray-700 leading-relaxed mb-3">
               スリムアップインソールは美容整体師が監修したインソールです。耐久性や交換の目安は公式サイトに記載がないため、当サイトでは具体的な使用月数を示しません。
             </p>
+            <SupervisorSource className="mt-2" />
             <ul className="text-sm text-gray-700 space-y-1 mb-4">
               <li className="flex items-start gap-2">
                 <span className="text-[#8a6a4f] font-bold mt-0.5">+</span>

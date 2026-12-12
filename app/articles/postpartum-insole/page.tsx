@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import VerificationNote from "../../components/VerificationNote";
 import Link from "next/link";
 import Breadcrumb from "../../components/Breadcrumb";
+import SupervisorSource from "../../components/SupervisorSource";
 
 export const metadata: Metadata = {
   title:
@@ -225,6 +226,7 @@ export default function PostpartumInsolePage() {
               <div key={item.name} className="card">
                 <h3 className="text-lg font-bold text-gray-900 mb-2">{item.name}</h3>
                 <p className="text-sm text-gray-700 leading-relaxed mb-3">{item.official}</p>
+                <SupervisorSource className="mt-2" />
                 <p className="text-sm text-gray-600 mb-1">サイズ：{item.size}</p>
                 <p className="text-sm text-gray-600 mb-2">価格：{item.price}</p>
                 <p className="text-xs text-gray-500">

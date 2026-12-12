@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import VerificationNote from "../../components/VerificationNote";
 import Link from "next/link";
 import Breadcrumb from "../../components/Breadcrumb";
+import SupervisorSource from "../../components/SupervisorSource";
 
 export const metadata: Metadata = {
   title: "立ち仕事で足が疲れない最強インソール3選【2026年】",
@@ -421,6 +422,7 @@ export default function StandingWorkPage() {
             <p className="text-sm md:text-base text-gray-700 leading-relaxed mb-3">
               美容整体師が監修した機能性インソールです。足裏のアーチサポートに加え、正しい重心移動を促す設計が特徴。立ち仕事で崩れがちな姿勢を足元から整え、効率的な筋肉の使い方をサポートします。男女兼用で幅広いサイズに対応しており、さまざまな職種の方に使いやすい設計です。
             </p>
+            <SupervisorSource className="mt-2" />
             <ul className="text-sm text-gray-700 space-y-1 mb-4">
               <li className="flex items-start gap-2">
                 <span className="text-[#8a6a4f] font-bold mt-0.5">+</span>

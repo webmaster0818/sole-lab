@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import VerificationNote from "../../components/VerificationNote";
 import Link from "next/link";
 import Breadcrumb from "../../components/Breadcrumb";
+import SupervisorSource from "../../components/SupervisorSource";
 
 export const metadata: Metadata = {
   title: "インソールのプレゼントおすすめ｜クリスマス・誕生日に贈る前のサイズ・返品・ラッピング確認",
@@ -176,6 +177,7 @@ export default function GiftInsolePage() {
             <span className="absolute -top-3 left-4 bg-gray-700 text-white text-xs font-bold px-3 py-1 rounded-full">おすすめ 3</span>
             <h3 className="text-base md:text-xl font-bold text-gray-900 mt-2 mb-3">スリムアップインソール（Slim Up Insole）</h3>
             <p className="text-sm md:text-base text-gray-700 leading-relaxed mb-3">美容整体師監修という専門家のお墨付きが、プレゼントとしての説得力を高めます。正しい重心移動を促す設計で、「健康的に歩く」ことをサポート。サイズはS（23.0〜24.5cm）・M（25.0〜26.5cm）の2サイズのため、贈る相手の足の実寸に合うかを確認して選ぶことをおすすめします。</p>
+            <SupervisorSource className="mt-2" />
             <ul className="text-sm text-gray-700 space-y-1 mb-4">
               <li className="flex items-start gap-2"><span className="text-[#8a6a4f] font-bold mt-0.5">+</span><span>美容整体師監修の信頼感がギフトに最適</span></li>
               <li className="flex items-start gap-2"><span className="text-[#8a6a4f] font-bold mt-0.5">+</span><span>S/Mの2サイズ・抗菌防臭仕様</span></li>

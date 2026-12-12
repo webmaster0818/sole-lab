@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import VerificationNote from "../../components/VerificationNote";
 import Link from "next/link";
 import Breadcrumb from "../../components/Breadcrumb";
+import SupervisorSource from "../../components/SupervisorSource";
 
 export const metadata: Metadata = {
   title: "脚痩せが気になる人のインソールの選び方【公式で確かめられる範囲】",
@@ -381,6 +382,7 @@ export default function LegSlimmingArticlePage() {
                 <li>ランウェイキュアソール：3点アーチサポートの設計（公式：FLORe）</li>
                 <li>スリムアップインソール：美容整体師「井上剛志監修」（公式通販：一番星）</li>
               </ul>
+                <SupervisorSource className="mt-2" />
             </div>
             <div className="bg-amber-50 border border-amber-200 rounded-lg p-4 mt-6">
               <p className="text-sm text-amber-800 leading-relaxed">

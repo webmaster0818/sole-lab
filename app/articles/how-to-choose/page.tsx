@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import VerificationNote from "../../components/VerificationNote";
 import Link from "next/link";
 import Breadcrumb from "../../components/Breadcrumb";
+import SupervisorSource from "../../components/SupervisorSource";
 
 export const metadata: Metadata = {
   title:
@@ -520,6 +521,7 @@ export default function HowToChoosePage() {
                   おすすめ：<span className="text-gray-900 font-medium">おしゃれな靴でも使いたい方</span>
                 </span>
               </div>
+              <SupervisorSource className="mt-2" />
               <Link
                 href="/runway-cure-sole/"
                 className="text-[#8a6a4f] hover:text-[#6f543c] text-sm font-medium transition-colors"

@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import VerificationNote from "../../components/VerificationNote";
 import Link from "next/link";
 import Breadcrumb from "../../components/Breadcrumb";
+import SupervisorSource from "../../components/SupervisorSource";
 
 export const metadata: Metadata = {
   title:
@@ -692,6 +693,7 @@ export default function PitsoleCouponPage() {
                     <p className="text-sm text-gray-600 leading-relaxed">
                       {item.desc}
                     </p>
+                    <SupervisorSource className="mt-2" />
                   </div>
                 </div>
               </div>

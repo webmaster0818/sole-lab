@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import VerificationNote from "../../components/VerificationNote";
 import Link from "next/link";
 import Breadcrumb from "../../components/Breadcrumb";
+import SupervisorSource from "../../components/SupervisorSource";
 
 export const metadata: Metadata = {
   title: "スニーカー用インソールおすすめ5選｜普段使いの快適インソール",
@@ -314,6 +315,7 @@ export default function SneakerInsolePage() {
             <p className="text-sm md:text-base text-gray-700 leading-relaxed mb-3">
               美容整体師監修のインソールで、正しい重心移動を促す設計が特徴です。スニーカーに入れるだけで、通勤や買い物の歩行が全身のバランスを整えるエクササイズに変わります。男女兼用で幅広いサイズに対応しており、家族でシェアして使うこともできます。
             </p>
+            <SupervisorSource className="mt-2" />
             <ul className="text-sm text-gray-700 space-y-1 mb-4">
               <li className="flex items-start gap-2"><span className="text-[#8a6a4f] font-bold mt-0.5">+</span><span>美容整体師監修で全身のバランスを改善</span></li>
               <li className="flex items-start gap-2"><span className="text-[#8a6a4f] font-bold mt-0.5">+</span><span>男女兼用で家族でシェアも可能</span></li>
