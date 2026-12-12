@@ -10,7 +10,7 @@ export const metadata: Metadata = {
   title:
     "ランウェイキュアソールの口コミ・評判を検証｜どこで売ってる？ドンキ・販売店・最安値【2026年10月】",
   description:
-    "ランウェイキュアソールの口コミ・評判を楽天公式店の実レビュー（総合3.98・865件）で検証。結論、ドン・キホーテや薬局など実店舗での取り扱いは確認されていません。購入は公式店（FLORe公式ショップ楽天市場店）が中心で、2足・3足セットあり。悪い口コミの傾向・最安値・外反母趾の注意点まで解説。",
+    "ランウェイキュアソールの口コミ・評判を楽天公式店の実レビュー（総合3.98・871件）で検証。結論、ドン・キホーテや薬局など実店舗での取り扱いは確認されていません。購入は公式店（FLORe公式ショップ楽天市場店）が中心で、2足・3足セットあり。悪い口コミの傾向・最安値・外反母趾の注意点まで解説。",
   alternates: {
     canonical: "https://sole-laboratory.com/runway-cure-sole/",
   },
@@ -37,7 +37,7 @@ const structuredData = {
     url: "https://sole-laboratory.com",
   },
   datePublished: "2026-04-01",
-  dateModified: "2026-12-01",
+  dateModified: "2026-12-13",
 };
 
 const faqStructuredData = {
@@ -131,10 +131,10 @@ const faqStructuredData = {
 const REVIEW_SOURCE = {
   name: "FLORe公式ショップ 楽天市場店（ランウェイキュアソール商品レビュー）",
   url: "https://review.rakuten.co.jp/item/1/405162_10000129/1.1/",
-  refDate: "2026年10月14日参照",
+  refDate: "2026年12月13日参照",
   rating: "3.98",
-  count: 865,
-  breakdown: "★5：233件／★4：435件／★3：160件／★2：19件／★1：18件",
+  count: 871,
+  breakdown: "★5：235件／★4：439件／★3：160件／★2：19件／★1：18件",
 };
 
 
@@ -210,7 +210,7 @@ export default function RunwayCureSolePage() {
         <div className="bg-[#faf7f3] border-l-4 border-[#8a6a4f] p-4 rounded-r-lg text-sm text-gray-700">
           <p className="font-bold text-gray-900 mb-1">この記事の結論</p>
           <p className="mb-2"><strong>どこで売ってる？：</strong>購入はメーカーの公式店（FLORe公式ショップ楽天市場店）が中心で、ドン・キホーテ・薬局・靴店など実店舗での取り扱いは確認されていません。公式店では2足・3足セットも販売されています（2026年11月10日確認。<a href="#where-to-buy" className="text-[#8a6a4f] underline">販売店の詳細はこちら</a>）。</p>
-          <p>ランウェイキュアソールは3点アーチサポートで美姿勢を促すインソールです。即効的なダイエット効果は期待できませんが、楽天公式店の実レビュー（総合3.98・865件、2026年10月14日参照）では姿勢面の変化を挙げる声が見られます。</p>
+          <p>ランウェイキュアソールは3点アーチサポートで美姿勢を促すインソールです。即効的なダイエット効果は期待できませんが、楽天公式店の実レビュー（総合3.98・871件、2026年12月13日参照）では姿勢面の変化を挙げる声が見られます。</p>
         </div>
         <div className="text-center my-8">
           <OfficialCTA product="runway" />
@@ -313,7 +313,7 @@ export default function RunwayCureSolePage() {
             足裏の3つのアーチ（内側縦アーチ・外側縦アーチ・横アーチ）を同時にサポートする独自設計が特徴で、履くだけで自然と正しい姿勢へ導いてくれます。
           </p>
           <p>
-            楽天公式店の商品レビューは総合3.98（865件・2026年10月14日参照）で、姿勢面の変化を挙げる声が見られます。
+            楽天公式店の商品レビューは総合3.98（871件・2026年12月13日参照）で、姿勢面の変化を挙げる声が見られます。
             一方で、サイズ展開がM・Lの2サイズのみ（女性向け）という点や、外反母趾の方には注意が必要な点もあります。
           </p>
           <p>
@@ -1024,7 +1024,7 @@ export default function RunwayCureSolePage() {
           <div className="space-y-3 text-sm text-gray-600 leading-relaxed">
             <p>
               ランウェイキュアソールは、足裏3点アーチサポートにより美姿勢をサポートするインソールです。
-              楽天公式店の実レビュー（総合3.98・865件、2026年10月14日参照）では、
+              楽天公式店の実レビュー（総合3.98・871件、2026年12月13日参照）では、
               「背筋が伸びる感じがする」といった姿勢面の変化を挙げる声が見られます。
             </p>
             <p>
