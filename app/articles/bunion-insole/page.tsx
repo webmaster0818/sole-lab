@@ -152,7 +152,7 @@ export default function BunionInsolePage() {
             おすすめと注意点
           </h1>
           <p className="text-gray-600 text-sm md:text-base leading-relaxed mb-6">
-            「親指の付け根が痛い」「靴を履くと母趾球が当たって辛い」。外反母趾は日本人女性の約30%が抱えると言われる代表的な足のトラブルです。本記事では外反母趾の原因と症状、インソールによる改善メカニズム、ダイエットインソール3商品の外反母趾対応比較、そして整形外科を受診すべき目安まで解説します。
+            「親指の付け根が痛い」「靴を履くと母趾球が当たって辛い」。本記事では外反母趾の原因と症状、インソールによる改善メカニズム、ダイエットインソール3商品の外反母趾対応比較、そして整形外科を受診すべき目安まで解説します。
           </p>
           <div className="flex flex-wrap gap-2 text-xs">
             <span className="bg-[#faf7f3] text-[#8a6a4f] px-3 py-1 rounded-full font-medium border border-[#e8ded6]">
