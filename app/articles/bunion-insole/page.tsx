@@ -36,19 +36,19 @@ const structuredData = {
     url: "https://sole-laboratory.com",
   },
   datePublished: "2026-04-16",
-  dateModified: "2026-11-11",
+  dateModified: "2026-12-13",
 };
 
 const faqs = [
   {
     question: "外反母趾はインソールで治りますか？",
     answer:
-      "インソールで外反母趾の変形自体を完全に元に戻すことは難しいですが、痛みの軽減・進行の予防・歩行バランスの改善には効果が期待できます。軽度〜中等度の外反母趾であれば、インソールとストレッチの併用で症状の大幅な改善が見込めます。重度の場合は手術が必要になることもあるため、整形外科への受診をおすすめします。",
+      "インソールで外反母趾の変形そのものを元に戻すことは難しく、当サイトで紹介している3商品も外反母趾向けの製品ではありません。日本整形外科学会は、痛みが強く靴を履いての歩行がつらくなると手術を行うと説明しています。痛みがある場合は、インソールを選ぶ前に整形外科で相談してください。",
   },
   {
     question: "外反母趾でもダイエットインソールは使えますか？",
     answer:
-      "軽度〜中等度の外反母趾であれば、多くのダイエットインソールは使用可能です。ただし、つま先部分が狭い設計のインソールや、母趾球付近に硬い突起があるタイプは外反母趾を悪化させる可能性があるため注意が必要です。本記事で紹介している3商品のうち、ピットソールとスリムアップインソールは外反母趾の方にも比較的安心して使えます。",
+      "3商品の公式サイトには、外反母趾の方が使えるかどうかの案内は見当たりません。つま先が窮屈になる、親指の付け根に当たって痛むといった場合は使用をやめ、整形外科で相談してください。",
   },
   {
     question: "外反母趾の痛みがある場合、インソールはいつから使えますか？",
@@ -172,7 +172,7 @@ export default function BunionInsolePage() {
       <div className="max-w-4xl mx-auto px-4 mt-4">
         <div className="bg-[#faf7f3] border-l-4 border-[#8a6a4f] p-4 rounded-r-lg text-sm text-gray-700">
           <p className="font-bold text-gray-900 mb-1">この記事の結論</p>
-          <p>外反母趾にインソールは有効ですが、進行度により効果が異なります。HV角35°未満（軽度〜中度）では58.3%に痛みの軽減効果が報告されていますが、35°以上（重度）では18.8%にとどまります。早期からのインソール使用が重要です。</p>
+          <p>インソールで外反母趾の変形そのものを元に戻すことは難しく、当サイトで扱う3商品も外反母趾向けの製品ではありません。日本整形外科学会は、痛みの程度（出っ張りを押すと痛む・靴を履くと痛む・靴を脱いでも痛む）が問題になると説明しています（<a href="https://www.joa.or.jp/public/sick/condition/hallux_valgus.html" target="_blank" rel="noopener noreferrer" className="underline">日本整形外科学会「外反母趾」</a>・2026年12月13日確認）。痛みがある場合は、まず整形外科で相談してください。</p>
         </div>
       </div>
 
@@ -192,77 +192,11 @@ export default function BunionInsolePage() {
           </h2>
           <div className="space-y-4 text-gray-700 text-sm md:text-base leading-relaxed">
             <p>
-              外反母趾（がいはんぼし）とは、足の親指（母趾）が小指側に曲がり、親指の付け根の関節が内側に突き出した状態を指します。医学的には、母趾の外反角度が20度以上の場合に外反母趾と診断されます。
+              外反母趾（がいはんぼし）とは、足の親指（母趾）が小指側に曲がり、親指の付け根の関節が内側に突き出した状態を指します。日本整形外科学会は、変形は見た目に明らかで、痛みの程度（親指の出っ張りを押すと痛む・靴を履くと痛む・靴を脱いでも痛む）が問題になると説明しています（<a href="https://www.joa.or.jp/public/sick/condition/hallux_valgus.html" target="_blank" rel="noopener noreferrer" className="underline">日本整形外科学会「外反母趾」</a>・2026年12月13日確認）。
             </p>
             <p>
               外反母趾は単に見た目の問題だけでなく、歩行時の痛み、靴選びの困難さ、バランスの崩れによる膝・腰への負担など、生活の質に大きく影響します。放置すると進行するケースが多いため、早めの対策が重要です。
             </p>
-          </div>
-
-          <div className="card mt-8">
-            <h3 className="text-base font-bold text-gray-900 mb-4">
-              外反母趾の進行度
-            </h3>
-            <div className="overflow-x-auto">
-              <table className="w-full text-sm">
-                <thead>
-                  <tr className="border-b-2 border-[#e8ded6]">
-                    <th className="py-2 text-left text-gray-500 font-medium">
-                      段階
-                    </th>
-                    <th className="py-2 text-left text-gray-500 font-medium">
-                      外反角度
-                    </th>
-                    <th className="py-2 text-left text-gray-500 font-medium">
-                      症状
-                    </th>
-                    <th className="py-2 text-left text-gray-500 font-medium">
-                      対策
-                    </th>
-                  </tr>
-                </thead>
-                <tbody>
-                  {[
-                    {
-                      stage: "正常",
-                      angle: "15度未満",
-                      symptom: "痛みなし。見た目の変形もなし。",
-                      action: "予防としてインソールの使用が推奨",
-                    },
-                    {
-                      stage: "軽度",
-                      angle: "15〜25度",
-                      symptom: "軽い痛みが時々ある。靴によっては当たる。",
-                      action: "インソール＋ストレッチで改善が期待できる",
-                    },
-                    {
-                      stage: "中等度",
-                      angle: "25〜40度",
-                      symptom: "歩行時に痛みが出る。母趾球の赤み・腫れ。",
-                      action: "インソール＋整形外科の受診を推奨",
-                    },
-                    {
-                      stage: "重度",
-                      angle: "40度以上",
-                      symptom: "常に痛み。第2趾の上に親指が乗る。",
-                      action: "整形外科での治療（手術含む）が必要",
-                    },
-                  ].map((row) => (
-                    <tr
-                      key={row.stage}
-                      className="border-b border-gray-100"
-                    >
-                      <td className="py-2 text-gray-900 font-medium">
-                        {row.stage}
-                      </td>
-                      <td className="py-2 text-gray-600">{row.angle}</td>
-                      <td className="py-2 text-gray-600">{row.symptom}</td>
-                      <td className="py-2 text-gray-600">{row.action}</td>
-                    </tr>
-                  ))}
-                </tbody>
-              </table>
-            </div>
           </div>
 
           <div className="space-y-4 text-gray-700 text-sm md:text-base leading-relaxed mt-8">
@@ -667,7 +601,7 @@ export default function BunionInsolePage() {
           </h2>
           <div className="space-y-4 text-gray-700 text-sm md:text-base leading-relaxed mb-8">
             <p>
-              軽度の外反母趾であればインソールとセルフケアで十分に対応できますが、以下のような場合は自己判断せず、整形外科を受診することを強くおすすめします。
+              以下のような場合は自己判断せず、整形外科を受診することを強くおすすめします。
             </p>
           </div>
 
@@ -704,35 +638,6 @@ export default function BunionInsolePage() {
               </div>
             ))}
           </div>
-        </div>
-      </section>
-
-      {/* 外反母趾の進行度とインソール対応 */}
-      <section className="py-12 md:py-16 bg-gray-50">
-        <div className="max-w-4xl mx-auto px-4">
-          <h3 className="text-lg md:text-xl font-bold text-gray-900 mb-4">
-            外反母趾の進行度とインソール対応の目安
-          </h3>
-          <p className="text-gray-700 leading-relaxed mb-4">
-            外反母趾の角度（HV角）によって、適切なインソールの選び方が変わります。進行度に合わせた対応をご確認ください。
-          </p>
-          <div className="space-y-3 mb-4">
-            <div className="bg-green-50 p-4 rounded-lg">
-              <h4 className="font-bold text-green-800 mb-1">軽度（15〜20度）</h4>
-              <p className="text-gray-700 text-sm">アーチサポートインソールで悪化防止と痛みの軽減が期待できます。早期のケアが進行予防に効果的です。</p>
-            </div>
-            <div className="bg-yellow-50 p-4 rounded-lg">
-              <h4 className="font-bold text-yellow-800 mb-1">中度（20〜40度）</h4>
-              <p className="text-gray-700 text-sm">外反母趾専用インソールの使用を推奨します。ダイエットインソールは要注意で、特にランウェイキュアソールの3点アーチが親指付け根に当たる場合があります。</p>
-            </div>
-            <div className="bg-red-50 p-4 rounded-lg">
-              <h4 className="font-bold text-red-800 mb-1">重度（40度以上）</h4>
-              <p className="text-gray-700 text-sm">医療機関でのオーダーメイドインソールを推奨します。市販品では十分な矯正力が得られない場合があります。</p>
-            </div>
-          </div>
-          <p className="text-gray-600 text-sm bg-[#faf7f3] p-3 rounded-lg">
-            「ゲル素材のクロスラインが親指を広げ、摩擦と痛みを軽減する」タイプのインソールが外反母趾には特に効果的です。
-          </p>
         </div>
       </section>
 
@@ -778,7 +683,7 @@ export default function BunionInsolePage() {
               ダイエットインソール3商品の中では、3点アーチサポートを搭載したピットソールが外反母趾にも最も適しています。スリムアップインソールも概ね良好ですが、ランウェイキュアソールは3点アーチが親指の付け根に当たる場合があるため注意が必要です。
             </p>
             <p>
-              ただし、インソールで変形自体を元に戻すことは難しく、あくまで「痛みの軽減・進行の予防・歩行の改善」がインソールの役割です。中等度以上の外反母趾や、痛みが強い場合は整形外科を受診してください。早めの対策が、将来の足の健康を守ります。
+              ただし、インソールで変形自体を元に戻すことは難しく、当サイトで扱う3商品も外反母趾向けの製品ではありません。痛みがある場合や変形が気になる場合は、整形外科を受診してください。
             </p>
           </div>
 
