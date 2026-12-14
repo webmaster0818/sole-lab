@@ -36,7 +36,7 @@ const structuredData = {
     url: "https://sole-laboratory.com",
   },
   datePublished: "2026-04-01",
-  dateModified: "2026-11-14",
+  dateModified: "2026-12-15",
 };
 
 const faqStructuredData = {
@@ -140,6 +140,11 @@ const REVIEW_SOURCES = {
     url: "https://www.cosme.net/products/10231734/",
     refDate: "2026年12月4日参照",
   },
+  lips: {
+    name: "LIPS ピットソールの商品ページ",
+    url: "https://lipscosme.com/products/540102",
+    refDate: "2026年12月15日参照",
+  },
 };
 
 const badReviewTrends = [
@@ -175,6 +180,11 @@ const goodReviewTrends = [
     title: "@cosmeのクチコミ評価は7点満点中5.4（118件）",
     text: "化粧品・美容のクチコミサイト@cosmeでは、ピットソールのクチコミ評価が7点満点中5.4、クチコミ件数が118件と表示されています（2026年12月4日参照）。楽天・ダイエットカフェとは満点の基準が違うため、数字を横に並べて比べることはできません。",
     source: REVIEW_SOURCES.cosme,
+  },
+  {
+    title: "LIPSの評価点数は3.96（87件）",
+    text: "美容のクチコミアプリLIPSでは、ピットソールの評価点数が3.96、クチコミ件数が87件と表示されています（2026年12月15日参照）。LIPSは「レーティング信頼性への取り組み」として、提供品のクチコミや投稿者ごとの付け方の偏りを補正した点数を出しているため、単純な平均ではありません。楽天・@cosmeの数字とは算出方法が違うため、横に並べて比べることはできません。",
+    source: REVIEW_SOURCES.lips,
   },
 ];
 
@@ -538,6 +548,12 @@ export default function PitsolePage() {
                   &#9679;
                 </span>
                 @cosmeのクチコミ評価は7点満点中5.4（118件・2026年12月4日参照）
+              </li>
+              <li className="flex items-start gap-2">
+                <span className="text-[#8a6a4f] mt-0.5 shrink-0">
+                  &#9679;
+                </span>
+                LIPSの評価点数は3.96（87件・偏りを補正した点数・2026年12月15日参照）
               </li>
               <li className="flex items-start gap-2">
                 <span className="text-[#8a6a4f] mt-0.5 shrink-0">
