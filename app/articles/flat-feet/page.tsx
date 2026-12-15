@@ -545,15 +545,19 @@ export default function FlatFeetPage() {
             <div className="bg-gray-50 rounded-lg p-4 text-sm text-gray-700">
               <p className="font-bold text-gray-900 mb-2">スペック</p>
               <ul className="space-y-1">
-                <li>監修：美容整体師・井上剛志氏</li>
+                <li>
+                  監修：美容整体師・井上剛志氏（出典：
+                  <a href="https://ichiban-boshi.com/shop/products/B_sui_s" target="_blank" rel="noopener noreferrer nofollow" className="underline">ロッピング公式ショップ 一番星</a>
+                  の商品ページ表記・2026年12月13日確認。商品内容に「美容整体師『井上剛志監修』」と記載）
+                </li>
                 <li>サイズ展開：S（23.0〜24.5cm）／M（25.0〜26.5cm）の2サイズ</li>
                 <li>構造：フリーフィンガーサポート／アーチプッシュアップ／スリーアップバランスの3つ</li>
                 <li>特徴：抗菌防臭加工済み</li>
               </ul>
               <p className="mt-3 text-xs text-gray-500 leading-relaxed">
-                出典：
+                サイズ・構造・特徴の出典：
                 <a href="https://ichiban-boshi.com/shop/products/B_sui_s" target="_blank" rel="noopener noreferrer nofollow" className="underline">ロッピング公式ショップ 一番星</a>
-                の商品ページ表記（2026年11月25日確認。「美容整体師『井上剛志監修』」と記載）。厚みの数値は公式に記載がありません。
+                の商品ページ表記（2026年11月25日確認）。厚みの数値は公式に記載がありません。
               </p>
             </div>
           </div>
