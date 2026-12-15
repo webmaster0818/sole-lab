@@ -59,10 +59,10 @@ const faqStructuredData = {
     },
     {
       "@type": "Question",
-      name: "膝が痛くなりやすいのですが、インソールで改善しますか？",
+      name: "膝が痛くなりやすいのですが、インソールで変わりますか？",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "下山時の膝の痛みの多くは、着地衝撃が膝に集中することが原因です。衝撃吸収性能の高いインソールを使うことで、足裏で衝撃を吸収・分散し、膝への負担を軽減できます。また、アーチサポートにより足のアライメントが改善されることで、膝への偏った力がかかりにくくなります。",
+        text: "インソールで膝の痛みが改善するかは、当サイトで紹介している3商品の公式には案内がありません。痛みが続く場合は整形外科で相談し、下山時はトレッキングポールの使用や歩幅を小さくするなど、着地の衝撃を減らす歩き方も合わせて検討してください。",
       },
     },
     {
@@ -195,11 +195,11 @@ export default function HikingInsolePage() {
           <div className="bg-white border-2 border-[#8a6a4f] rounded-xl p-5 md:p-6 mb-6 shadow-sm relative">
             <span className="absolute -top-3 left-4 bg-[#8a6a4f] text-white text-xs font-bold px-3 py-1 rounded-full">おすすめ 1</span>
             <h3 className="text-base md:text-xl font-bold text-gray-900 mt-2 mb-3">ピットソール（Pitsole）</h3>
-            <p className="text-sm md:text-base text-gray-700 leading-relaxed mb-3">世界特許取得の3点サポート構造が、重荷を背負った状態でも足裏のアーチを確実にサポートします。適度な硬さと衝撃吸収のバランスが登山に最適で、長時間の山行でも疲れにくい設計です。累計200万足（2025年4月時点）の販売実績が品質の高さを証明しています。</p>
+            <p className="text-sm md:text-base text-gray-700 leading-relaxed mb-3">販売元が「世界特許取得」と案内している3点サポート構造のインソールです。サイズは公式の4サイズ（XS〜L・21.0〜27.5cm）。累計200万足（2025年4月時点）の販売実績があります。公式に登山用途の案内はないため、登山靴に入れる場合は厚みとサイズが合うかを手持ちの靴で確かめてください。</p>
             <ul className="text-sm text-gray-700 space-y-1 mb-4">
-              <li className="flex items-start gap-2"><span className="text-[#8a6a4f] font-bold mt-0.5">+</span><span>世界特許の3点サポートで重荷にも負けない安定性</span></li>
-              <li className="flex items-start gap-2"><span className="text-[#8a6a4f] font-bold mt-0.5">+</span><span>適度な硬さで登山に必要な踏ん張りが効く</span></li>
-              <li className="flex items-start gap-2"><span className="text-[#8a6a4f] font-bold mt-0.5">+</span><span>カット調整で登山靴にぴったりフィット</span></li>
+              <li className="flex items-start gap-2"><span className="text-[#8a6a4f] font-bold mt-0.5">+</span><span>世界特許取得（販売元の案内）の3点サポート構造</span></li>
+              <li className="flex items-start gap-2"><span className="text-[#8a6a4f] font-bold mt-0.5">+</span><span>公式の4サイズ（XS〜L・21.0〜27.5cm）</span></li>
+              <li className="flex items-start gap-2"><span className="text-[#8a6a4f] font-bold mt-0.5">+</span><span>登山用途の案内は公式になし</span></li>
             </ul>
             <Link href="/pitsole/" className="inline-block text-sm font-bold text-[#8a6a4f] hover:underline">ピットソールの詳細レビューを見る &rarr;</Link>
           </div>
@@ -207,12 +207,12 @@ export default function HikingInsolePage() {
           <div className="bg-white border-2 border-gray-200 rounded-xl p-5 md:p-6 mb-6 shadow-sm relative">
             <span className="absolute -top-3 left-4 bg-gray-700 text-white text-xs font-bold px-3 py-1 rounded-full">おすすめ 2</span>
             <h3 className="text-base md:text-xl font-bold text-gray-900 mt-2 mb-3">スリムアップインソール（Slim Up Insole）</h3>
-            <p className="text-sm md:text-base text-gray-700 leading-relaxed mb-3">美容整体師監修の正しい重心移動を促す設計が、登山での効率的な歩行をサポートします。正しい体重移動ができると、無駄な筋肉の使い方が減り、長時間の山行でも疲れにくくなります。男女兼用で幅広いサイズに対応しています。</p>
+            <p className="text-sm md:text-base text-gray-700 leading-relaxed mb-3">販売元が「美容整体師『井上剛志監修』」と案内しているインソールです。公式に登山用途や疲れにくさの案内はありません。サイズは公式の案内で確認してください。</p>
             <SupervisorSource className="mt-2" />
             <ul className="text-sm text-gray-700 space-y-1 mb-4">
-              <li className="flex items-start gap-2"><span className="text-[#8a6a4f] font-bold mt-0.5">+</span><span>正しい重心移動で効率的な登山歩行をサポート</span></li>
-              <li className="flex items-start gap-2"><span className="text-[#8a6a4f] font-bold mt-0.5">+</span><span>無駄な筋肉疲労を抑え長時間の山行に対応</span></li>
-              <li className="flex items-start gap-2"><span className="text-[#8a6a4f] font-bold mt-0.5">+</span><span>男女兼用で幅広いサイズ展開</span></li>
+              <li className="flex items-start gap-2"><span className="text-[#8a6a4f] font-bold mt-0.5">+</span><span>美容整体師の監修（販売元の案内）</span></li>
+              <li className="flex items-start gap-2"><span className="text-[#8a6a4f] font-bold mt-0.5">+</span><span>登山用途の案内は公式になし</span></li>
+              <li className="flex items-start gap-2"><span className="text-[#8a6a4f] font-bold mt-0.5">+</span><span>サイズは公式で確認</span></li>
             </ul>
             <Link href="/slim-up-insole/" className="inline-block text-sm font-bold text-[#8a6a4f] hover:underline">スリムアップインソールの詳細レビューを見る &rarr;</Link>
           </div>
@@ -220,11 +220,11 @@ export default function HikingInsolePage() {
           <div className="bg-white border-2 border-gray-200 rounded-xl p-5 md:p-6 mb-6 shadow-sm relative">
             <span className="absolute -top-3 left-4 bg-gray-700 text-white text-xs font-bold px-3 py-1 rounded-full">おすすめ 3</span>
             <h3 className="text-base md:text-xl font-bold text-gray-900 mt-2 mb-3">ランウェイキュアソール（RUNWAY CURE SOLE）</h3>
-            <p className="text-sm md:text-base text-gray-700 leading-relaxed mb-3">美姿勢サポート機能が、重荷で崩れがちな登山中の姿勢を改善します。骨盤の安定をサポートすることで、腰への負担を軽減し、長時間のザック歩行でも腰痛を起こしにくくなります。軽量で登山時の重量増加を最小限に抑えます。</p>
+            <p className="text-sm md:text-base text-gray-700 leading-relaxed mb-3">公式が「足元から身体バランスを整える機能性インソール」と案内している3点アーチサポート設計のインソールです。サイズはM（22.5〜23.5cm）・L（24.0〜25.0cm）の2つ。公式に登山用途や腰痛についての案内はありません。</p>
             <ul className="text-sm text-gray-700 space-y-1 mb-4">
-              <li className="flex items-start gap-2"><span className="text-[#8a6a4f] font-bold mt-0.5">+</span><span>美姿勢サポートで重荷による腰への負担を軽減</span></li>
-              <li className="flex items-start gap-2"><span className="text-[#8a6a4f] font-bold mt-0.5">+</span><span>骨盤の安定で長時間のザック歩行が楽に</span></li>
-              <li className="flex items-start gap-2"><span className="text-[#8a6a4f] font-bold mt-0.5">+</span><span>軽量設計で荷物の重量増加を最小限に</span></li>
+              <li className="flex items-start gap-2"><span className="text-[#8a6a4f] font-bold mt-0.5">+</span><span>3点アーチサポート設計（公式の案内）</span></li>
+              <li className="flex items-start gap-2"><span className="text-[#8a6a4f] font-bold mt-0.5">+</span><span>サイズはM・Lの2つ</span></li>
+              <li className="flex items-start gap-2"><span className="text-[#8a6a4f] font-bold mt-0.5">+</span><span>登山用途の案内は公式になし</span></li>
             </ul>
             <Link href="/runway-cure-sole/" className="inline-block text-sm font-bold text-[#8a6a4f] hover:underline">ランウェイキュアソールの詳細レビューを見る &rarr;</Link>
           </div>
@@ -323,8 +323,8 @@ export default function HikingInsolePage() {
               <div className="px-4 pb-4 text-sm text-gray-700 leading-relaxed">通気性に優れた素材を使用したインソールを選べば、蒸れを大幅に軽減できます。メッシュ素材や吸湿速乾機能を備えた製品がおすすめです。また、休憩時にインソールを取り出して乾かすことで、蒸れ対策になります。</div>
             </details>
             <details className="group bg-white border border-gray-200 rounded-lg">
-              <summary className="cursor-pointer p-4 text-sm md:text-base font-bold text-gray-900 flex items-center justify-between">膝が痛くなりやすいのですが、インソールで改善しますか？<span className="ml-2 text-gray-400 group-open:rotate-180 transition-transform">&#9662;</span></summary>
-              <div className="px-4 pb-4 text-sm text-gray-700 leading-relaxed">下山時の膝の痛みの多くは、着地衝撃が膝に集中することが原因です。衝撃吸収性能の高いインソールを使うことで、足裏で衝撃を吸収・分散し、膝への負担を軽減できます。また、アーチサポートにより足のアライメントが改善されることで、膝への偏った力がかかりにくくなります。</div>
+              <summary className="cursor-pointer p-4 text-sm md:text-base font-bold text-gray-900 flex items-center justify-between">膝が痛くなりやすいのですが、インソールで変わりますか？<span className="ml-2 text-gray-400 group-open:rotate-180 transition-transform">&#9662;</span></summary>
+              <div className="px-4 pb-4 text-sm text-gray-700 leading-relaxed">インソールで膝の痛みが改善するかは、当サイトで紹介している3商品の公式には案内がありません。痛みが続く場合は整形外科で相談し、下山時はトレッキングポールの使用や歩幅を小さくするなど、着地の衝撃を減らす歩き方も合わせて検討してください。</div>
             </details>
             <details className="group bg-white border border-gray-200 rounded-lg">
               <summary className="cursor-pointer p-4 text-sm md:text-base font-bold text-gray-900 flex items-center justify-between">ローカットのトレッキングシューズにもインソールは必要ですか？<span className="ml-2 text-gray-400 group-open:rotate-180 transition-transform">&#9662;</span></summary>
@@ -340,9 +340,9 @@ export default function HikingInsolePage() {
           <div className="bg-gray-50 border border-gray-200 rounded-xl p-5 md:p-6 mb-6">
             <p className="text-sm font-bold text-gray-900 mb-3">今回紹介した主要3商品</p>
             <ul className="text-sm text-gray-700 space-y-2">
-              <li><Link href="/pitsole/" className="text-[#8a6a4f] font-bold hover:underline">ピットソール</Link>：世界特許の3点サポートで重荷にも負けない安定性。登山に最適なバランス設計。</li>
-              <li><Link href="/slim-up-insole/" className="text-[#8a6a4f] font-bold hover:underline">スリムアップインソール</Link>：正しい重心移動で効率的な登山歩行をサポート。男女兼用。</li>
-              <li><Link href="/runway-cure-sole/" className="text-[#8a6a4f] font-bold hover:underline">ランウェイキュアソール</Link>：美姿勢サポートで重荷による腰への負担を軽減。軽量設計。</li>
+              <li><Link href="/pitsole/" className="text-[#8a6a4f] font-bold hover:underline">ピットソール</Link>：世界特許取得（販売元の案内）の3点サポート構造。公式の4サイズ（XS〜L）。</li>
+              <li><Link href="/slim-up-insole/" className="text-[#8a6a4f] font-bold hover:underline">スリムアップインソール</Link>：美容整体師の監修（販売元の案内）。</li>
+              <li><Link href="/runway-cure-sole/" className="text-[#8a6a4f] font-bold hover:underline">ランウェイキュアソール</Link>：3点アーチサポート設計（公式の案内）。サイズはM・Lの2つ。</li>
             </ul>
           </div>
 
