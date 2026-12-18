@@ -33,7 +33,7 @@ const structuredData = {
     url: "https://sole-laboratory.com",
   },
   datePublished: "2026-05-17",
-  dateModified: "2026-05-17",
+  dateModified: "2026-12-18",
 };
 
 const faqStructuredData = {
@@ -45,7 +45,7 @@ const faqStructuredData = {
       name: "ゴルフ用インソールでスコアは本当に改善しますか？",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "インソールだけでスコアが劇的に改善するわけではありませんが、足元の安定性が向上することでスイングの再現性が高まり、ミスショットの減少につながります。また、18ホール歩いても疲れにくくなるため、後半のショットの精度低下を防ぐ効果が期待できます。",
+        text: "インソールでスコアが改善するという公的なデータや、当サイトで紹介している3商品の公式の記載はありません。当サイトでは商品を使用していないため、スコアへの効果は評価していません。靴が足に合っているか・長時間歩いて足裏が痛くならないかを基準に選んでください。",
       },
     },
     {
@@ -256,11 +256,11 @@ export default function GolfInsolePage() {
             <span className="absolute -top-3 left-4 bg-[#8a6a4f] text-white text-xs font-bold px-3 py-1 rounded-full">おすすめ 1</span>
             <h3 className="text-base md:text-xl font-bold text-gray-900 mt-2 mb-3">ピットソール（Pitsole）</h3>
             <p className="text-sm md:text-base text-gray-700 leading-relaxed mb-3">
-              世界特許取得のBMZ社の3点サポート構造が、ゴルフスイング時の足裏安定性を高めます。適度な硬さでアーチを支えつつ、長時間の歩行でも疲れにくいバランスの良い設計です。スイングの再現性を高めたいゴルファーに最適な一枚です。
+              公式の説明では、拇趾球・小趾球・かかとの3点で足裏を支える構造と、かかとを包み込むカップ形状のインソールです。ゴルフでの効果（スイングの安定・スコア）は公式に記載がないため、当サイトでは評価していません。
             </p>
             <ul className="text-sm text-gray-700 space-y-1 mb-4">
-              <li className="flex items-start gap-2"><span className="text-[#8a6a4f] font-bold mt-0.5">+</span><span>世界特許の3点サポートでスイング時の安定性が抜群</span></li>
-              <li className="flex items-start gap-2"><span className="text-[#8a6a4f] font-bold mt-0.5">+</span><span>適度な硬さとクッション性のバランスが良い</span></li>
+              <li className="flex items-start gap-2"><span className="text-[#8a6a4f] font-bold mt-0.5">+</span><span>3点で足裏を支える構造（公式の説明）</span></li>
+              <li className="flex items-start gap-2"><span className="text-[#8a6a4f] font-bold mt-0.5">+</span><span>かかとを包み込むカップ形状（公式の説明）</span></li>
               <li className="flex items-start gap-2"><span className="text-[#8a6a4f] font-bold mt-0.5">+</span><span>XS〜Lの4サイズ展開でカット調整可能</span></li>
             </ul>
             <Link href="/pitsole/" className="inline-block text-sm font-bold text-[#8a6a4f] hover:underline">ピットソールの詳細レビューを見る &rarr;</Link>
@@ -271,14 +271,13 @@ export default function GolfInsolePage() {
             <span className="absolute -top-3 left-4 bg-gray-700 text-white text-xs font-bold px-3 py-1 rounded-full">おすすめ 2</span>
             <h3 className="text-base md:text-xl font-bold text-gray-900 mt-2 mb-3">スリムアップインソール（Slim Up Insole）</h3>
             <p className="text-sm md:text-base text-gray-700 leading-relaxed mb-3">
-              美容整体師監修のインソールで、正しい重心移動を促す設計がゴルフに適しています。スイング時の体重移動がスムーズになり、パワーの伝達効率が向上します。男女兼用で幅広いサイズに対応しており、ゴルフシューズとの相性も良好です。
+              公式通販では「美容整体師『井上剛志監修』」と表記されています。サイズはS（23.0〜24.5cm）・M（25.0〜26.5cm）です。ゴルフでの効果（重心移動・パワーの伝達）は公式に記載がないため、当サイトでは評価していません。
             </p>
             <SupervisorSource className="mt-2" />
             <ul className="text-sm text-gray-700 space-y-1 mb-4">
-              <li className="flex items-start gap-2"><span className="text-[#8a6a4f] font-bold mt-0.5">+</span><span>正しい重心移動を促しスイングの体重移動がスムーズに</span></li>
-              <li className="flex items-start gap-2"><span className="text-[#8a6a4f] font-bold mt-0.5">+</span><span>美容整体師監修で全身のバランスを最適化</span></li>
-              <li className="flex items-start gap-2"><span className="text-[#8a6a4f] font-bold mt-0.5">+</span><span>男女兼用で幅広いサイズに対応</span></li>
-            </ul>
+              <li className="flex items-start gap-2"><span className="text-[#8a6a4f] font-bold mt-0.5">+</span><span>S（23.0〜24.5cm）・M（25.0〜26.5cm）の2サイズ</span></li>
+              <li className="flex items-start gap-2"><span className="text-[#8a6a4f] font-bold mt-0.5">+</span><span>美容整体師の監修（公式通販の表記）</span></li>
+                          </ul>
             <Link href="/slim-up-insole/" className="inline-block text-sm font-bold text-[#8a6a4f] hover:underline">スリムアップインソールの詳細レビューを見る &rarr;</Link>
           </div>
 
@@ -287,12 +286,11 @@ export default function GolfInsolePage() {
             <span className="absolute -top-3 left-4 bg-gray-700 text-white text-xs font-bold px-3 py-1 rounded-full">おすすめ 3</span>
             <h3 className="text-base md:text-xl font-bold text-gray-900 mt-2 mb-3">ランウェイキュアソール（RUNWAY CURE SOLE）</h3>
             <p className="text-sm md:text-base text-gray-700 leading-relaxed mb-3">
-              美姿勢サポート機能がゴルフのアドレス姿勢の改善に貢献します。骨盤周りの筋肉を正しく使えるよう設計されているため、スイング軸の安定とパワーの効率的な伝達をサポート。
+              公式の説明では「足元から身体バランスを整える機能性インソール」で、3点アーチサポートの設計です。ゴルフでの効果（アドレス姿勢・スイング軸）は公式に記載がないため、当サイトでは評価していません。
             </p>
             <ul className="text-sm text-gray-700 space-y-1 mb-4">
-              <li className="flex items-start gap-2"><span className="text-[#8a6a4f] font-bold mt-0.5">+</span><span>美姿勢サポートでアドレス姿勢が安定</span></li>
-              <li className="flex items-start gap-2"><span className="text-[#8a6a4f] font-bold mt-0.5">+</span><span>骨盤周りの筋肉活性化でスイング軸が安定</span></li>
-              <li className="flex items-start gap-2"><span className="text-[#8a6a4f] font-bold mt-0.5">+</span><span>M（22.5〜23.5cm）・L（24.0〜25.0cm）の2サイズ展開</span></li>
+              <li className="flex items-start gap-2"><span className="text-[#8a6a4f] font-bold mt-0.5">+</span><span>3点アーチサポートの設計（公式の説明）</span></li>
+                            <li className="flex items-start gap-2"><span className="text-[#8a6a4f] font-bold mt-0.5">+</span><span>M（22.5〜23.5cm）・L（24.0〜25.0cm）の2サイズ展開</span></li>
             </ul>
             <Link href="/runway-cure-sole/" className="inline-block text-sm font-bold text-[#8a6a4f] hover:underline">ランウェイキュアソールの詳細レビューを見る &rarr;</Link>
           </div>
@@ -429,7 +427,7 @@ export default function GolfInsolePage() {
                 <span className="ml-2 text-gray-400 group-open:rotate-180 transition-transform">&#9662;</span>
               </summary>
               <div className="px-4 pb-4 text-sm text-gray-700 leading-relaxed">
-                インソールだけでスコアが劇的に改善するわけではありませんが、足元の安定性が向上することでスイングの再現性が高まり、ミスショットの減少につながります。また、18ホール歩いても疲れにくくなるため、後半のショットの精度低下を防ぐ効果が期待できます。
+                インソールでスコアが改善するという公的なデータや、当サイトで紹介している3商品の公式の記載はありません。当サイトでは商品を使用していないため、スコアへの効果は評価していません。靴が足に合っているか・長時間歩いて足裏が痛くならないかを基準に選んでください。
               </div>
             </details>
 
@@ -488,9 +486,9 @@ export default function GolfInsolePage() {
           <div className="bg-gray-50 border border-gray-200 rounded-xl p-5 md:p-6 mb-6">
             <p className="text-sm font-bold text-gray-900 mb-3">今回紹介した主要3商品</p>
             <ul className="text-sm text-gray-700 space-y-2">
-              <li><Link href="/pitsole/" className="text-[#8a6a4f] font-bold hover:underline">ピットソール</Link>：世界特許の3点サポートでスイング安定性が抜群。適度な硬さとクッションのバランスが良い。</li>
-              <li><Link href="/slim-up-insole/" className="text-[#8a6a4f] font-bold hover:underline">スリムアップインソール</Link>：正しい重心移動を促し、体重移動がスムーズに。男女兼用。</li>
-              <li><Link href="/runway-cure-sole/" className="text-[#8a6a4f] font-bold hover:underline">ランウェイキュアソール</Link>：美姿勢サポートでアドレス姿勢を改善。</li>
+              <li><Link href="/pitsole/" className="text-[#8a6a4f] font-bold hover:underline">ピットソール</Link>：3点で足裏を支える構造とかかとのカップ形状（公式の説明）。XS〜Lの4サイズ。</li>
+              <li><Link href="/slim-up-insole/" className="text-[#8a6a4f] font-bold hover:underline">スリムアップインソール</Link>：美容整体師の監修（公式通販の表記）。S・Mの2サイズ。</li>
+              <li><Link href="/runway-cure-sole/" className="text-[#8a6a4f] font-bold hover:underline">ランウェイキュアソール</Link>：3点アーチサポートの設計（公式の説明）。M・Lの2サイズ。</li>
             </ul>
           </div>
 
