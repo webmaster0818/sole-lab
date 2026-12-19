@@ -35,7 +35,7 @@ const structuredData = {
     url: "https://sole-laboratory.com",
   },
   datePublished: "2026-04-16",
-  dateModified: "2026-07-05",
+  dateModified: "2026-12-19",
 };
 
 const faqs = [
@@ -67,7 +67,7 @@ const faqs = [
   {
     question: "サイズが合わなかった場合の保証はありますか？",
     answer:
-      "公式サイトには、90日間使用して実感がない場合の全額返金保証の記載があります（2026年7月確認時点）。適用条件や対象となる購入形態は変更される場合があるため、購入前に必ず公式サイトで最新の保証条件をご確認ください。",
+      "公式通販（株式会社FLORe）のサイズ交換は、3足セット以上の購入・未開封・商品到着後3日以内の電話連絡がすべて条件です（返送料は購入者負担・2026年12月19日確認）。それ以外のお客様都合による返品・返金・交換は受け付けていません。同じ公式通販にある90日間の全額返金保証は、別商品のキュリエットシリーズが対象です。",
   },
 ];
 
@@ -426,7 +426,7 @@ export default function RunwaySizeGuidePage() {
       <section className="py-12 md:py-16 bg-gray-50">
         <div className="max-w-4xl mx-auto px-4">
           <h2 className="text-xl md:text-2xl font-bold text-gray-900 mb-6">
-            価格と返金保証（サイズ選びの失敗リスクに備える）
+            価格とサイズ交換の条件
           </h2>
           <div className="card">
             <div className="overflow-x-auto">
@@ -472,7 +472,7 @@ export default function RunwaySizeGuidePage() {
 
           <div className="space-y-4 text-gray-700 text-sm md:text-base leading-relaxed mt-6">
             <p>
-              公式サイトには、<strong>90日間使用して実感がない場合の全額返金保証</strong>の記載があります（2026年7月確認時点）。サイズ選びに不安がある方は、購入前に保証の適用条件（対象となる購入形態・申請方法など）を公式サイトで確認しておくと安心です。
+              公式通販（株式会社FLORe）のサイズ交換は、<strong>3足セット以上の購入・未開封・商品到着後3日以内の電話連絡がすべて条件</strong>です（返送料は購入者負担・2026年12月19日確認）。それ以外のお客様都合による返品・返金・交換は受け付けていません。90日間の全額返金保証は別商品のキュリエットシリーズが対象で、インソールは含まれていません。出典：<a href="https://runway-official.jp/shop/law_info" className="underline" target="_blank" rel="noopener noreferrer">ランウェイ公式通販 特定商取引法に基づく表記</a>
             </p>
             <p>
               なお、3足以上のセット購入でM/Lを混ぜられる場合がある点（公式サイト記載）も、境目サイズの方にとっては失敗リスクを下げる選択肢になります。

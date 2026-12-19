@@ -30,7 +30,7 @@ const structuredData = {
     url: "https://sole-laboratory.com",
   },
   datePublished: "2026-04-01",
-  dateModified: "2026-11-10",
+  dateModified: "2026-12-19",
 };
 
 const faqStructuredData = {
@@ -1220,7 +1220,7 @@ export default function RankingPage() {
               <tr>
                 <td className="px-4 py-3 font-medium text-gray-900">保証・その他</td>
                 <td className="px-4 py-3">偽造品対策（Amazon Transparency）登録</td>
-                <td className="px-4 py-3">90日間の全額返金保証（公式サイト）</td>
+                <td className="px-4 py-3">サイズ交換保証（3足セット以上・未開封・到着後3日以内の連絡）</td>
                 <td className="px-4 py-3">美容整体師・井上剛志氏監修</td>
               </tr>
             </tbody>

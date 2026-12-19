@@ -25,7 +25,7 @@ const structuredData = {
   author: { "@type": "Organization", name: "ソールラボ 編集部", url: "https://sole-laboratory.com/about/" },
   publisher: { "@type": "Organization", name: "ソールラボ", url: "https://sole-laboratory.com" },
   datePublished: "2026-05-17",
-  dateModified: "2026-11-02",
+  dateModified: "2026-12-19",
 };
 
 const faqStructuredData = {
@@ -36,7 +36,7 @@ const faqStructuredData = {
     { "@type": "Question", name: "インソールのプレゼントは失礼にあたりませんか？", acceptedAnswer: { "@type": "Answer", text: "健康や快適さへの気遣いとして贈れば、失礼にはあたりません。「足の疲れが気になると言っていたので」「健康のためにぜひ使ってみて」など、相手を思いやるメッセージを添えると好印象です。ただし、体型に関する指摘と受け取られないよう、ダイエット効果を前面に出すのは避けてください。" } },
     { "@type": "Question", name: "予算はどのくらいが適切ですか？", acceptedAnswer: { "@type": "Answer", text: "この記事で紹介している3商品は、公式価格で1足6,578〜6,980円（税込）です（ピットソール6,578円・ランウェイキュアソール6,980円・スリムアップインソール6,980円。各商品ページに記載の確認日時点）。ピットソールにはまとめ買いセットがあり、スリムアップインソールの公式通販にはセット販売の記載がありません。価格は変わることがあるため、購入前に公式ショップでご確認ください。" } },
     { "@type": "Question", name: "どんな方にインソールのプレゼントが喜ばれますか？", acceptedAnswer: { "@type": "Answer", text: "立ち仕事をしている方、よく歩く方、足腰の疲れを訴えている方、健康意識の高い方に特に喜ばれます。また、ゴルフや登山などのスポーツを趣味にしている方への贈り物としても最適です。40代以上の方は足のトラブルが増える年代のため、予防的なプレゼントとして好評です。" } },
-    { "@type": "Question", name: "サイズが合わなかった場合、交換できますか？", acceptedAnswer: { "@type": "Answer", text: "公式ショップの条件は商品で異なります（2026年11月2日確認）。ピットソール（BACCHUS ONLINE SHOP）は、注文を間違えた・気に入らないなどお客様都合のキャンセル・返品・交換を受け付けていません。ランウェイキュアソール（FLOReSHOP）も、お客様都合の返品・返金・キャンセルは「いかなる場合も」受け付けないと特定商取引法に基づく表記に記載しています。スリムアップインソール（一番星）は、未使用・未開封に限り商品到着後8日以内であれば返品・交換を受け付けています。どの商品も、贈る前に相手の靴のサイズを確認してから選ぶのが確実です。" } },
+    { "@type": "Question", name: "サイズが合わなかった場合、交換できますか？", acceptedAnswer: { "@type": "Answer", text: "公式ショップの条件は商品で異なります（2026年12月19日確認）。ピットソール（BACCHUS ONLINE SHOP）は、注文を間違えた・気に入らないなどお客様都合のキャンセル・返品・交換を受け付けていません。ランウェイキュアソール（FLOReSHOP）も、お客様都合の返品・返金・キャンセルは「いかなる場合も」受け付けないと特定商取引法に基づく表記に記載しています。ただしサイズ交換だけは、3足セット以上・未開封・商品到着後3日以内の電話連絡をすべて満たす場合に対象となります（返送料は購入者負担）。スリムアップインソール（一番星）は、未使用・未開封に限り商品到着後8日以内であれば返品・交換を受け付けています。どの商品も、贈る前に相手の靴のサイズを確認してから選ぶのが確実です。" } },
     { "@type": "Question", name: "ラッピングや熨斗は対応していますか？", acceptedAnswer: { "@type": "Answer", text: "スリムアップインソールの公式ショップ（一番星）は、よくある質問で「現在、ラッピングサービスは承っておりません」と案内しています。ピットソール（BACCHUS ONLINE SHOP）とランウェイキュアソール（FLOReSHOP）は、よくある質問・特定商取引法に基づく表記にラッピングの記載を確認できませんでした（2026年11月2日確認）。ラッピングが必要な場合は、ギフトバッグを別に用意し、メッセージカードを添えて渡す方法があります。" } },
   ],
 };
@@ -209,7 +209,7 @@ export default function GiftInsolePage() {
                 </tr>
                 <tr>
                   <td className="p-3 border-b border-gray-200 font-bold">ランウェイキュアソール<br /><span className="font-normal text-xs text-gray-500">FLOReSHOP</span></td>
-                  <td className="p-3 border-b border-gray-200">受け付けていない（「いかなる場合も」と記載）</td>
+                  <td className="p-3 border-b border-gray-200">受け付けていない（「いかなる場合も」と記載）。サイズ交換のみ、3足セット以上・未開封・到着後3日以内の電話連絡で対象</td>
                   <td className="p-3 border-b border-gray-200">商品到着後3日以内</td>
                   <td className="p-3 border-b border-gray-200">記載を確認できず</td>
                 </tr>
@@ -222,7 +222,7 @@ export default function GiftInsolePage() {
               </tbody>
             </table>
           </div>
-          <p className="text-xs text-gray-500 leading-relaxed mb-4">出典：<a href="https://bacchus-inc.jp/shop/faq" className="underline" target="_blank" rel="noopener noreferrer">BACCHUS ONLINE SHOP よくある質問</a>／<a href="https://fshop.jp/shop/law_info" className="underline" target="_blank" rel="noopener noreferrer">FLOReSHOP 特定商取引法に基づく表記</a>／<a href="https://ichiban-boshi.com/shop/faq" className="underline" target="_blank" rel="noopener noreferrer">一番星 よくある質問</a>（いずれも2026年11月2日確認）。楽天市場など公式ショップ以外で買う場合は、その店舗の条件が適用されます。</p>
+          <p className="text-xs text-gray-500 leading-relaxed mb-4">出典：<a href="https://bacchus-inc.jp/shop/faq" className="underline" target="_blank" rel="noopener noreferrer">BACCHUS ONLINE SHOP よくある質問</a>／<a href="https://runway-official.jp/shop/law_info" className="underline" target="_blank" rel="noopener noreferrer">FLOReSHOP 特定商取引法に基づく表記</a>／<a href="https://ichiban-boshi.com/shop/faq" className="underline" target="_blank" rel="noopener noreferrer">一番星 よくある質問</a>（返品・交換は2026年12月19日、ラッピングは2026年11月2日確認）。楽天市場など公式ショップ以外で買う場合は、その店舗の条件が適用されます。</p>
           <div className="bg-amber-50 border border-amber-200 rounded-lg p-4">
             <p className="text-sm text-gray-700 leading-relaxed">
               <span className="font-bold text-amber-700">ポイント：</span>
@@ -296,7 +296,7 @@ export default function GiftInsolePage() {
             </details>
             <details className="group bg-white border border-gray-200 rounded-lg">
               <summary className="cursor-pointer p-4 text-sm md:text-base font-bold text-gray-900 flex items-center justify-between">サイズが合わなかった場合、交換できますか？<span className="ml-2 text-gray-400 group-open:rotate-180 transition-transform">&#9662;</span></summary>
-              <div className="px-4 pb-4 text-sm text-gray-700 leading-relaxed">公式ショップの条件は商品で異なります（2026年11月2日確認）。ピットソール（BACCHUS ONLINE SHOP）は、注文を間違えた・気に入らないなどお客様都合のキャンセル・返品・交換を受け付けていません。ランウェイキュアソール（FLOReSHOP）も、お客様都合の返品・返金・キャンセルは「いかなる場合も」受け付けないと特定商取引法に基づく表記に記載しています。スリムアップインソール（一番星）は、未使用・未開封に限り商品到着後8日以内であれば返品・交換を受け付けています。どの商品も、贈る前に相手の靴のサイズを確認してから選ぶのが確実です。</div>
+              <div className="px-4 pb-4 text-sm text-gray-700 leading-relaxed">公式ショップの条件は商品で異なります（2026年12月19日確認）。ピットソール（BACCHUS ONLINE SHOP）は、注文を間違えた・気に入らないなどお客様都合のキャンセル・返品・交換を受け付けていません。ランウェイキュアソール（FLOReSHOP）も、お客様都合の返品・返金・キャンセルは「いかなる場合も」受け付けないと特定商取引法に基づく表記に記載しています。ただしサイズ交換だけは、3足セット以上・未開封・商品到着後3日以内の電話連絡をすべて満たす場合に対象となります（返送料は購入者負担）。スリムアップインソール（一番星）は、未使用・未開封に限り商品到着後8日以内であれば返品・交換を受け付けています。どの商品も、贈る前に相手の靴のサイズを確認してから選ぶのが確実です。</div>
             </details>
             <details className="group bg-white border border-gray-200 rounded-lg">
               <summary className="cursor-pointer p-4 text-sm md:text-base font-bold text-gray-900 flex items-center justify-between">ラッピングや熨斗は対応していますか？<span className="ml-2 text-gray-400 group-open:rotate-180 transition-transform">&#9662;</span></summary>

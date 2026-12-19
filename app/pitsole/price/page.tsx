@@ -28,7 +28,7 @@ const structuredData = {
     url: "https://sole-laboratory.com",
   },
   datePublished: "2026-04-08",
-  dateModified: "2026-11-14",
+  dateModified: "2026-12-19",
 };
 
 const faqStructuredData = {
@@ -375,7 +375,7 @@ export default function PitsolePricePage() {
                 </li>
                 <li className="flex items-start gap-2">
                   <span className="text-green-600 mt-0.5 shrink-0">&#10003;</span>
-                  <span>サイズ交換対応（未使用品・7日以内）</span>
+                  <span>不良・破損は受け取り後7日以内の連絡で交換（お客様都合の返品・交換は不可）</span>
                 </li>
               </ul>
             </div>
@@ -520,7 +520,7 @@ export default function PitsolePricePage() {
             いずれの実店舗でも取り扱いはありません。
             ピットソールは公式サイト・楽天・Amazonの<strong>オンライン販売のみ</strong>です。
             「店頭で実物を見てから買いたい」という方には残念ですが、
-            公式サイトではサイズ交換にも対応しているので、ネット購入でもサイズの心配は少ないでしょう。
+            公式ショップはお客様都合の返品・交換を受け付けていないため、足の実寸を測ってサイズを確かめてから注文してください。
           </p>
         </section>
 
@@ -681,7 +681,7 @@ export default function PitsolePricePage() {
               },
               {
                 q: "セット購入で届いたインソールのサイズは変更できますか？",
-                a: "セット購入の場合、まず1足を試してからサイズ変更の相談ができます。未使用・未開封品に限り、到着後7日以内に公式サイトへ連絡すればサイズ交換が可能です。",
+                a: "公式ショップは、お客様都合の返品・交換を受け付けていません（2026年12月19日、公式のよくあるご質問で確認）。セットでもサイズ違いを理由にした交換はできないため、サイズに迷う場合は先に単品で確かめてください。",
               },
             ].map((item, i) => (
               <details

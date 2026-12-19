@@ -37,7 +37,7 @@ const structuredData = {
     url: "https://sole-laboratory.com",
   },
   datePublished: "2026-04-01",
-  dateModified: "2026-12-13",
+  dateModified: "2026-12-19",
 };
 
 const faqStructuredData = {
@@ -752,11 +752,19 @@ export default function RunwayCureSolePage() {
               </li>
               <li className="flex items-start gap-2">
                 <span className="text-gray-400 mt-0.5 shrink-0">-</span>
+                サイズ交換：3足セット以上を購入し、未開封のまま、商品到着後3日以内に電話で連絡した場合に限り対象。返送料は購入者負担です
+              </li>
+              <li className="flex items-start gap-2">
+                <span className="text-gray-400 mt-0.5 shrink-0">-</span>
+                全額返金保証：公式通販にある90日間の保証は「キュリエットシリーズ」が対象で、ランウェイキュアソールは含まれていません
+              </li>
+              <li className="flex items-start gap-2">
+                <span className="text-gray-400 mt-0.5 shrink-0">-</span>
                 定期購入：同じ表記に、ランウェイキュアソールの定期購入や解約方法の記載は確認できませんでした
               </li>
             </ul>
             <p className="text-xs text-gray-500 leading-relaxed">
-              出典：<a href="https://fshop.jp/shop/law_info" className="underline" target="_blank" rel="noopener noreferrer">FLOReSHOP 特定商取引法に基づく表記</a>（2026年12月1日確認）。楽天市場店・Amazonなど購入先によって条件が異なる場合があるため、注文前にその店舗の返品条件をご確認ください。お客様都合の返品は受け付けていないため、<a href="#sizing" className="underline">サイズ選びのポイント</a>を先にご確認ください。
+              出典：<a href="https://runway-official.jp/shop/law_info" className="underline" target="_blank" rel="noopener noreferrer">ランウェイ公式通販 特定商取引法に基づく表記</a>（2026年12月19日確認）。楽天市場店・Amazonなど購入先によって条件が異なる場合があるため、注文前にその店舗の返品条件をご確認ください。お客様都合の返品は受け付けていないため、<a href="#sizing" className="underline">サイズ選びのポイント</a>を先にご確認ください。
             </p>
           </div>
         </div>
@@ -842,7 +850,7 @@ export default function RunwayCureSolePage() {
               <tr><td className="px-4 py-3 font-medium text-gray-900">カラー</td><td className="px-4 py-3">ブラック</td></tr>
               <tr><td className="px-4 py-3 font-medium text-gray-900">お手入れ</td><td className="px-4 py-3">公式表記なし</td></tr>
               <tr><td className="px-4 py-3 font-medium text-gray-900">生産国</td><td className="px-4 py-3">中国</td></tr>
-              <tr><td className="px-4 py-3 font-medium text-gray-900">保証</td><td className="px-4 py-3">90日間使用して実感がない場合の全額返金保証（公式サイト）</td></tr>
+              <tr><td className="px-4 py-3 font-medium text-gray-900">保証</td><td className="px-4 py-3">サイズ交換保証：3足セット以上・未開封・到着後3日以内の電話連絡が条件（公式通販・2026年12月19日確認）。全額返金保証は対象外</td></tr>
             </tbody>
           </table>
         </div>

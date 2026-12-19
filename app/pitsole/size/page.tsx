@@ -28,7 +28,7 @@ const structuredData = {
     url: "https://sole-laboratory.com",
   },
   datePublished: "2026-04-15",
-  dateModified: "2026-11-14",
+  dateModified: "2026-12-19",
 };
 
 const faqStructuredData = {
@@ -64,7 +64,7 @@ const faqStructuredData = {
       name: "ピットソールのサイズ交換はできますか？",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "公式サイト購入の場合、未使用・未カット品に限り交換が可能です。商品到着後7日以内にカスタマーサポートへ連絡してください。楽天やAmazon経由の場合は各プラットフォームの返品ポリシーに従います。カット済み・使用済みは交換対象外となります。",
+        text: "公式ショップ（BACCHUS ONLINE SHOP）では、お客様都合のキャンセル・返品・交換は受け付けていません（2026年12月19日、公式のよくあるご質問で確認）。交換の対象は不良・破損や注文と異なる商品が届いた場合で、商品お受け取り後7日以内の連絡が必要です。楽天市場やAmazonで購入した場合の条件は、注文前に販売ページでご確認ください。",
       },
     },
     {
@@ -1063,9 +1063,9 @@ export default function PitsoleSizePage() {
           </h2>
 
           <p className="text-gray-700 text-sm leading-relaxed mb-8">
-            「買ったけどサイズが合わなかった」という場合の
-            対処法をまとめました。購入先によって対応が異なるため、
-            事前に確認しておいてください。
+            公式ショップは、サイズが合わないなどお客様都合の返品・交換を受け付けていません。
+            注文前に足の実寸を測り、サイズ表と照らし合わせてください。
+            公式の条件と、ほかの販売先で確認したい点をまとめました。
           </p>
           {/* サイズ確認後の購買導線(9/28追加・既存コード) */}
           <div className="text-center mt-6">
@@ -1075,44 +1075,40 @@ export default function PitsoleSizePage() {
 
           {/* 公式サイト */}
           <h3 className="text-lg font-bold text-gray-900 mb-4 pl-3 border-l-4 border-[#c9a76c]">
-            公式サイトの交換ポリシー
+            公式ショップの返品・交換の条件
           </h3>
 
           <div className="bg-white border border-[#e8ded6] rounded-xl p-5 mb-4">
             <div className="space-y-3">
               <div className="flex items-start gap-3">
                 <span className="bg-[#8a6a4f] text-white text-xs font-bold px-2 py-0.5 rounded shrink-0 mt-0.5">
-                  条件
+                  お客様都合
                 </span>
                 <p className="text-sm text-gray-700">
-                  未使用・未カット品に限り、商品到着後7日以内に連絡で交換可能
+                  注文を間違えた、商品が気に入らないなどの理由によるキャンセル・返品・交換は受け付けていない
                 </p>
               </div>
               <div className="flex items-start gap-3">
                 <span className="bg-[#c9a76c] text-white text-xs font-bold px-2 py-0.5 rounded shrink-0 mt-0.5">
-                  送料
+                  不良・破損
                 </span>
                 <p className="text-sm text-gray-700">
-                  サイズ交換の場合、返送料は購入者負担。
-                  再発送料は公式側で負担されるケースが多い
+                  商品お受け取り後7日以内にBACCHUS受付窓口へ連絡すると、送料・手数料は販売元の負担で交換
                 </p>
               </div>
               <div className="flex items-start gap-3">
                 <span className="bg-gray-500 text-white text-xs font-bold px-2 py-0.5 rounded shrink-0 mt-0.5">
-                  手順
+                  注意
                 </span>
                 <p className="text-sm text-gray-700">
-                  カスタマーサポートへメールまたは問い合わせフォームから連絡
-                  → 指示に従って返送 → 新しいサイズを発送
+                  8日を過ぎた場合と、事前の連絡なしに返送した場合は、返品・交換の対象外
                 </p>
               </div>
             </div>
           </div>
 
-          <p className="text-gray-700 text-sm leading-relaxed mb-8">
-            公式サイト（BACCHUS ONLINE SHOP）での購入が
-            最も交換がスムーズです。サイズに不安がある方は、
-            公式サイトからの購入をおすすめします。
+          <p className="text-gray-700 text-xs leading-relaxed mb-8">
+            出典：<a href="https://bacchus-inc.jp/shop/faq" className="underline" target="_blank" rel="noopener noreferrer">BACCHUS ONLINE SHOP よくあるご質問</a>（2026年12月19日確認）
           </p>
 
           {/* 楽天・Amazon */}
@@ -1127,10 +1123,9 @@ export default function PitsoleSizePage() {
               </p>
               <p className="text-xs text-gray-600 leading-relaxed">
                 楽天の公式ショップ（BACCHUS ONLINE SHOP）で購入した場合は、
-                ショップの返品ポリシーに従います。
-                基本的に未使用・未カット品に限り交換対応。
-                楽天の「あんしん返品」対象外の場合が多いため、
-                ショップに直接問い合わせてください。
+                そのショップの返品条件に従います。
+                公式ショップの条件と同じとは限らないため、
+                注文前に会社概要・返品のページをご確認ください。
               </p>
             </div>
             <div className="bg-white border border-[#e8ded6] rounded-xl p-5">
@@ -1138,17 +1133,15 @@ export default function PitsoleSizePage() {
                 Amazonの場合
               </p>
               <p className="text-xs text-gray-600 leading-relaxed">
-                Amazon経由の場合は、Amazonの返品ポリシーが適用されます。
-                商品到着後30日以内であれば未使用品の返品・交換が可能です。
-                ただし開封済みの場合は返金額が減額されるケースがあります。
-                Amazonアカウントの注文履歴から手続きできます。
+                返品の可否や期限は、販売元・出荷元によって異なります。
+                注文前に、商品ページの販売元と返品条件の表示をご確認ください。
               </p>
             </div>
           </div>
 
           {/* 交換時の注意点 */}
           <h3 className="text-lg font-bold text-gray-900 mb-4 pl-3 border-l-4 border-[#c9a76c]">
-            交換時の注意点
+            注文前に確認したいこと
           </h3>
 
           <div className="bg-[#faf7f3] border border-[#e8ded6] rounded-xl p-6">
@@ -1158,11 +1151,9 @@ export default function PitsoleSizePage() {
                   1.
                 </span>
                 <span>
-                  <strong>カット済み・使用済みは交換不可。</strong>
-                  一度でもカットしたり使用した場合は、
-                  どの販売チャネルでも交換の対象外となります。
-                  サイズに不安がある場合は、
-                  試着してからカットするようにしてください。
+                  <strong>足の実寸を測ってから注文する。</strong>
+                  公式ショップではサイズ違いを理由にした交換ができないため、
+                  普段の靴のサイズだけで決めず、足長を測ってサイズ表と照らし合わせてください。
                 </span>
               </li>
               <li className="flex items-start gap-2">
@@ -1170,9 +1161,8 @@ export default function PitsoleSizePage() {
                   2.
                 </span>
                 <span>
-                  <strong>パッケージは捨てないで。</strong>
-                  外箱やパッケージが必要な場合があります。
-                  サイズを確認するまでは捨てずに保管してください。
+                  <strong>届いたらすぐに中身を確認する。</strong>
+                  不良・破損や注文との違いは、お受け取り後7日以内の連絡が条件です。
                 </span>
               </li>
               <li className="flex items-start gap-2">
@@ -1180,21 +1170,8 @@ export default function PitsoleSizePage() {
                   3.
                 </span>
                 <span>
-                  <strong>セット購入の部分交換は要確認。</strong>
-                  まとめ買いセット（2足・4足・6足）の場合、
-                  1足だけサイズ交換できるかはショップによって対応が異なります。
-                  事前にカスタマーサポートにご確認ください。
-                </span>
-              </li>
-              <li className="flex items-start gap-2">
-                <span className="text-[#8a6a4f] font-bold shrink-0">
-                  4.
-                </span>
-                <span>
-                  <strong>メルカリ等での購入は交換不可。</strong>
-                  フリマアプリや非正規ショップでの購入品は、
-                  公式のサイズ交換対象外です。
-                  正規販売店での購入が安心です。
+                  <strong>サイズに迷うときは、まとめ買いより先に1足で確かめる。</strong>
+                  セットで購入しても、お客様都合の返品・交換ができない点は同じです。
                 </span>
               </li>
             </ul>
@@ -1428,11 +1405,10 @@ export default function PitsoleSizePage() {
               </summary>
               <div className="px-5 pb-5">
                 <p className="text-sm text-gray-700 leading-relaxed">
-                  公式サイト購入の場合、未使用・未カット品に限り商品到着後7日以内に
-                  カスタマーサポートへ連絡すれば交換可能です。
-                  楽天やAmazon経由の場合は各プラットフォームの返品ポリシーに従います。
-                  カット済み・使用済みの場合はどの販売チャネルでも交換対象外となるため、
-                  カットする前にサイズをご確認ください。
+                  公式ショップでは、お客様都合の返品・交換は受け付けていません。
+                  交換の対象は、不良・破損や注文と異なる商品が届いた場合で、
+                  商品お受け取り後7日以内の連絡が必要です（2026年12月19日、公式のよくあるご質問で確認）。
+                  楽天市場やAmazonで購入した場合の条件は、注文前に販売ページでご確認ください。
                 </p>
               </div>
             </details>
