@@ -20,10 +20,10 @@ const structuredData = {
   author: { "@type": "Organization", name: "ソールラボ 編集部", url: "https://sole-laboratory.com/about/" },
   publisher: { "@type": "Organization", name: "ソールラボ", url: "https://sole-laboratory.com" },
   datePublished: "2026-06-05",
-  dateModified: "2026-11-26",
+  dateModified: "2026-12-20",
 };
 
-const faqs = [{"q": "ダイエットインソールは履くだけで痩せますか？", "a": "履くだけで痩せる魔法ではありません。正しい歩き方と毎日の継続、食事・運動との組み合わせで効果が高まります。"}, {"q": "元の中敷きは外すべきですか？", "a": "はい。フィットと効果を保つため、元の中敷きを外してインソールと入れ替えるのがおすすめです。サイズはカットして調整します。"}, {"q": "1日何時間履けば良いですか？", "a": "決まりはありませんが、できるだけ日常的に履くのが理想です。最初は短時間から慣らし、徐々に時間を延ばしてください。"}, {"q": "元の中敷きの上に重ねて入れてもいいですか？", "a": "基本的には元の中敷きを外して入れ替えるのがおすすめです。重ねると靴の中が窮屈になり、つま先や甲が圧迫されてサイズ感が変わったり、ズレやすくなったりします。元の中敷きが取り外せない靴では、ハーフ（前足部）タイプを選ぶなどの工夫をしてください。"}, {"q": "毎日洗ったほうがいいですか？お手入れの頻度は？", "a": "毎日洗う必要はありませんが、汗や皮脂で汚れやニオイがたまりやすいため、定期的なお手入れがおすすめです。使用後は靴から取り出して陰干しし、湿気を逃がすと清潔に保てます。洗える素材かどうかや洗い方は製品ごとに異なるため、各製品の表示に従ってください。"}, {"q": "履いていて違和感や痛みが出たら？", "a": "アーチサポートのある製品では、慣れるまで足裏に押し上げられる感覚や違和感が出ることがあります。まずは短時間の使用から慣らしてください。我慢できない痛みやしびれ、皮膚のトラブルが続く場合は使用を中止し、必要に応じて医療機関にご相談ください。"}, {"q": "インソールが靴の中で浮いたりズレたりするときは？", "a": "元の中敷きを外し忘れていないか、カットが大きすぎ・小さすぎないかをまずご確認ください。かかとを靴の奥まで押し込んで装着し直すと改善することも多く見られます。それでもズレる場合は、元の中敷きを型紙にして輪郭を少しずつ再調整するか、固定方法について製品の表示・公式の案内を確認してください。"}, {"q": "慣らし期間はどのくらいを目安にすればいいですか？", "a": "一般に、数日〜2週間程度かけて短時間の使用から少しずつ時間を延ばす方法がよく紹介されます。ただし慣れるまでの期間には個人差があるため、足の状態を見ながら無理なく進めてください。強い痛みやしびれが続く場合は使用を中止し、整形外科などの受診をご検討ください。"}];
+const faqs = [{"q": "ダイエットインソールは履くだけで痩せますか？", "a": "履くだけで痩せるものではありません。体重を落とすには、食事や運動を含めた生活全体の見直しが必要です。"}, {"q": "元の中敷きは外すべきですか？", "a": "はい。靴の中が窮屈にならないよう、元の中敷きを外してインソールと入れ替えるのがおすすめです。サイズはカットして調整します。"}, {"q": "1日何時間履けば良いですか？", "a": "決まりはありませんが、できるだけ日常的に履くのが理想です。最初は短時間から慣らし、徐々に時間を延ばしてください。"}, {"q": "元の中敷きの上に重ねて入れてもいいですか？", "a": "基本的には元の中敷きを外して入れ替えるのがおすすめです。重ねると靴の中が窮屈になり、つま先や甲が圧迫されてサイズ感が変わったり、ズレやすくなったりします。元の中敷きが取り外せない靴では、ハーフ（前足部）タイプを選ぶなどの工夫をしてください。"}, {"q": "毎日洗ったほうがいいですか？お手入れの頻度は？", "a": "毎日洗う必要はありませんが、汗や皮脂で汚れやニオイがたまりやすいため、定期的なお手入れがおすすめです。使用後は靴から取り出して陰干しし、湿気を逃がすと清潔に保てます。洗える素材かどうかや洗い方は製品ごとに異なるため、各製品の表示に従ってください。"}, {"q": "履いていて違和感や痛みが出たら？", "a": "アーチサポートのある製品では、慣れるまで足裏に押し上げられる感覚や違和感が出ることがあります。まずは短時間の使用から慣らしてください。我慢できない痛みやしびれ、皮膚のトラブルが続く場合は使用を中止し、必要に応じて医療機関にご相談ください。"}, {"q": "インソールが靴の中で浮いたりズレたりするときは？", "a": "元の中敷きを外し忘れていないか、カットが大きすぎ・小さすぎないかをまずご確認ください。かかとを靴の奥まで押し込んで装着し直すと改善することも多く見られます。それでもズレる場合は、元の中敷きを型紙にして輪郭を少しずつ再調整するか、固定方法について製品の表示・公式の案内を確認してください。"}, {"q": "慣らし期間はどのくらいを目安にすればいいですか？", "a": "一般に、数日〜2週間程度かけて短時間の使用から少しずつ時間を延ばす方法がよく紹介されます。ただし慣れるまでの期間には個人差があるため、足の状態を見ながら無理なく進めてください。強い痛みやしびれが続く場合は使用を中止し、整形外科などの受診をご検討ください。"}];
 
 const faqStructuredData = {
   "@context": "https://schema.org",
@@ -45,7 +45,7 @@ const breadcrumbStructuredData = {
   ],
 };
 
-const points = [{"t": "靴に正しくフィットさせる", "b": "元の中敷きを外し、サイズに合わせてカットして入れます。ズレると効果が落ちるため、しっかりフィットさせてください。"}, {"t": "かかと着地→蹴り出しの歩き方", "b": "かかとから着地し、足裏全体を通してつま先で地面を蹴る歩き方を意識すると、下半身を使えて効果的です。"}, {"t": "毎日続ける", "b": "効果は継続が前提。普段の靴に入れて毎日履き、まずは習慣化することが大切です。"}];
+const points = [{"t": "靴に正しくフィットさせる", "b": "元の中敷きを外し、サイズに合わせてカットして入れます。ズレは違和感の原因になるため、入れたあとに歩いて確かめてください。"}, {"t": "かかと着地→蹴り出しの歩き方", "b": "かかとから着地し、足裏全体を通してつま先で地面を蹴る歩き方を意識してください。"}, {"t": "毎日続ける", "b": "普段よく履く靴に入れておくと続けやすくなります。違和感があるときは無理をせず、時間を短くしてください。"}];
 const related = [{"href": "/articles/breaking-in-insole/", "label": "インソールに慣れるまで"}, {"href": "/articles/diet-period-insole/", "label": "効果が出る期間の目安"}, {"href": "/articles/diet-mechanism/", "label": "ダイエットインソールの仕組み"}, {"href": "/articles/walking-diet/", "label": "ウォーキングダイエット"}, {"href": "/articles/washing-guide/", "label": "インソールの洗い方・お手入れガイド"}];
 
 export default function CorrectUsagePage() {
@@ -64,25 +64,25 @@ export default function CorrectUsagePage() {
             <time dateTime="2026-06-05" className="text-xs text-gray-500">2026年6月5日</time>
           </div>
           <h1 className="text-xl md:text-3xl lg:text-4xl font-bold text-gray-900 leading-tight mb-4">ダイエットインソールの効果的な使い方｜正しい歩き方と続け方</h1>
-          <p className="text-sm md:text-base text-gray-700 leading-relaxed">せっかくのダイエットインソール、ただ入れているだけでは効果が半減します。正しい入れ方・歩き方・続け方を押さえることで、姿勢改善やボディメイクのサポート効果を引き出してください。</p>
+          <p className="text-sm md:text-base text-gray-700 leading-relaxed">ダイエットインソールを使うときの、入れ方・歩き方・続け方をまとめました。向きやサイズが合っていないとズレや違和感の原因になるため、まず入れ方から確認してください。</p>
         </header>
 
         <div className="bg-[#faf7f3] border border-[#e8ded6] rounded-xl p-5 mb-10">
           <p className="font-bold text-[#8a6a4f] text-sm mb-2">この記事の結論</p>
-          <p className="text-sm md:text-base text-gray-800 leading-relaxed">ダイエットインソールは、①靴に正しくフィットさせ、②かかと着地→蹴り出しの歩き方を意識し、③毎日続けることで効果が高まります。履くだけで痩せる魔法ではなく、正しい使い方と継続がカギです。</p>
+          <p className="text-sm md:text-base text-gray-800 leading-relaxed">ダイエットインソールは、①靴に正しくフィットさせ、②かかと着地→蹴り出しの歩き方を意識し、③無理のない範囲で続けるのが基本です。履くだけで痩せるものではなく、体型の変化には食事や運動の見直しが欠かせません。</p>
           <p className="text-sm text-gray-700 leading-relaxed mt-3">使い方より先に「そもそも効果はあるのか」を確かめたい方は、効果の考え方と個人差について整理した<Link href="/articles/diet-mechanism/" className="text-[#8a6a4f] underline font-medium">ダイエットインソールの仕組みと効果の根拠</Link>をご覧ください。</p>
         </div>
 
         <section className="mb-12">
-          <h2 className="text-lg md:text-2xl font-bold text-gray-900 border-l-4 border-[#8a6a4f] pl-3 mb-6">なぜ使い方で効果が変わるのか</h2>
-          <p className="text-sm md:text-base text-gray-700 leading-relaxed mb-4">ダイエットインソールは、足元を安定させて姿勢・歩き方を整え、本来使うべき筋肉を働かせることで消費エネルギーを高める『補助』です。ただ入れているだけでは、歩き方のクセが残ったままで効果を引き出しきれません。</p>
-          <p className="text-sm md:text-base text-gray-700 leading-relaxed mb-4">靴にきちんとフィットさせ、かかとから着地してつま先で蹴り出す歩き方を意識し、毎日継続することで、お尻や裏もも、ふくらはぎといった大きな筋肉が使われやすくなり、姿勢改善やボディメイクの効果が高まります。</p>
+          <h2 className="text-lg md:text-2xl font-bold text-gray-900 border-l-4 border-[#8a6a4f] pl-3 mb-6">使い方を確認しておきたい理由</h2>
+          <p className="text-sm md:text-base text-gray-700 leading-relaxed mb-4">インソールは靴の中で足に直接触れるため、向きやサイズが合っていないと、ズレ・圧迫・違和感が出やすくなります。使い方を先に確認しておくと、合わない原因が製品なのか入れ方なのかを見分けやすくなります。</p>
+          <p className="text-sm md:text-base text-gray-700 leading-relaxed mb-4">なお、使い方によって体型や姿勢への効果がどれだけ変わるかを示すデータは、当サイトでは確認できていません。このページでは、靴に合わせて使うための手順に絞って説明します。</p>
         </section>
 
         <section className="mb-12">
           <h2 className="text-lg md:text-2xl font-bold text-gray-900 border-l-4 border-[#8a6a4f] pl-3 mb-6">入れ方とサイズ調整の基本</h2>
           <p className="text-sm md:text-base text-gray-700 leading-relaxed mb-4">まず靴から元の中敷きを取り出し、それを型紙代わりにインソールの上へ重ねて、はみ出した分の輪郭をペンでなぞります。ライン通りにカットすれば、靴のサイズにぴったり合わせられます。少しずつ切って試し履きを繰り返すと、切りすぎを防げます。</p>
-          <p className="text-sm md:text-base text-gray-700 leading-relaxed mb-4">入れるときは前後・左右の向きにご注意ください。多くのインソールはかかと側が深く、つま先側が薄い形状で、左右が分かれているものはL／Rや足の形で区別できます。アーチ（土踏まず）の盛り上がりが内側の正しい位置にくるよう、かかとを靴の奥までしっかり押し込んでセットします。向きを間違えるとフィットも効果も損なわれるため、装着後はかかとが浮かないか歩いて確認してください。</p>
+          <p className="text-sm md:text-base text-gray-700 leading-relaxed mb-4">入れるときは前後・左右の向きにご注意ください。多くのインソールはかかと側が深く、つま先側が薄い形状で、左右が分かれているものはL／Rや足の形で区別できます。アーチ（土踏まず）の盛り上がりが内側の正しい位置にくるよう、かかとを靴の奥までしっかり押し込んでセットします。向きを間違えると足に合わなくなるため、装着後はかかとが浮かないか歩いて確認してください。</p>
         </section>
 
         <section className="mb-12">
@@ -106,7 +106,7 @@ export default function CorrectUsagePage() {
 
         <section id="recommend" className="mb-12">
           <h2 className="text-lg md:text-2xl font-bold text-gray-900 border-l-4 border-[#8a6a4f] pl-3 mb-6">効果的な使い方におすすめのインソール3選</h2>
-          <p className="text-sm md:text-base text-gray-700 leading-relaxed mb-6">正しい使い方を活かせる、フィット感とアーチサポートに優れたインソールが向いています。 詳しい比較は<Link href="/ranking/" className="text-[#8a6a4f] underline font-medium">おすすめランキング</Link>もご覧ください。</p>
+          <p className="text-sm md:text-base text-gray-700 leading-relaxed mb-6">当サイトで扱っている3商品を、公式サイトの記載をもとにまとめました。詳しい比較は<Link href="/ranking/" className="text-[#8a6a4f] underline font-medium">おすすめランキング</Link>もご覧ください。</p>
           <div className="overflow-x-auto mb-4">
             <table className="w-full text-sm border border-gray-200 rounded-xl">
               <thead>
@@ -123,7 +123,7 @@ export default function CorrectUsagePage() {
               </tbody>
             </table>
           </div>
-          <h3 className="text-base md:text-lg font-bold text-gray-900 mb-3 mt-8">口コミの掲載状況（楽天市場の公式店レビュー・2026年11月26日確認）</h3>
+          <h3 className="text-base md:text-lg font-bold text-gray-900 mb-3 mt-8">口コミの掲載状況（楽天市場の公式店レビュー・2026年12月20日確認）</h3>
           <div className="overflow-x-auto mb-3">
             <table className="w-full text-sm border border-gray-200 rounded-xl">
               <thead>
@@ -134,18 +134,19 @@ export default function CorrectUsagePage() {
                 </tr>
               </thead>
               <tbody className="text-gray-700">
-                <tr><td className="p-3 border-b border-gray-200"><a href="https://review.rakuten.co.jp/item/1/409507_10000004/1.1/" className="text-[#8a6a4f] underline" target="_blank" rel="noopener noreferrer">ピットソール 2足SET（BACCHUS ONLINE SHOP）</a></td><td className="p-3 border-b border-gray-200">3.98</td><td className="p-3 border-b border-gray-200">456件</td></tr>
-                <tr><td className="p-3 border-b border-gray-200"><a href="https://review.rakuten.co.jp/item/1/405162_10000129/1.1/" className="text-[#8a6a4f] underline" target="_blank" rel="noopener noreferrer">ランウェイキュアソール（FLORe公式ショップ 楽天市場店）</a></td><td className="p-3 border-b border-gray-200">3.98</td><td className="p-3 border-b border-gray-200">869件</td></tr>
+                <tr><td className="p-3 border-b border-gray-200"><a href="https://review.rakuten.co.jp/item/1/409507_10000004/1.1/" className="text-[#8a6a4f] underline" target="_blank" rel="noopener noreferrer">ピットソール 2足SET（BACCHUS ONLINE SHOP）</a></td><td className="p-3 border-b border-gray-200">3.98</td><td className="p-3 border-b border-gray-200">461件</td></tr>
+                <tr><td className="p-3 border-b border-gray-200"><a href="https://review.rakuten.co.jp/item/1/405162_10000129/1.1/" className="text-[#8a6a4f] underline" target="_blank" rel="noopener noreferrer">ランウェイキュアソール（FLORe公式ショップ 楽天市場店）</a></td><td className="p-3 border-b border-gray-200">3.98</td><td className="p-3 border-b border-gray-200">873件</td></tr>
                 <tr><td className="p-3"><a href="https://review.rakuten.co.jp/item/1/304721_10001278/1.1/" className="text-[#8a6a4f] underline" target="_blank" rel="noopener noreferrer">スリムアップインソール 単品（イッティ公式 楽天市場店）</a></td><td className="p-3">3.57</td><td className="p-3">7件</td></tr>
               </tbody>
             </table>
           </div>
-          <p className="text-xs md:text-sm text-gray-600 leading-relaxed mb-2">出典：楽天市場の各商品レビューページ（2026年11月26日確認）。評価は購入者による5段階の総合評価です。スリムアップインソールは件数が少なく、傾向として読むことはできません。口コミの本文は投稿者に著作権があるため転載していません。当サイトは商品を使用していません。</p>
+          <p className="text-xs md:text-sm text-gray-600 leading-relaxed mb-2">出典：楽天市場の各商品レビューページ（2026年12月20日確認）。評価は購入者による5段階の総合評価です。スリムアップインソールは件数が少なく、傾向として読むことはできません。口コミの本文は投稿者に著作権があるため転載していません。当サイトは商品を使用していません。</p>
+          <p className="text-sm text-gray-700 leading-relaxed mb-2">ピットソールは、楽天市場のほかに@cosmeとLIPSにも評価が掲載されています。満点の基準や点数の出し方が違うため、確認日とあわせて<Link href="/pitsole/" className="text-[#8a6a4f] underline font-medium">ピットソールの詳細ページ</Link>で分けて紹介しています。</p>
         </section>
 
         <section className="mb-12">
           <h2 className="text-lg md:text-2xl font-bold text-gray-900 border-l-4 border-[#8a6a4f] pl-3 mb-6">やりがちなNGと対処</h2>
-          <p className="text-sm md:text-base text-gray-700 leading-relaxed mb-4">サイズが合わずズレる、慣らさずいきなり長時間履いて痛くなる、数日で諦める——これらはよくある失敗です。サイズを合わせ、最初は短時間から慣らし、最低でも1〜3ヶ月は継続してください。</p>
+          <p className="text-sm md:text-base text-gray-700 leading-relaxed mb-4">サイズが合わずズレる、慣らさずいきなり長時間履いて痛くなる——これらは避けたい使い方です。サイズを合わせ、最初は短時間から慣らしてください。</p>
           <p className="text-sm md:text-base text-gray-700 leading-relaxed mb-4">痛みや違和感が強い場合は無理せず使用時間を調整し、合わないと感じたら別の製品も検討してください。</p>
         </section>
 
@@ -199,7 +200,7 @@ export default function CorrectUsagePage() {
 
         <div className="bg-[#8a6a4f] rounded-xl p-6 md:p-8 text-center mb-12">
           <p className="text-white font-bold text-lg mb-2">自分に合うインソールを見つけよう</p>
-          <p className="text-white/90 text-sm mb-5">正しい使い方で効果を引き出せるインソールを選ぶことをおすすめします。</p>
+          <p className="text-white/90 text-sm mb-5">サイズと靴に合うものを選ぶことをおすすめします。</p>
           <Link href="/ranking/" className="inline-block bg-white text-[#8a6a4f] font-bold px-6 py-3 rounded-lg hover:bg-[#faf7f3] transition-colors">おすすめインソールランキングを見る</Link>
         </div>
 
