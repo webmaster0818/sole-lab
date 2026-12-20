@@ -1178,7 +1178,7 @@ export default function RankingPage() {
               <tr>
                 <td className="px-4 py-3 font-medium text-gray-900">素材</td>
                 <td className="px-4 py-3">公式表記なし</td>
-                <td className="px-4 py-3">公式表記なし</td>
+                <td className="px-4 py-3">ポリエステル75％・ポリウレタン25％</td>
                 <td className="px-4 py-3">EVA、ポリエチレン</td>
               </tr>
               <tr>

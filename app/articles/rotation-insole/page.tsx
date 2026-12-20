@@ -114,7 +114,7 @@ export default function RotationPage() {
 
         <section className="mb-12">
           <h2 className="text-lg md:text-2xl font-bold text-gray-900 border-l-4 border-[#8a6a4f] pl-3 mb-6">ローテーション運用のコツと交換時期</h2>
-          <p className="text-sm md:text-base text-gray-700 leading-relaxed mb-4">使い終わったインソールは靴から取り出し、風通しのよい日陰で干すのが基本です。手入れ方法は製品ごとに異なり、ピットソールとランウェイキュアソールは、どちらも水洗いは推奨されておらず、固く絞った布での拭き取り＋陰干しが公式の案内です（ピットソールは2026年11月15日に公式ショップで確認）。詳しくは各製品の説明に従ってください。</p>
+          <p className="text-sm md:text-base text-gray-700 leading-relaxed mb-4">使い終わったインソールは靴から取り出し、風通しのよい日陰で干すのが基本です。手入れ方法は製品ごとに異なります。ピットソールは水洗いが推奨されておらず、固く絞った布での拭き取り＋陰干しが公式の案内です（2026年11月15日に公式ショップで確認）。ランウェイキュアソールは手洗いができ、洗濯後は自然乾燥と案内されています（2026年12月20日に公式通販で確認）。詳しくは各製品の説明に従ってください。</p>
           <p className="text-sm md:text-base text-gray-700 leading-relaxed mb-4">ローテーションしていても、アーチ部分のへたり・表面の剥がれ・クッションの薄れを感じたら交換のサインです。また、足の痛みや変形など気になる症状がある場合は、インソールの使い回しで様子を見るのではなく、整形外科など医療機関への相談を優先してください。</p>
         </section>
 

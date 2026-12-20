@@ -8,7 +8,7 @@ export const metadata: Metadata = {
   title:
     "ランウェイキュアソールの最安値・販売店情報【2026年】｜ソールラボ",
   description:
-    "ランウェイキュアソール（Runway Cure Sole）の最安値・販売店情報を調査。FLOReショップ公式サイトの価格、セット割引、楽天・Amazonの取り扱い状況、購入前の注意点まで詳しく解説します。",
+    "ランウェイキュアソール（Runway Cure Sole）の最安値・販売店情報を調査。販売元の公式通販（1足9,878円）と楽天市場の公式店（1足6,980円〜）の価格差、セットの価格、購入前の注意点まで詳しく解説します。",
   alternates: {
     canonical: "https://sole-laboratory.com/runway-cure-sole/price/",
   },
@@ -16,7 +16,7 @@ export const metadata: Metadata = {
     title:
       "ランウェイキュアソールの最安値・販売店情報【2026年】｜ソールラボ",
     description:
-      "ランウェイキュアソールを最安値で買えるのはどこ？公式サイトのセット割引や販売チャネル別の価格比較をまとめました。",
+      "ランウェイキュアソールを最安値で買えるのはどこ？公式通販と楽天公式店の価格差、セットの価格をまとめました。",
     url: "https://sole-laboratory.com/runway-cure-sole/price/",
     type: "article",
   },
@@ -28,7 +28,7 @@ const structuredData = {
   headline:
     "ランウェイキュアソールの最安値・販売店情報【2026年】",
   description:
-    "ランウェイキュアソールの最安値・販売店情報を調査。公式サイトのセット割引から楽天・Amazonの取り扱い状況まで。",
+    "ランウェイキュアソールの最安値・販売店情報を調査。公式通販と楽天公式店の価格差からセットの価格まで。",
   author: { "@type": "Organization", name: "ソールラボ 編集部", url: "https://sole-laboratory.com/about/" },
   publisher: {
     "@type": "Organization",
@@ -36,7 +36,7 @@ const structuredData = {
     url: "https://sole-laboratory.com",
   },
   datePublished: "2026-04-08",
-  dateModified: "2026-11-10",
+  dateModified: "2026-12-20",
 };
 
 const faqStructuredData = {
@@ -48,7 +48,7 @@ const faqStructuredData = {
       name: "ランウェイキュアソールはどこで買えますか？",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "ランウェイキュアソールはFLOReショップ公式サイトで購入できます。実店舗（ドラッグストア・靴屋など）では販売されていません。公式サイトではセット割引も利用できます。",
+        text: "販売元の株式会社FLOReの公式通販（runway-official.jp）と、楽天市場の公式店（FLORe公式ショップ楽天市場店）で購入できます（2026年12月20日確認）。ドラッグストア・靴屋などの実店舗での取り扱いは確認できていません。",
       },
     },
     {
@@ -56,7 +56,7 @@ const faqStructuredData = {
       name: "ランウェイキュアソールの最安値はいくらですか？",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "最安値はFLOReショップ公式サイトのセット購入です。まとめ買いするほど1足あたりの単価が下がるため、継続使用を考えている方はセット購入がお得です。",
+        text: "当サイトで確認した販売元の窓口では、楽天市場の公式店が安くなっています。FLORe公式ショップ楽天市場店は1足6,980円〜（2026年12月20日確認。2足11,980円・3足17,960円は2026年11月10日確認）、公式通販（runway-official.jp）は1足9,878円でセット割引はありません（2026年12月20日確認・いずれも税込）。",
       },
     },
     {
@@ -64,7 +64,7 @@ const faqStructuredData = {
       name: "楽天やAmazonで購入できますか？",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "楽天市場やAmazonでは正規の取り扱いがない場合があります。類似品や転売品のリスクがあるため、正規品を確実に手に入れたい場合はFLOReショップ公式サイトからの購入をおすすめします。",
+        text: "楽天市場では、販売元の公式店「FLORe公式ショップ楽天市場店」で購入できます（2026年12月20日確認）。それ以外の出品者やAmazonの出品は、販売元を確認してから購入してください。",
       },
     },
     {
@@ -72,7 +72,7 @@ const faqStructuredData = {
       name: "サイズはどれを選べばいいですか？",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "M（22.5〜23.5cm）とL（24.0〜25.0cm）の2サイズ展開です。普段の靴のサイズが23.5cmの方はMサイズ、24.0cm以上の方はLサイズがおすすめです。迷った場合は大きめを選ぶと調整しやすくなります。",
+        text: "M（22.5〜23.5cm）とL（24.0〜25.0cm）の2サイズ展開です。公式通販では「普段お履きの靴下のサイズを目安に」選ぶよう案内されています（2026年12月20日確認）。",
       },
     },
     {
@@ -148,7 +148,7 @@ export default function RunwayCureSolePricePage() {
           <p className="text-sm md:text-base text-gray-600 max-w-2xl mx-auto leading-relaxed">
             ランウェイキュアソールはどこで買えるのか、最もお得に購入できる方法を調査しました。
             <br className="hidden md:block" />
-            公式サイトの割引情報や各販売チャネルの比較をまとめています。
+            販売元の2つの窓口の価格と、購入前の確認点をまとめています。
           </p>
         </div>
       </section>
@@ -185,7 +185,7 @@ export default function RunwayCureSolePricePage() {
                 href="#set-discount"
                 className="hover:text-[#8a6a4f] transition-colors"
               >
-                3. 公式サイトのセット割引詳細
+                3. セットの価格
               </a>
             </li>
             <li>
@@ -240,12 +240,13 @@ export default function RunwayCureSolePricePage() {
             最安値で買えるのはここ！
           </h2>
           <p className="text-sm md:text-base text-gray-700 leading-relaxed mb-4">
-            ランウェイキュアソールを最安値で購入できるのは、販売元である<strong>FLOReショップ公式サイト</strong>です。
-            公式サイトでは単品購入に加え、セット購入による割引が用意されており、まとめ買いするほど1足あたりの価格が安くなります。
+            当サイトで確認した範囲で最も安いのは、販売元が楽天市場に出している<strong>FLORe公式ショップ楽天市場店</strong>です。
+            1足6,980円〜で、販売元の公式通販（runway-official.jp）の1足9,878円より2,898円安くなっています（税込・2026年12月20日確認）。
+            公式通販のトップには「キャンペーン価格を見る」という案内もありますが、その金額は当サイトでは確認できていません。
           </p>
           <div className="bg-[#faf7f3] border border-[#e8ded6] rounded-xl p-5 md:p-6">
             <p className="text-sm font-bold text-[#8a6a4f] mb-2">
-              公式ショップのセット価格（2026年11月10日確認）
+              楽天公式店のセット価格（2026年11月10日確認）
             </p>
             <p className="text-sm text-gray-700 leading-relaxed">
               FLORe公式ショップ楽天市場店では、1足6,980円・2足セット11,980円・3足セット17,960円（税込・2026年11月10日確認）で販売されています。
@@ -267,7 +268,7 @@ export default function RunwayCureSolePricePage() {
           </h2>
           <p className="text-sm md:text-base text-gray-700 leading-relaxed mb-4">
             ランウェイキュアソールの購入先ごとの特徴を比較しました。
-            価格面・安心面ともに公式サイトが最も優れています。
+            販売元が出しているのは、公式通販と楽天市場の公式店の2つです。
           </p>
           <div className="overflow-x-auto">
             <table className="w-full text-sm border-collapse">
@@ -288,78 +289,46 @@ export default function RunwayCureSolePricePage() {
                 </tr>
               </thead>
               <tbody>
-                <tr className="bg-[#faf7f3]">
-                  <td className="border border-gray-200 px-4 py-3 font-semibold text-[#8a6a4f]">
-                    FLOReショップ公式
-                  </td>
-                  <td className="border border-gray-200 px-4 py-3 text-gray-700">
-                    あり
-                  </td>
-                  <td className="border border-gray-200 px-4 py-3 text-gray-700">
-                    あり（限定）
-                  </td>
-                  <td className="border border-gray-200 px-4 py-3 text-gray-700">
-                    あり
-                  </td>
+                <tr>
+                  <td className="px-3 py-3 border-b border-gray-100 text-center text-gray-700">公式通販（runway-official.jp）</td>
+                  <td className="px-3 py-3 border-b border-gray-100 text-center text-gray-700">あり・1足9,878円</td>
+                  <td className="px-3 py-3 border-b border-gray-100 text-center text-gray-700">なし（2足19,756円・3足29,634円）</td>
+                  <td className="px-3 py-3 border-b border-gray-100 text-center text-gray-700">販売元が直接販売</td>
                 </tr>
                 <tr>
-                  <td className="border border-gray-200 px-4 py-3 font-medium text-gray-900">
-                    楽天市場
-                  </td>
-                  <td className="border border-gray-200 px-4 py-3 text-gray-700">
-                    出品による
-                  </td>
-                  <td className="border border-gray-200 px-4 py-3 text-gray-700">
-                    なし
-                  </td>
-                  <td className="border border-gray-200 px-4 py-3 text-gray-700">
-                    保証なし
-                  </td>
+                  <td className="px-3 py-3 border-b border-gray-100 text-center text-gray-700">FLORe公式ショップ楽天市場店</td>
+                  <td className="px-3 py-3 border-b border-gray-100 text-center text-gray-700">あり・1足6,980円〜</td>
+                  <td className="px-3 py-3 border-b border-gray-100 text-center text-gray-700">あり（2足11,980円・3足17,960円※）</td>
+                  <td className="px-3 py-3 border-b border-gray-100 text-center text-gray-700">販売元の公式店</td>
                 </tr>
                 <tr>
-                  <td className="border border-gray-200 px-4 py-3 font-medium text-gray-900">
-                    Amazon
-                  </td>
-                  <td className="border border-gray-200 px-4 py-3 text-gray-700">
-                    出品による
-                  </td>
-                  <td className="border border-gray-200 px-4 py-3 text-gray-700">
-                    なし
-                  </td>
-                  <td className="border border-gray-200 px-4 py-3 text-gray-700">
-                    保証なし
-                  </td>
+                  <td className="px-3 py-3 border-b border-gray-100 text-center text-gray-700">そのほかの楽天・Amazonの出品者</td>
+                  <td className="px-3 py-3 border-b border-gray-100 text-center text-gray-700">出品による</td>
+                  <td className="px-3 py-3 border-b border-gray-100 text-center text-gray-700">出品による</td>
+                  <td className="px-3 py-3 border-b border-gray-100 text-center text-gray-700">販売元の確認が必要</td>
                 </tr>
                 <tr>
-                  <td className="border border-gray-200 px-4 py-3 font-medium text-gray-900">
-                    実店舗
-                  </td>
-                  <td className="border border-gray-200 px-4 py-3 text-gray-700">
-                    なし
-                  </td>
-                  <td className="border border-gray-200 px-4 py-3 text-gray-700">
-                    -
-                  </td>
-                  <td className="border border-gray-200 px-4 py-3 text-gray-700">
-                    -
-                  </td>
+                  <td className="px-3 py-3 border-b border-gray-100 text-center text-gray-700">実店舗</td>
+                  <td className="px-3 py-3 border-b border-gray-100 text-center text-gray-700">確認できていません</td>
+                  <td className="px-3 py-3 border-b border-gray-100 text-center text-gray-700">-</td>
+                  <td className="px-3 py-3 border-b border-gray-100 text-center text-gray-700">-</td>
                 </tr>
               </tbody>
             </table>
           </div>
           <p className="text-xs text-gray-500 mt-2">
-            ※ 2026年4月時点の情報です。最新の状況は各サイトでご確認ください。
+            価格はいずれも税込。公式通販と楽天公式店の1足の価格は2026年12月20日、※は2026年11月10日に確認しました。出典：<a href="https://runway-official.jp/shop/products/rcs1_m_shop" target="_blank" rel="noopener noreferrer nofollow" className="underline">ランウェイ公式通販</a>
           </p>
         </section>
 
         {/* Section 3: 公式サイトのセット割引詳細 */}
         <section id="set-discount">
           <h2 className="text-lg md:text-2xl font-bold text-gray-900 mb-4 pb-2 border-b-2 border-[#8a6a4f]">
-            公式サイトのセット割引詳細
+            セットの価格は窓口によって違う
           </h2>
           <p className="text-sm md:text-base text-gray-700 leading-relaxed mb-4">
-            FLOReショップ公式サイトでは、まとめ買いによるセット割引が用意されています。
-            インソールは消耗品のため、使い分けや買い替えを考慮すると、複数セットでの購入がおすすめです。
+            公式通販では、2足19,756円・3足29,634円・4足39,512円と、足数を増やしても1足あたりの価格は9,878円のままです（税込・2026年12月20日確認）。
+            セットで1足あたりの価格が下がるのは、楽天市場の公式店です。
           </p>
           <div className="space-y-3">
             <div className="bg-white border border-gray-200 rounded-lg p-4 md:p-5">
@@ -383,9 +352,8 @@ export default function RunwayCureSolePricePage() {
           </div>
           <div className="mt-4 bg-yellow-50 border border-yellow-200 rounded-lg p-4">
             <p className="text-sm text-gray-700 leading-relaxed">
-              <strong>ポイント：</strong>インソールは毎日使うものなので、
-              衛生面を考えると数ヶ月ごとの交換が理想です。
-              長く使い続けるならセット購入のほうがトータルでお得になります。
+              <strong>ポイント：</strong>公式通販の商品ページでは、手洗いでお手入れできると案内されています。
+              交換時期の目安は公式に記載がないため、必要な足数は洗い替えの要否で考えるのがよいでしょう。
             </p>
           </div>
         </section>
@@ -397,12 +365,12 @@ export default function RunwayCureSolePricePage() {
           </h2>
           <p className="text-sm md:text-base text-gray-700 leading-relaxed mb-4">
             楽天市場やAmazonで「ランウェイキュアソール」と検索すると、出品がヒットすることがあります。
-            しかし、これらはFLOReショップの公式出品ではない場合があり、注意が必要です。
+            販売元の公式店は「FLORe公式ショップ楽天市場店」です。それ以外の出品は、販売元を確認してから購入してください。
           </p>
           <div className="space-y-3">
             <div className="bg-red-50 border border-red-200 rounded-lg p-4 md:p-5">
               <p className="text-sm font-semibold text-red-700 mb-2">
-                楽天・Amazonで購入する際の注意点
+                公式店以外の出品者から購入する際の注意点
               </p>
               <ul className="space-y-1.5 text-sm text-gray-700">
                 <li className="flex items-start gap-2">
@@ -418,7 +386,7 @@ export default function RunwayCureSolePricePage() {
                 <li className="flex items-start gap-2">
                   <span className="text-red-400 mt-0.5 shrink-0">!</span>
                   <span>
-                    公式のセット割引が適用されないため、割高になる
+                    価格やセット内容が公式店と異なる
                   </span>
                 </li>
                 <li className="flex items-start gap-2">
@@ -431,8 +399,7 @@ export default function RunwayCureSolePricePage() {
             </div>
           </div>
           <p className="text-sm text-gray-700 leading-relaxed mt-4">
-            楽天ポイントやAmazonポイントを使いたい気持ちはわかりますが、
-            正規品の確実な入手とセット割引のメリットを考えると、やはり<strong>公式サイトからの購入が安心</strong>です。
+            楽天ポイントを使いたい方は、<strong>販売元の公式店（FLORe公式ショップ楽天市場店）</strong>を選ぶと、正規品を購入しながらポイントも利用できます。
           </p>
         </section>
 
@@ -466,7 +433,7 @@ export default function RunwayCureSolePricePage() {
           <p className="text-sm text-gray-700 leading-relaxed mt-4">
             「店頭で実物を見てから買いたい」という方には残念ですが、
             ランウェイキュアソールはオンライン購入のみとなっています。
-            公式サイトにはサイズガイドや商品の詳細情報が掲載されているので、
+            公式通販にはサイズガイドや使い方が掲載されているので、
             購入前にしっかり確認しておいてください。
           </p>
         </section>
@@ -483,15 +450,15 @@ export default function RunwayCureSolePricePage() {
             {[
               {
                 title: "サイズの確認",
-                text: "M（22.5〜23.5cm）とL（24.0〜25.0cm）の2サイズ展開です。普段履いている靴のサイズを基準に選ぶことをおすすめします。迷ったら大きめのサイズが安心です。",
+                text: "M（22.5〜23.5cm）とL（24.0〜25.0cm）の2サイズ展開です。公式通販では「普段お履きの靴下のサイズを目安に」選ぶよう案内されています（2026年12月20日確認）。",
               },
               {
                 title: "使用する靴との相性",
-                text: "厚みや対応する靴の種類は公式サイトに記載がありません。つま先が極端に細い靴や、すでにインソールが厚い靴には入らない場合があるため、実際にご確認ください（2026年11月12日確認）。",
+                text: "足に履いたうえで靴を履く製品です。公式通販では「厚手の靴下を履いているような感覚」と案内され、窮屈な場合は靴の中敷きを外して使うよう書かれています。余裕の少ない靴では実際にご確認ください（2026年12月20日確認）。",
               },
               {
                 title: "購入先の確認",
-                text: "メーカーの公式店はFLORe公式ショップ楽天市場店です。セット（2足・3足）もここで販売されています（2026年11月10日確認）。他の出品者から買う場合は販売元をご確認ください。",
+                text: "販売元の窓口は、公式通販（runway-official.jp）とFLORe公式ショップ楽天市場店の2つです（2026年12月20日確認）。ほかの出品者から買う場合は販売元をご確認ください。",
               },
               {
                 title: "女性向け商品であること",
@@ -522,7 +489,7 @@ export default function RunwayCureSolePricePage() {
             {[
               {
                 q: "ランウェイキュアソールはどこで買えますか？",
-                a: "メーカーの公式店はFLORe公式ショップ楽天市場店です。実店舗（ドラッグストア・靴屋など）での取り扱いは確認されていません。公式店では2足・3足セットも販売されています（2026年11月10日確認）。",
+                a: "販売元の公式通販（runway-official.jp）と、楽天市場の公式店（FLORe公式ショップ楽天市場店）です（2026年12月20日確認）。実店舗（ドラッグストア・靴屋など）での取り扱いは確認できていません。",
               },
               {
                 q: "最安値で買う方法は？",
@@ -530,11 +497,11 @@ export default function RunwayCureSolePricePage() {
               },
               {
                 q: "楽天やAmazonで買っても大丈夫？",
-                a: "楽天市場やAmazonでは正規の取り扱いがない場合があります。転売品や類似品のリスクがあるため、正規品を確実に手に入れたい方は公式サイトからの購入がおすすめです。",
+                a: "楽天市場では、販売元の公式店「FLORe公式ショップ楽天市場店」で購入できます（2026年12月20日確認）。それ以外の出品者やAmazonの出品は、販売元を確認してから購入してください。",
               },
               {
                 q: "サイズはどう選べばいい？",
-                a: "M（22.5〜23.5cm）とL（24.0〜25.0cm）の2サイズです。普段の靴のサイズに合わせて選ぶことをおすすめします。サイズに迷った場合は大きめのLサイズをおすすめします。",
+                a: "M（22.5〜23.5cm）とL（24.0〜25.0cm）の2サイズ展開です。公式通販では「普段お履きの靴下のサイズを目安に」選ぶよう案内されています（2026年12月20日確認）。",
               },
               {
                 q: "セットはどこで買える？",
@@ -597,7 +564,7 @@ export default function RunwayCureSolePricePage() {
                   2.
                 </span>
                 <span>
-                  楽天・Amazonでは転売品や類似品のリスクがあるため、<strong>公式サイトが最も安心</strong>。
+                  公式店以外の出品者から買う場合は、<strong>販売元を確認</strong>してから購入する。
                 </span>
               </li>
               <li className="flex items-start gap-2">
@@ -621,14 +588,13 @@ export default function RunwayCureSolePricePage() {
                   5.
                 </span>
                 <span>
-                  継続使用を考えるなら、最初からセット購入しておくのがトータルでお得です。
+                  セットで1足あたりの価格が下がるのは楽天公式店で、公式通販は足数を増やしても1足あたりの価格は同じです。
                 </span>
               </li>
             </ul>
           </div>
           <p className="text-sm text-gray-700 leading-relaxed mt-4">
-            ランウェイキュアソールは毎日の歩行に取り入れることで効果を実感しやすい商品です。
-            お得に購入して、正しい姿勢と美しい歩き方を手に入れてください。
+            サイズと使い方を公式通販で確認してから、購入先を選んでください。
           </p>
         </section>
 

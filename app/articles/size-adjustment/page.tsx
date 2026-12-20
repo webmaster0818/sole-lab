@@ -219,7 +219,7 @@ export default function SizeAdjustmentPage() {
 
           <div className="bg-white border-2 border-gray-200 rounded-xl p-5 md:p-6 mb-6 shadow-sm">
             <h3 className="text-base md:text-xl font-bold text-gray-900 mb-3">ランウェイキュアソール（RUNWAY CURE SOLE）のサイズ調整</h3>
-            <p className="text-sm md:text-base text-gray-700 leading-relaxed mb-3">ランウェイキュアソールはM（22.5〜23.5cm）・L（24.0〜25.0cm）の2サイズ展開です（公式サイトにて2026年11月7日確認）。公式サイトには、カットして調整できるかどうかの記載がありません。足の実寸に合うサイズを選んでください。</p>
+            <p className="text-sm md:text-base text-gray-700 leading-relaxed mb-3">ランウェイキュアソールはM（22.5〜23.5cm）・L（24.0〜25.0cm）の2サイズ展開です（公式通販にて2026年12月20日確認）。足に直接履いて使うタイプのため、靴に合わせてカットする使い方の案内はありません。公式通販の案内どおり、普段の靴下のサイズを目安に選んでください。</p>
             <Link href="/runway-cure-sole/" className="inline-block text-sm font-bold text-[#8a6a4f] hover:underline">ランウェイキュアソールの詳細を見る &rarr;</Link>
           </div>
 
@@ -312,7 +312,7 @@ export default function SizeAdjustmentPage() {
             <p className="text-sm font-bold text-gray-900 mb-3">当サイトで紹介する3製品のサイズ調整</p>
             <ul className="text-sm text-gray-700 space-y-2">
               <li><Link href="/pitsole/" className="text-[#8a6a4f] font-bold hover:underline">ピットソール</Link>：裏面に詳細なカットライン印刷あり。初心者でも簡単にサイズ調整可能。</li>
-              <li><Link href="/runway-cure-sole/" className="text-[#8a6a4f] font-bold hover:underline">ランウェイキュアソール</Link>：M・Lの2サイズ展開。公式サイトにカットの記載はないため、足の実寸でサイズを選ぶ。</li>
+              <li><Link href="/runway-cure-sole/" className="text-[#8a6a4f] font-bold hover:underline">ランウェイキュアソール</Link>：M・Lの2サイズ展開。足に直接履いて使うタイプなので、靴下のサイズを目安に選ぶ（公式通販の案内）。</li>
               <li><Link href="/slim-up-insole/" className="text-[#8a6a4f] font-bold hover:underline">スリムアップインソール</Link>：男女兼用の幅広いサイズ対応。カットラインで簡単調整。</li>
             </ul>
           </div>

@@ -59,7 +59,7 @@ const faqStructuredData = {
       name: "足のサイズが26cm・27cmの男性が使う方法はありますか？",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "ありません。ランウェイキュアソールの対応最大サイズは25.0cm（Lサイズ 24.0〜25.0cm）です（公式サイトにて2026年11月7日確認）。公式サイトには、これより大きい足に合わせる方法やカットによる調整についての記載はないため、対応サイズの合う別製品を選ぶのが現実的です。",
+        text: "ありません。ランウェイキュアソールの対応最大サイズは25.0cm（Lサイズ 24.0〜25.0cm）です（公式サイトにて2026年11月7日確認）。足に直接履いて使うタイプで、これより大きい足に合わせる方法の案内はないため、対応サイズの合う別製品を選ぶのが現実的です。",
       },
     },
     {
@@ -283,7 +283,7 @@ export default function RunwayMensReviewPage() {
             サイズを超える場合に公式が案内していること
           </h3>
           <p className="text-sm md:text-base text-gray-700 leading-relaxed mb-4">
-            公式サイトのサイズ案内はM・Lの2区分のみで、上限の25.0cmを超える足に向けた案内や、カットによる調整についての記載はありません。そのため、対応範囲を超える場合は別製品を検討することになります。
+            公式サイトのサイズ案内はM・Lの2区分のみで、上限の25.0cmを超える足に向けた案内はありません。足に直接履いて使うタイプなので、中敷きのようにカットして合わせることもできません。そのため、対応範囲を超える場合は別製品を検討することになります。
           </p>
 
           <p className="text-sm md:text-base text-gray-700 leading-relaxed mb-6">
@@ -538,7 +538,7 @@ export default function RunwayMensReviewPage() {
                 Q. 足のサイズが26cm・27cmの男性が使う方法はありますか？
               </h3>
               <p className="text-sm text-gray-700 leading-relaxed">
-                A. ありません。ランウェイキュアソールの対応最大サイズは25.0cm（Lサイズ 24.0〜25.0cm）です（公式サイトにて2026年11月7日確認）。公式サイトには、これより大きい足に合わせる方法やカットによる調整についての記載はないため、対応サイズの合う別製品を選ぶのが現実的です。
+                A. ありません。ランウェイキュアソールの対応最大サイズは25.0cm（Lサイズ 24.0〜25.0cm）です（公式サイトにて2026年11月7日確認）。足に直接履いて使うタイプで、これより大きい足に合わせる方法の案内はないため、対応サイズの合う別製品を選ぶのが現実的です。
               </p>
             </div>
 
@@ -578,7 +578,7 @@ export default function RunwayMensReviewPage() {
             </h3>
             <ul className="text-sm text-gray-700 space-y-2">
               <li><span className="font-bold">サイズ展開：</span>M（22.5〜23.5cm）/L（24.0〜25.0cm）の女性向け2サイズのみ。メンズ用モデルはない。</li>
-              <li><span className="font-bold">25cm超の男性：</span>対応外。公式サイトにカット等での調整の記載はない。</li>
+              <li><span className="font-bold">25cm超の男性：</span>対応外。足に直接履いて使うタイプのため、カットでの調整はできない。</li>
               <li><span className="font-bold">実寸25.0cm以内の男性：</span>物理的には装着できるが、公式は女性向けとして案内しており男性向けの使用案内はない。</li>
               <li><span className="font-bold">代替案：</span>ピットソール（4サイズ・21.0〜27.5cm）。実寸26.5cm以内ならスリムアップインソールMも選択肢。</li>
               <li><span className="font-bold">価格：</span>ランウェイ単品6,980円/2足11,980円/3足17,960円。</li>

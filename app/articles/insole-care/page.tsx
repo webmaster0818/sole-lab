@@ -937,32 +937,32 @@ export default function InsoleCare() {
             </h3>
             <div className="space-y-3 text-sm text-gray-600 leading-relaxed">
               <p>
-                ランウェイキュアソールは3点アーチサポート設計のインソールです。お手入れの際は、素材を傷めないよう丁寧に取り扱ってください。
+                ランウェイキュアソールは、靴の中敷きではなく足に直接履いて使うタイプです。公式通販（2026年12月20日確認）の案内は次のとおりです。
               </p>
               <ul className="space-y-2 ml-1">
                 <li className="flex items-start gap-2">
                   <span className="text-[#a67a56] shrink-0 mt-0.5">
                     &#10003;
                   </span>
-                  洗う際に曲げたり折ったりしないよう注意してください
+                  「手洗いでお手入れいただけます。洗濯後は自然乾燥させてください。」（商品ページ）
                 </li>
                 <li className="flex items-start gap-2">
                   <span className="text-[#a67a56] shrink-0 mt-0.5">
                     &#10003;
                   </span>
-                  表面の生地が繊細なため、歯ブラシよりも柔らかい布での拭き洗いが安心です
+                  「洗濯ネットに入れ、中性洗剤で弱水流または手洗いしてください。」（よくあるご質問）
                 </li>
                 <li className="flex items-start gap-2">
                   <span className="text-[#a67a56] shrink-0 mt-0.5">
                     &#10003;
                   </span>
-                  乾燥時は平らな場所に置いて自然乾燥させてください。吊るすと変形する可能性があります
+                  「漂白剤・柔軟剤の使用、乾燥機の使用はお避けください。陰干しを推奨します。」（よくあるご質問）
                 </li>
                 <li className="flex items-start gap-2">
                   <span className="text-[#a67a56] shrink-0 mt-0.5">
                     &#10003;
                   </span>
-                  パンプスに入れて使う場合は汗を吸いやすいため、毎日の陰干しを習慣にしてください
+                  素材はポリエステル75％、ポリウレタン（スパンデックス）25％です（商品ページ）
                 </li>
               </ul>
               <div className="mt-4">

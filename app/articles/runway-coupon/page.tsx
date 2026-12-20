@@ -7,12 +7,12 @@ export const metadata: Metadata = {
   title:
     "ランウェイキュアソールのクーポン・キャンペーン情報【2026年最新】",
   description:
-    "ランウェイキュアソールを最安値で購入する方法を解説。2026年最新のクーポン・キャンペーン情報、公式サイトのセット割引、楽天・Amazonのポイント活用法、お得な購入方法を紹介。",
+    "ランウェイキュアソールを最安値で購入する方法を解説。2026年最新のクーポン・キャンペーン情報、公式通販（1足9,878円）と楽天公式店（1足6,980円〜）の価格差、セットの価格を紹介。",
   openGraph: { images: ["/og-default.png"],
     title:
       "ランウェイキュアソールのクーポン・キャンペーン情報【2026年最新】｜ソールラボ",
     description:
-      "ランウェイキュアソールを最安値で買う方法は？2026年最新のクーポン・セット割引・ポイント活用法を解説。",
+      "ランウェイキュアソールを最安値で買う方法は？公式通販と楽天公式店の価格差、セットの価格を解説。",
     url: "https://sole-laboratory.com/articles/runway-coupon/",
     type: "article",
   },
@@ -27,7 +27,7 @@ const structuredData = {
   headline:
     "ランウェイキュアソールのクーポン・キャンペーン情報【2026年最新】",
   description:
-    "ランウェイキュアソールを最安値で購入する方法。クーポン・キャンペーン・セット割引・ポイント活用法を解説。",
+    "ランウェイキュアソールを最安値で購入する方法。クーポンの有無と、公式通販・楽天公式店の価格差を解説。",
   author: { "@type": "Organization", name: "ソールラボ 編集部", url: "https://sole-laboratory.com/about/" },
   publisher: {
     "@type": "Organization",
@@ -35,7 +35,7 @@ const structuredData = {
     url: "https://sole-laboratory.com",
   },
   datePublished: "2026-04-28",
-  dateModified: "2026-07-05",
+  dateModified: "2026-12-20",
 };
 
 const faqs = [
@@ -47,22 +47,22 @@ const faqs = [
   {
     question: "ランウェイキュアソールを最安値で買うにはどうすればいいですか？",
     answer:
-      "最安値で購入するなら公式サイトのセット割引がおすすめです。3足セット（17,960円）なら1足あたり約5,987円です。楽天やAmazonはポイント還元がありますが、本体価格は公式サイトより高い場合が多いため、ポイント還元を含めた実質価格で比較することをおすすめします。",
+      "当サイトで確認した販売元の窓口では、楽天市場の公式店が安くなっています。FLORe公式ショップ楽天市場店は1足6,980円〜（2026年12月20日確認。2足11,980円・3足17,960円は2026年11月10日確認）、公式通販（runway-official.jp）は1足9,878円でセット割引はありません（2026年12月20日確認・いずれも税込）。",
   },
   {
     question: "楽天やAmazonで買ったランウェイキュアソールは正規品ですか？",
     answer:
-      "楽天やAmazonにも正規の販売チャネルがある場合があります。ただし、非正規の出品者が類似品を販売しているケースも報告されています。販売元が正規取扱店かどうかを必ず確認し、極端に安い出品者は避けてください。確実に正規品を購入するには公式サイトが最も安全です。",
+      "楽天市場では、販売元の公式店「FLORe公式ショップ楽天市場店」で購入できます（2026年12月20日確認）。それ以外の出品者やAmazonの出品は、販売元を確認してから購入してください。",
   },
   {
     question: "ランウェイキュアソールのセット割引は何足セットがお得ですか？",
     answer:
-      "1足あたりの価格が最も下がるのは3足セット（17,960円、1足あたり約5,987円）です。2足セット（11,980円、1足あたり5,990円）とほぼ同単価のため、通勤用・プライベート用の2足で十分な方は2足セットでも損はありません。サイズが合うか不安な方はまず単品で試すのも選択肢です。",
+      "楽天公式店では3足セットが17,960円（1足あたり約5,987円）、2足セットが11,980円（1足あたり5,990円）で、1足あたりの価格はほぼ同じです（2026年11月10日確認）。公式通販は足数を増やしても1足あたり9,878円のままです（2026年12月20日確認）。",
   },
   {
     question: "ランウェイキュアソールのキャンペーンはいつ開催されますか？",
     answer:
-      "定期的なキャンペーンのスケジュールは公表されていませんが、春の新生活シーズン、夏のダイエットシーズン、年末年始セールなど季節の変わり目に開催される傾向があります。公式サイトのメルマガ登録やSNSフォローで最新情報をキャッチできます。",
+      "開催時期は公表されていません。公式通販では、会員登録やLINEの友だち追加でキャンペーン情報を届けると案内しています（2026年12月20日確認）。",
   },
 ];
 
@@ -145,7 +145,7 @@ export default function RunwayCouponPage() {
             </span>
           </h1>
           <p className="text-gray-600 text-sm md:text-base leading-relaxed mb-6">
-            ランウェイキュアソールを少しでもお得に購入したい方へ。2026年最新のクーポン・キャンペーン情報から、セット割引の比較、楽天・Amazonとの価格比較まで、最安値で買う方法を解説します。
+            ランウェイキュアソールを少しでもお得に購入したい方へ。クーポンの有無、公式通販と楽天公式店の価格差、セットの価格をまとめます。
           </p>
           <div className="flex flex-wrap gap-2 text-xs">
             <span className="bg-amber-100 text-[#c9a76c] px-3 py-1 rounded-full font-medium">
@@ -155,7 +155,7 @@ export default function RunwayCouponPage() {
               最安値
             </span>
             <span className="bg-gray-100 text-gray-600 px-3 py-1 rounded-full">
-              2026年4月更新
+              2026年12月更新
             </span>
           </div>
         </div>
@@ -171,21 +171,21 @@ export default function RunwayCouponPage() {
 
           <div className="bg-amber-50 border-2 border-[#c9a76c] rounded-xl p-5 md:p-6 mb-6">
             <h3 className="text-base font-bold text-[#c9a76c] mb-3">
-              公式サイト：セット割引が常時適用中
+              公式通販：セットにしても1足あたりの価格は同じ
             </h3>
             <div className="space-y-3 text-sm text-gray-600 leading-relaxed">
               <p>
-                割引の有無・内容は時期によって変わります。2026年10月17日の再確認では、当サイトから公式サイトの現在の割引条件を確認できませんでした。最新の条件は公式サイトでご確認ください。
+                公式通販（runway-official.jp）の表示価格は、1足9,878円・2足19,756円・3足29,634円・4足39,512円です（税込・2026年12月20日確認）。
               </p>
               <p>
-                これは期間限定ではなく常時開催の割引のため、焦って購入する必要はありません。ただし、価格の改定や割引率の変更は予告なく行われる可能性があります。
+                トップページには「キャンペーン価格を見る」という案内がありますが、その金額は当サイトでは確認できていません。
               </p>
             </div>
           </div>
 
           <div className="space-y-4 text-gray-700 text-sm md:text-base leading-relaxed">
             <p>
-              多くの競合サイトでは「限定クーポン配布中」「今だけの特別価格」といった煽り文句を使っていますが、実際にはセット割引は常時行われているものです。当サイトでは正確な情報をお伝えします。
+              当サイトで使えるクーポンコードは確認できていません。確認できた価格だけを掲載しています。
             </p>
           </div>
         </div>
@@ -195,7 +195,7 @@ export default function RunwayCouponPage() {
       <section className="py-12 md:py-16 bg-gray-50">
         <div className="max-w-4xl mx-auto px-4">
           <h2 className="text-xl md:text-2xl font-bold text-gray-900 mb-6">
-            公式サイトのセット割引を比較
+            楽天公式店のセット価格を比較
           </h2>
 
           <div className="bg-white border border-gray-200 rounded-xl overflow-hidden mb-6">
@@ -268,7 +268,7 @@ export default function RunwayCouponPage() {
               初めての方には<strong>2足セット（1足あたり5,990円、約14%OFF）</strong>が試しやすい選択です。通勤用・プライベート用の2足で日常使用に対応できます。
             </p>
             <p>
-              ローテーション用に3足そろえるなら3足セット（17,960円、1足あたり約5,987円）が1足単価の最安です。価格は公式サイトの表示（2026年6月確認）に基づくため、購入前に最新の表示をご確認ください。
+              ローテーション用に3足そろえるなら3足セット（17,960円、1足あたり約5,987円）が1足単価の最安です。価格は楽天公式店の表示（2026年11月10日確認）に基づくため、購入前に最新の表示をご確認ください。
             </p>
           </div>
 
@@ -277,7 +277,7 @@ export default function RunwayCouponPage() {
               編集部おすすめ
             </h3>
             <p className="text-sm text-gray-700 leading-relaxed">
-              初めての方は3足セットがベストバランス。ダイエットインソールは毎日使うことが大切なので、通勤靴・プライベート靴それぞれに入れられる3足が最適です。万が一サイズが合わなくても1足あたりのコストが抑えられます。
+              足に履いて使う製品なので、靴の数に合わせてそろえる必要はありません。手洗いできるため、洗い替えがほしい方は2足セットが目安になります。
             </p>
           </div>
         </div>
@@ -287,7 +287,7 @@ export default function RunwayCouponPage() {
       <section className="py-12 md:py-16">
         <div className="max-w-4xl mx-auto px-4">
           <h2 className="text-xl md:text-2xl font-bold text-gray-900 mb-6">
-            公式サイト vs 楽天 vs Amazon 価格比較
+            公式通販と楽天公式店の価格比較
           </h2>
 
           <div className="bg-white border border-gray-200 rounded-xl overflow-hidden mb-6">
@@ -305,50 +305,35 @@ export default function RunwayCouponPage() {
                       ポイント還元
                     </th>
                     <th className="py-3 px-4 text-left text-gray-500 font-medium">
-                      正規品保証
+                      販売元
                     </th>
                     <th className="py-3 px-4 text-left text-gray-500 font-medium">
-                      総合評価
+                      確認日
                     </th>
                   </tr>
                 </thead>
                 <tbody>
-                  <tr className="border-b border-gray-100 bg-amber-50">
-                    <td className="py-3 px-4 text-gray-900 font-bold">
-                      公式サイト（3足）
-                    </td>
-                    <td className="py-3 px-4 text-[#c9a76c] font-bold">
-                      約5,987円
-                    </td>
-                    <td className="py-3 px-4 text-gray-500">なし</td>
-                    <td className="py-3 px-4 text-emerald-600 font-bold">
-                      &#10003; 確実
-                    </td>
-                    <td className="py-3 px-4 text-[#c9a76c] font-bold">◎</td>
-                  </tr>
-                  <tr className="border-b border-gray-100">
-                    <td className="py-3 px-4 text-gray-900">楽天市場</td>
-                    <td className="py-3 px-4 text-gray-900">5,500〜6,500円</td>
-                    <td className="py-3 px-4 text-gray-700">1〜10%</td>
-                    <td className="py-3 px-4 text-gray-500">要確認</td>
-                    <td className="py-3 px-4 text-gray-500">○</td>
-                  </tr>
-                  <tr className="border-b border-gray-100">
-                    <td className="py-3 px-4 text-gray-900">Amazon</td>
-                    <td className="py-3 px-4 text-gray-900">5,500〜6,800円</td>
-                    <td className="py-3 px-4 text-gray-700">1〜3%</td>
-                    <td className="py-3 px-4 text-gray-500">要確認</td>
-                    <td className="py-3 px-4 text-gray-500">○</td>
-                  </tr>
-                  <tr className="border-b border-gray-100">
-                    <td className="py-3 px-4 text-gray-900">メルカリ等</td>
-                    <td className="py-3 px-4 text-gray-900">3,000〜5,000円</td>
-                    <td className="py-3 px-4 text-gray-500">なし</td>
-                    <td className="py-3 px-4 text-red-500 font-bold">
-                      &#10007; リスク大
-                    </td>
-                    <td className="py-3 px-4 text-red-500">×</td>
-                  </tr>
+                <tr>
+                  <td className="px-3 py-3 border-b border-gray-100 text-center text-gray-700">公式通販（1足）</td>
+                  <td className="px-3 py-3 border-b border-gray-100 text-center text-gray-700">9,878円</td>
+                  <td className="px-3 py-3 border-b border-gray-100 text-center text-gray-700">-</td>
+                  <td className="px-3 py-3 border-b border-gray-100 text-center text-gray-700">販売元が直接販売</td>
+                  <td className="px-3 py-3 border-b border-gray-100 text-center text-gray-700">2026年12月20日</td>
+                </tr>
+                <tr>
+                  <td className="px-3 py-3 border-b border-gray-100 text-center text-gray-700">楽天公式店（1足）</td>
+                  <td className="px-3 py-3 border-b border-gray-100 text-center text-gray-700">6,980円〜</td>
+                  <td className="px-3 py-3 border-b border-gray-100 text-center text-gray-700">楽天ポイント</td>
+                  <td className="px-3 py-3 border-b border-gray-100 text-center text-gray-700">販売元の公式店</td>
+                  <td className="px-3 py-3 border-b border-gray-100 text-center text-gray-700">2026年12月20日</td>
+                </tr>
+                <tr>
+                  <td className="px-3 py-3 border-b border-gray-100 text-center text-gray-700">楽天公式店（3足）</td>
+                  <td className="px-3 py-3 border-b border-gray-100 text-center text-gray-700">約5,987円</td>
+                  <td className="px-3 py-3 border-b border-gray-100 text-center text-gray-700">楽天ポイント</td>
+                  <td className="px-3 py-3 border-b border-gray-100 text-center text-gray-700">販売元の公式店</td>
+                  <td className="px-3 py-3 border-b border-gray-100 text-center text-gray-700">2026年11月10日</td>
+                </tr>
                 </tbody>
               </table>
             </div>
@@ -356,10 +341,10 @@ export default function RunwayCouponPage() {
 
           <div className="space-y-4 text-gray-700 text-sm md:text-base leading-relaxed">
             <p>
-              価格と正規品保証の両方を考慮すると、<strong>公式サイトの3足セット</strong>が最もお得です。楽天やAmazonはポイント還元がありますが、本体価格が高いため実質価格でも公式が安くなることがほとんどです。
+              確認できた範囲では、<strong>楽天市場の公式店（FLORe公式ショップ）</strong>が販売元の公式通販より安くなっています。
             </p>
             <p>
-              メルカリなどのフリマサイトは安い価格で出品されていますが、偽物やコピー品、使用済み品のリスクがあるため推奨しません。衛生面を考えても、インソールは新品を公式から購入するのが安心です。
+              フリマサイトの出品は使用済みの品や販売元の分からない品が混ざるため、足に直接履く製品としては新品を販売元から購入するほうが安心です。
             </p>
           </div>
         </div>
@@ -376,31 +361,24 @@ export default function RunwayCouponPage() {
             {[
               {
                 rank: "1",
-                title: "公式サイト 3足セット",
-                desc: "1足あたり約5,987円で1足単価の最安。通勤用・プライベート用・予備の3足構成で全ての靴に対応できます。",
+                title: "楽天公式店 3足セット",
+                desc: "1足あたり約5,987円。当サイトで確認した価格のなかで1足あたりが最も低い組み合わせです。",
                 price: "総額17,960円（1足あたり約5,987円）",
                 badge: "最安値",
               },
               {
                 rank: "2",
-                title: "公式サイト 2足セット",
-                desc: "1足あたり5,990円で約14%OFF。初めての方に試しやすい構成。通勤用・プライベート用の2足から始められます。",
+                title: "楽天公式店 2足セット",
+                desc: "1足あたり5,990円。3足セットと1足あたりの差は約3円なので、洗い替え1足分で足りる方はこちらで十分です。",
                 price: "総額11,980円（1足あたり5,990円）",
                 badge: "おすすめ",
               },
               {
                 rank: "3",
-                title: "楽天市場（ポイント10倍デー）",
-                desc: "楽天スーパーセールやお買い物マラソン中にポイント10倍で購入すれば、実質5,000円前後に。ただし開催時期は不定期。",
-                price: "約6,000円（ポイント還元後 実質約5,000円）",
-                badge: "条件付き",
-              },
-              {
-                rank: "4",
-                title: "Amazon（プライム会員）",
-                desc: "送料無料で翌日届く利便性が魅力。ただし本体価格は公式サイトより高め。急ぎの方向け。",
-                price: "約6,000〜6,800円",
-                badge: "利便性重視",
+                title: "公式通販",
+                desc: "販売元が直接販売する窓口です。足数を増やしても1足あたりの価格は変わりません。",
+                price: "1足9,878円（税込・2026年12月20日確認）",
+                badge: "販売元直営",
               },
             ].map((item) => (
               <div key={item.rank} className="bg-white border border-gray-200 rounded-xl p-5 md:p-6">
@@ -439,7 +417,7 @@ export default function RunwayCouponPage() {
           </h2>
           <div className="space-y-4 text-gray-700 text-sm md:text-base leading-relaxed mb-8">
             <p>
-              ランウェイキュアソールの人気が高まるにつれ、フリマサイトやECモールでの偽物・コピー品の出品が増えています。以下のポイントで正規品かどうかを見分けてください。
+              フリマサイトや公式店以外の出品で購入する場合に、確認しておきたい点です。
             </p>
           </div>
 
@@ -451,15 +429,15 @@ export default function RunwayCouponPage() {
               },
               {
                 title: "販売元の確認",
-                desc: "公式サイト以外で購入する場合は、出品者が正規販売店かどうかを必ず確認。正規販売店リストは公式サイトで確認できます。",
+                desc: "販売元の窓口は公式通販（runway-official.jp）とFLORe公式ショップ楽天市場店です。それ以外では、出品者名を必ず確認してください。",
               },
               {
                 title: "価格の確認",
-                desc: "定価6,980円の商品が2,000〜3,000円で売られている場合は偽物の可能性が高い。安すぎる価格には理由があります。",
+                desc: "楽天公式店は6,980円〜、公式通販は9,878円です。これより極端に安い出品は、状態と販売元を確認してください。",
               },
               {
-                title: "素材と品質",
-                desc: "正規品は3点アーチサポート構造がしっかりしており、足裏にフィットします。コピー品はサポート力が弱く、フィット感が異なります。",
+                title: "形と素材",
+                desc: "公式の商品は、つま先に指を通す穴と甲のクロスベルトがある、足に履くタイプです。素材はポリエステル75％・ポリウレタン25％と案内されています。",
               },
             ].map((item) => (
               <div key={item.title} className="bg-white border border-gray-200 rounded-xl p-5">
@@ -476,67 +454,7 @@ export default function RunwayCouponPage() {
           <div className="mt-6 bg-red-50 border border-red-200 rounded-xl p-5">
             <p className="text-sm text-gray-700 leading-relaxed">
               <span className="font-bold text-red-600">注意：</span>
-              偽物のインソールは3点アーチサポート構造が正確に再現されておらず、効果が期待できないだけでなく、足や姿勢に悪影響を与える可能性があります。価格だけで判断せず、必ず正規ルートから購入してください。
-            </p>
-          </div>
-        </div>
-      </section>
-
-      {/* クーポンが出やすいタイミング */}
-      <section className="py-12 md:py-16 bg-gray-50">
-        <div className="max-w-4xl mx-auto px-4">
-          <h2 className="text-xl md:text-2xl font-bold text-gray-900 mb-6">
-            クーポン・セールが出やすいタイミング
-          </h2>
-          <div className="space-y-4 text-gray-700 text-sm md:text-base leading-relaxed mb-8">
-            <p>
-              ランウェイキュアソールの公式サイトでは不定期にキャンペーンが開催されます。過去の傾向から、クーポンやセールが出やすいタイミングをまとめました。
-            </p>
-          </div>
-
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
-            {[
-              {
-                season: "春（3〜4月）",
-                desc: "新生活応援キャンペーン。新年度の靴新調に合わせてインソールの需要が増えるシーズン。",
-                chance: "高",
-              },
-              {
-                season: "夏前（5〜6月）",
-                desc: "ダイエット応援キャンペーン。薄着の季節に向けてダイエット需要が高まる時期。",
-                chance: "高",
-              },
-              {
-                season: "秋（9〜10月）",
-                desc: "秋の健康キャンペーン。ウォーキングシーズンに合わせたプロモーション。",
-                chance: "中",
-              },
-              {
-                season: "年末年始（12〜1月）",
-                desc: "年末セール・福袋キャンペーン。お正月太り対策としてのプロモーションも。",
-                chance: "高",
-              },
-            ].map((item) => (
-              <div key={item.season} className="bg-white border border-gray-200 rounded-xl p-5">
-                <div className="flex items-center gap-2 mb-2">
-                  <h3 className="text-base font-bold text-gray-900">
-                    {item.season}
-                  </h3>
-                  <span className={`text-xs px-2 py-0.5 rounded-full font-medium ${item.chance === "高" ? "bg-amber-100 text-[#c9a76c]" : "bg-gray-100 text-gray-600"}`}>
-                    可能性：{item.chance}
-                  </span>
-                </div>
-                <p className="text-sm text-gray-600 leading-relaxed">
-                  {item.desc}
-                </p>
-              </div>
-            ))}
-          </div>
-
-          <div className="mt-6 bg-amber-50 border border-amber-200 rounded-xl p-5">
-            <p className="text-sm text-gray-700 leading-relaxed">
-              <span className="font-bold text-[#c9a76c]">ポイント：</span>
-              キャンペーンを待つのも一つの手ですが、セット割引は常時適用されているため、必要な時に購入するのが最も効率的です。ダイエットは「始めたい時が始め時」。キャンペーン待ちで開始が遅れるデメリットの方が大きい場合もあります。
+              当サイトは偽物の流通を確認したわけではありません。販売元の分からない出品は避け、公式通販か楽天公式店で購入してください。
             </p>
           </div>
         </div>
@@ -675,13 +593,13 @@ export default function RunwayCouponPage() {
           </h2>
           <div className="space-y-4 text-gray-700 text-sm md:text-base leading-relaxed">
             <p>
-              ランウェイキュアソールを最もお得に購入する方法は、<strong>公式サイトのセット割引</strong>を利用することです。2足セットなら1足あたり5,990円、3足セットなら1足あたり約5,987円（約14%OFF）で購入できます（公式サイト表示・2026年6月確認）。
+              当サイトで確認した価格では、<strong>楽天市場の公式店（FLORe公式ショップ）</strong>が1足6,980円〜で、公式通販の1足9,878円より安くなっています（税込・2026年12月20日確認）。
             </p>
             <p>
-              楽天やAmazonはポイント還元がありますが、本体価格が高いため実質価格でも公式サイトが安いケースがほとんどです。正規品保証という安心感も含めると、公式サイトでの購入が最もおすすめです。
+              セットで1足あたりの価格が下がるのも楽天公式店です。公式通販は足数を増やしても1足あたりの価格は同じです。
             </p>
             <p>
-              キャンペーンを待つよりも、セット割引を活用して早めに始めた方が、ダイエット効果を早く実感できます。気になっている方は、まず公式サイトで最新の価格をチェックしてみてください。
+              価格は変わることがあるため、購入前に両方の表示を確認してから選んでください。
             </p>
           </div>
 
