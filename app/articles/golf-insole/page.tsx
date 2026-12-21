@@ -69,7 +69,7 @@ const faqStructuredData = {
       name: "ゴルフ用インソールはラウンド中だけ使えば良いですか？",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "ラウンド中だけでなく、練習場でも使用することをおすすめします。インソールに足が慣れた状態でスイングすることで、本番でも安定したパフォーマンスが発揮できます。普段の歩行時にも使用すれば、姿勢改善やダイエット効果も期待できます。",
+        text: "使う場面に決まりはありません。新しいインソールは足に慣れるまで違和感が出ることがあるため、ラウンド当日に初めて使うより、練習場や普段の歩行で一度試しておくと安心です。姿勢やダイエットへの効果は、当サイトでは確認できていないため評価していません。",
       },
     },
     {
@@ -77,7 +77,7 @@ const faqStructuredData = {
       name: "足裏が痛くなるのですが、ゴルフ用インソールで改善しますか？",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "ゴルフでの足裏の痛みの多くは、アーチの崩れや荷重の偏りが原因です。アーチサポート機能のあるインソールを使うことで、足裏全体に荷重が分散され、痛みの軽減が期待できます。特に18ホール歩くと足裏が痛む方には、衝撃吸収機能付きのインソールが効果的です。",
+        text: "インソールで足裏の痛みが改善するという公的なデータや、3商品の公式の記載は当サイトでは確認できていません。痛みが続く場合は、インソールで様子を見るより整形外科などの医療機関に相談してください。",
       },
     },
   ],
@@ -127,9 +127,9 @@ export default function GolfInsolePage() {
             おすすめ<span className="text-[#8a6a4f]">5選</span>
           </h1>
           <p className="text-sm md:text-base text-gray-600 max-w-2xl mx-auto leading-relaxed">
-            スイングの安定性向上とラウンド中の疲労軽減を両立するインソールを厳選。
+            ゴルフシューズに入れるインソールの選び方と候補をまとめました。
             <br className="hidden md:block" />
-            足元からゴルフパフォーマンスを改善する選び方ガイドです。
+            効果の言い切りはせず、公式で確かめられる仕様を基準にしています。
           </p>
         </div>
       </section>
@@ -142,7 +142,7 @@ export default function GolfInsolePage() {
             <li><a href="#why" className="hover:text-[#8a6a4f] transition-colors">1. ゴルフにインソールが必要な理由</a></li>
             <li><a href="#how-to-choose" className="hover:text-[#8a6a4f] transition-colors">2. ゴルフ用インソールの選び方</a></li>
             <li><a href="#recommend" className="hover:text-[#8a6a4f] transition-colors">3. ゴルフ用インソールおすすめ5選</a></li>
-            <li><a href="#swing" className="hover:text-[#8a6a4f] transition-colors">4. インソールがスイングに与える影響</a></li>
+            <li><a href="#swing" className="hover:text-[#8a6a4f] transition-colors">4. インソールとスイングの関係について</a></li>
             <li><a href="#tips" className="hover:text-[#8a6a4f] transition-colors">5. ゴルフでの足の疲れを軽減するコツ</a></li>
             <li><a href="#faq" className="hover:text-[#8a6a4f] transition-colors">6. よくある質問（FAQ）</a></li>
             <li><a href="#summary" className="hover:text-[#8a6a4f] transition-colors">7. まとめ</a></li>
@@ -159,33 +159,17 @@ export default function GolfInsolePage() {
           </h2>
 
           <p className="text-sm md:text-base text-gray-700 leading-relaxed mb-4">
-            ゴルフは「足元のスポーツ」と言っても過言ではありません。スイング時の安定性、18ホール歩く体力、アンジュレーションのあるコースでのバランス維持など、すべて足元の状態が影響します。インソールを導入することで得られる効果を解説します。
+            ゴルフは1ラウンドで長い距離を歩き、傾斜のある場所で構えるスポーツです。インソールを検討する人が気にするのは、主に次の3点です。
           </p>
-
-          <h3 className="text-base md:text-lg font-bold text-gray-900 mb-3">スイング時の安定性向上</h3>
-          <p className="text-sm md:text-base text-gray-700 leading-relaxed mb-4">
-            ゴルフスイングでは、アドレスからフィニッシュまで足裏全体で地面を捉え、バランスを維持する必要があります。足裏のアーチが崩れていると、スイング中に重心がブレやすく、ダフリやトップの原因になります。アーチサポート付きのインソールは、足裏全体でしっかりと地面を捉え、安定したスイングをサポートします。
-          </p>
-
-          <h3 className="text-base md:text-lg font-bold text-gray-900 mb-3">18ホール歩行の疲労軽減</h3>
-          <p className="text-sm md:text-base text-gray-700 leading-relaxed mb-4">
-            18ホールのラウンドでは、カート利用でも約8,000歩、歩きラウンドでは15,000歩以上になります。歩行距離は7〜10km程度で、起伏のあるコースを4〜5時間かけて歩くため、足への負担は相当なものです。衝撃吸収機能のあるインソールを使えば、後半の足の疲れを大幅に軽減でき、最終ホールまで安定したショットが打てるようになります。
-          </p>
-
-          <h3 className="text-base md:text-lg font-bold text-gray-900 mb-3">傾斜地でのバランス維持</h3>
-          <p className="text-sm md:text-base text-gray-700 leading-relaxed mb-4">
-            ゴルフコースは平坦な場所ばかりではありません。つま先上がり、つま先下がり、左足上がりなど、さまざまな傾斜地からのショットを求められます。足裏が不安定だと傾斜地でのバランスが取りにくく、ミスショットが増えます。インソールで足元を安定させることで、傾斜地でも自信を持ってスイングできるようになります。
-          </p>
-
-          <h3 className="text-base md:text-lg font-bold text-gray-900 mb-3">姿勢改善によるスイング軸の安定</h3>
-          <p className="text-sm md:text-base text-gray-700 leading-relaxed mb-6">
-            足裏のバランスが崩れると、骨盤の傾きや背骨のアライメントに影響し、スイング軸がブレやすくなります。インソールで足元を安定させ、正しい姿勢を維持することで、スイング軸が安定し、ショットの再現性が向上します。
-          </p>
-
+          <ul className="text-sm md:text-base text-gray-700 space-y-2 mb-4 list-disc pl-5">
+            <li>長く歩いたときに足裏が痛くならないか</li>
+            <li>スイング中に靴の中で足がずれないか</li>
+            <li>ゴルフシューズに入る厚さ・サイズか</li>
+          </ul>
           <div className="bg-amber-50 border border-amber-200 rounded-lg p-4">
             <p className="text-sm text-gray-700 leading-relaxed">
               <span className="font-bold text-amber-700">ポイント：</span>
-              ゴルフ用インソールは「スイング安定」「疲労軽減」「傾斜地バランス」「姿勢改善」の4つの面でゴルフパフォーマンスを向上させます。クラブやボールにこだわるように、足元のケアにもこだわってください。
+              インソールでスイングの安定・飛距離・疲労・姿勢が良くなることを示す公的なデータや、当サイトで紹介している3商品の公式の記載は、当サイトでは確認できていません。効果を期待して選ぶのではなく、靴に合うか・歩いたときに快適かで選んでください。
             </p>
           </div>
         </section>
@@ -314,12 +298,11 @@ export default function GolfInsolePage() {
             <span className="absolute -top-3 left-4 bg-gray-700 text-white text-xs font-bold px-3 py-1 rounded-full">おすすめ 5</span>
             <h3 className="text-base md:text-xl font-bold text-gray-900 mt-2 mb-3">Superfeet（スーパーフィート） カーボン</h3>
             <p className="text-sm md:text-base text-gray-700 leading-relaxed mb-3">
-              カーボンファイバー素材を採用した高性能インソールです。薄型でありながら非常に高い安定性を実現し、スイング時のパワー伝達効率を最大化します。軽量で足への負担が少なく、歩きラウンドでも18ホール快適に過ごせます。
+              カーボンファイバー素材を採用したインソールです。スイングや疲れへの効果は当サイトでは確認できていないため、仕様は公式サイトでご確認ください。
             </p>
             <ul className="text-sm text-gray-700 space-y-1 mb-4">
               <li className="flex items-start gap-2"><span className="text-[#8a6a4f] font-bold mt-0.5">+</span><span>カーボンファイバーで薄型かつ高安定性</span></li>
               <li className="flex items-start gap-2"><span className="text-[#8a6a4f] font-bold mt-0.5">+</span><span>軽量でラウンド中の足の負担が少ない</span></li>
-              <li className="flex items-start gap-2"><span className="text-[#8a6a4f] font-bold mt-0.5">+</span><span>パワー伝達効率が高くスイングスピード向上に貢献</span></li>
             </ul>
           </div>
 
@@ -335,42 +318,15 @@ export default function GolfInsolePage() {
         {/* Section 4 */}
         <section id="swing" className="mb-14">
           <h2 className="text-lg md:text-2xl font-bold text-gray-900 border-l-4 border-[#8a6a4f] pl-3 mb-6">
-            インソールがスイングに与える影響
+            インソールとスイングの関係について
           </h2>
 
-          <p className="text-sm md:text-base text-gray-700 leading-relaxed mb-6">
-            インソールがゴルフスイングにどのような影響を与えるのか、具体的に解説します。
+          <p className="text-sm md:text-base text-gray-700 leading-relaxed mb-4">
+            インソールでアドレスやスイングが安定する、飛距離が伸びるといった効果を示す公的なデータや、当サイトで紹介している3商品の公式の記載は、当サイトでは確認できていません。当サイトは商品を使用していないため、スイングへの効果は評価していません。
           </p>
-
-          <div className="space-y-4">
-            <div className="bg-white border border-gray-200 rounded-lg p-4">
-              <h3 className="text-sm md:text-base font-bold text-gray-900 mb-2">アドレス時の安定性</h3>
-              <p className="text-sm text-gray-700 leading-relaxed">
-                アドレスでは足裏全体で均等に体重を支え、安定した構えを作ることが重要です。アーチサポート付きのインソールは、足裏の3つのアーチを支えることで体重が均等に分散され、ブレのないアドレスが取りやすくなります。特にパットのような繊細なショットでは、足元の安定性が結果を大きく左右します。
-              </p>
-            </div>
-
-            <div className="bg-white border border-gray-200 rounded-lg p-4">
-              <h3 className="text-sm md:text-base font-bold text-gray-900 mb-2">バックスイング〜トップでの踏ん張り</h3>
-              <p className="text-sm text-gray-700 leading-relaxed">
-                バックスイングでは右足（右打ちの場合）で体重を受け止め、トップでの体重移動を制御する必要があります。インソールのグリップ力と安定性が高いと、右足内側でしっかり踏ん張ることができ、オーバースイングやスウェーの防止につながります。
-              </p>
-            </div>
-
-            <div className="bg-white border border-gray-200 rounded-lg p-4">
-              <h3 className="text-sm md:text-base font-bold text-gray-900 mb-2">ダウンスイング〜インパクトの力の伝達</h3>
-              <p className="text-sm text-gray-700 leading-relaxed">
-                ダウンスイングからインパクトにかけて、地面からの反力を効率よくクラブに伝えることが飛距離の鍵です。足裏が安定していると、地面を押す力が無駄なくボールに伝わり、飛距離の向上が期待できます。安定性の高いインソールは、この力の伝達効率を最大化します。
-              </p>
-            </div>
-
-            <div className="bg-white border border-gray-200 rounded-lg p-4">
-              <h3 className="text-sm md:text-base font-bold text-gray-900 mb-2">フィニッシュでのバランス維持</h3>
-              <p className="text-sm text-gray-700 leading-relaxed">
-                フィニッシュで左足（右打ちの場合）一本でバランスよく立てることは、良いスイングの証です。インソールのアーチサポートとグリップ力が、フィニッシュでのバランス維持をサポートし、スイングの完成度を高めます。フィニッシュが安定するようになれば、ショットの方向性も安定します。
-              </p>
-            </div>
-          </div>
+          <p className="text-sm md:text-base text-gray-700 leading-relaxed">
+            選ぶときは、ゴルフシューズに入る厚さか・サイズが合うか・18ホール歩いて足裏が痛くならないかを基準にしてください。
+          </p>
         </section>
 
         {/* Section 5 */}
@@ -457,7 +413,7 @@ export default function GolfInsolePage() {
                 <span className="ml-2 text-gray-400 group-open:rotate-180 transition-transform">&#9662;</span>
               </summary>
               <div className="px-4 pb-4 text-sm text-gray-700 leading-relaxed">
-                ラウンド中だけでなく、練習場でも使用することをおすすめします。インソールに足が慣れた状態でスイングすることで、本番でも安定したパフォーマンスが発揮できます。普段の歩行時にも使用すれば、姿勢改善やダイエット効果も期待できます。
+                使う場面に決まりはありません。新しいインソールは足に慣れるまで違和感が出ることがあるため、ラウンド当日に初めて使うより、練習場や普段の歩行で一度試しておくと安心です。姿勢やダイエットへの効果は、当サイトでは確認できていないため評価していません。
               </div>
             </details>
 
@@ -467,7 +423,7 @@ export default function GolfInsolePage() {
                 <span className="ml-2 text-gray-400 group-open:rotate-180 transition-transform">&#9662;</span>
               </summary>
               <div className="px-4 pb-4 text-sm text-gray-700 leading-relaxed">
-                ゴルフでの足裏の痛みの多くは、アーチの崩れや荷重の偏りが原因です。アーチサポート機能のあるインソールを使うことで、足裏全体に荷重が分散され、痛みの軽減が期待できます。特に18ホール歩くと足裏が痛む方には、衝撃吸収機能付きのインソールが効果的です。
+                インソールで足裏の痛みが改善するという公的なデータや、3商品の公式の記載は当サイトでは確認できていません。痛みが続く場合は、インソールで様子を見るより整形外科などの医療機関に相談してください。
               </div>
             </details>
           </div>
@@ -480,7 +436,7 @@ export default function GolfInsolePage() {
           </h2>
 
           <p className="text-sm md:text-base text-gray-700 leading-relaxed mb-4">
-            ゴルフ用インソールは「スイング安定」「疲労軽減」「傾斜地バランス」「姿勢改善」の4つの面でパフォーマンスを向上させます。選ぶ際は安定性・衝撃吸収・グリップ力・通気性の4つをチェックしてください。
+            ゴルフ用インソールを選ぶ際は安定性・衝撃吸収・グリップ力・通気性の4つをチェックしてください。
           </p>
 
           <div className="bg-gray-50 border border-gray-200 rounded-xl p-5 md:p-6 mb-6">
@@ -493,7 +449,7 @@ export default function GolfInsolePage() {
           </div>
 
           <p className="text-sm md:text-base text-gray-700 leading-relaxed mb-6">
-            クラブやボールに投資するゴルファーは多いですが、足元のケアは見落とされがちです。インソール一枚の投資で、スイングの安定性と18ホールの快適性が大きく改善されます。スコアアップを目指す方はぜひ試してみてください。
+            スコアやスイングへの効果は当サイトでは評価していないため、靴に合うかと歩いたときの快適さを基準に、公式サイトの仕様（サイズ・構造）を確認して選んでください。
           </p>
 
           <div className="text-center">
