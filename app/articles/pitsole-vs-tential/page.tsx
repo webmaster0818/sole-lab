@@ -32,7 +32,7 @@ const structuredData = {
     url: "https://sole-laboratory.com",
   },
   datePublished: "2026-05-17",
-  dateModified: "2026-05-17",
+  dateModified: "2026-12-22",
 };
 
 const faqStructuredData = {
@@ -44,7 +44,7 @@ const faqStructuredData = {
       name: "ピットソールとTENTIALはどちらがダイエット向きですか？",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "ダイエット目的であればピットソールが適しています。世界特許取得の骨格アライメント理論に基づき、歩行時の筋肉の使われ方に着目した設計です。TENTIALは疲労軽減に特化した設計のため、長時間歩行の快適性を重視する方に向いています。",
+        text: "ダイエットサポートをうたっているのはピットソールです（販売元の案内）。TENTIALはダイエットを目的とした商品としては案内されていません。どちらも、歩くだけで体重が減る効果や期間を示す公開データは当サイトでは確認できていません。",
       },
     },
     {
@@ -68,7 +68,7 @@ const faqStructuredData = {
       name: "スポーツ用途にはどちらが適していますか？",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "スポーツ用途ではどちらも対応可能ですが、ランニングやウォーキングなど動きのあるスポーツにはピットソールの3点サポート構造が安定性を発揮します。立ち姿勢が多いゴルフやテニスでは、TENTIALの衝撃吸収性能も有効です。用途に応じて選ぶのがベストです。",
+        text: "スポーツ用途ではどちらも対応可能ですが、スポーツごとに両商品を比べた公開データは確認できていないため、当サイトではどちらが向くかを判断していません。競技で使う場合は、各公式の対応用途とサイズを確認してください。",
       },
     },
     {
@@ -239,7 +239,7 @@ export default function PitsoleVsTentialPage() {
             設計思想の違い
           </h3>
           <p className="text-sm md:text-base text-gray-700 leading-relaxed mb-6">
-            ピットソールは「骨格アライメントの矯正と筋肉活性化によるダイエット効果」を主目的に設計されています。一方TENTIALは「疲労軽減と衝撃吸収による快適性の向上」を重視しています。この根本的な設計思想の違いが、以降で比較する各要素にも反映されています。
+            ピットソールは販売元がダイエットサポートをうたうインソールとして案内しており、TENTIALは足の疲れへの配慮を打ち出したインソールとして販売されています。当サイトは両商品を使用しておらず、効果の大きさを同じ条件で比べたデータも確認できていないため、以下では公式に書かれている設計の違いを中心に整理します。
           </p>
 
           <div className="bg-amber-50 border border-amber-200 rounded-lg p-4">
@@ -287,7 +287,7 @@ export default function PitsoleVsTentialPage() {
                 </tr>
                 <tr className="bg-gray-50">
                   <td className="border border-gray-200 px-4 py-3 font-medium">主な目的</td>
-                  <td className="border border-gray-200 px-4 py-3">ダイエット・姿勢改善</td>
+                  <td className="border border-gray-200 px-4 py-3">ダイエットサポート（販売元の表記）</td>
                   <td className="border border-gray-200 px-4 py-3">疲労軽減・衝撃吸収</td>
                 </tr>
                 <tr>
@@ -343,27 +343,17 @@ export default function PitsoleVsTentialPage() {
             TENTIALは衝撃吸収を最重要視した設計で、独自の高反発素材をかかと部分に厚めに配置しています。着地時の衝撃を効率的に分散し、長時間の立ち仕事や歩行でも足の疲れを感じにくい仕様です。この点ではTENTIALに軍配が上がります。
           </p>
           <p className="text-sm md:text-base text-gray-700 leading-relaxed mb-6">
-            ピットソールも衝撃吸収機能を備えていますが、どちらかといえばアーチサポートと骨格アライメントの矯正に重点を置いた設計です。衝撃吸収のみを目的とする場合はTENTIALが優位ですが、総合的な足の機能改善を求めるならピットソールが適しています。
+            ピットソールの販売元はアーチを支える構造を中心に案内しています。衝撃吸収について両商品を同じ条件で比べたデータは確認できていないため、どちらが優れているかは判断していません。
           </p>
 
           <h3 className="text-base md:text-lg font-bold text-gray-900 mb-3">
-            ダイエット効果
+            ダイエットについての公式の表記
           </h3>
           <p className="text-sm md:text-base text-gray-700 leading-relaxed mb-4">
-            ダイエット効果に関しては、ピットソールが圧倒的に優位です。骨格アライメントを整えることで、歩行時に体幹部や下半身の筋肉が効率的に使われ、基礎代謝の向上と消費カロリーの増加につながります。
+            ピットソールの販売元は、ダイエットサポートをうたう商品として案内しています。ただし、歩くだけで体重が減る仕組みや、どのくらいの期間で変化が出るかを示す公開データは、当サイトでは確認できていません。
           </p>
           <p className="text-sm md:text-base text-gray-700 leading-relaxed mb-6">
-            TENTIALにはダイエットを目的とした設計は含まれておらず、公式サイトでもダイエット効果を謳っていません。疲労軽減によって活動量が増え、結果としてカロリー消費が増える可能性はありますが、直接的なダイエット効果は期待できません。
-          </p>
-
-          <h3 className="text-base md:text-lg font-bold text-gray-900 mb-3">
-            姿勢改善効果
-          </h3>
-          <p className="text-sm md:text-base text-gray-700 leading-relaxed mb-4">
-            ピットソールは足元から骨格全体のアライメントを整える設計のため、姿勢改善効果が期待できます。足裏のアーチが正しく支えられることで、膝・骨盤・背骨のバランスが自然と整い、猫背や反り腰の改善にもつながります。
-          </p>
-          <p className="text-sm md:text-base text-gray-700 leading-relaxed mb-6">
-            TENTIALも足のアライメントを整える機能はありますが、姿勢改善よりも足元の快適性に主眼を置いています。姿勢改善を主目的とする場合は、ピットソールの方が設計上適しています。
+            TENTIALはダイエットを目的とした商品としては案内されていません。ダイエットを目的に選ぶ場合は、販売元の表記の違いとしてこの点を押さえておいてください。
           </p>
 
           <h3 className="text-base md:text-lg font-bold text-gray-900 mb-3">
@@ -376,7 +366,7 @@ export default function PitsoleVsTentialPage() {
           <div className="bg-amber-50 border border-amber-200 rounded-lg p-4">
             <p className="text-sm text-gray-700 leading-relaxed">
               <span className="font-bold text-amber-700">機能面の総評：</span>
-              ダイエット・姿勢改善ならピットソール、疲労軽減・衝撃吸収ならTENTIAL。求める効果によって最適な選択肢が変わります。
+              ダイエットサポートをうたう商品を選びたいならピットソール、足の疲れへの配慮を重視するならTENTIALが、それぞれの公式の打ち出しに合っています。効果の大きさを比べたデータはありません。
             </p>
           </div>
         </section>
@@ -397,7 +387,7 @@ export default function PitsoleVsTentialPage() {
                 初回装着時の印象
               </h3>
               <p className="text-sm text-gray-700 leading-relaxed">
-                ピットソールは初回から足裏にしっかりとしたサポート感を感じます。特にアーチ部分は「支えられている」という実感が強く、普段フラットなインソールを使っている方は最初の1〜2日は少し硬さを感じるかもしれません。ただし3〜5日で慣れ、その後は快適に使えるという口コミが多く見られます。TENTIALは初回からソフトな履き心地で違和感なく使えます。クッション性が高いため「雲の上を歩いているよう」という感想が見られます。
+                ピットソールはアーチを支える形状のため、平らなインソールに慣れている方は最初に違和感を覚えることがあります。慣れるまでの日数を示す公式の案内は確認できていません。TENTIALの履き心地については、当サイトでは出典を示して紹介できる情報を確認できていないため、店頭や公式の案内で確かめてください。
               </p>
             </div>
 
@@ -406,7 +396,7 @@ export default function PitsoleVsTentialPage() {
                 長時間使用時の快適性
               </h3>
               <p className="text-sm text-gray-700 leading-relaxed">
-                8時間以上の長時間使用では、TENTIALの衝撃吸収性能が活きてきます。立ち仕事の方からは「足が疲れにくくなった」という評価が多く寄せられています。ピットソールも疲れにくさはありますが、それよりも「姿勢が楽になった」「腰の張りが減った」という別方向の快適さを感じる方が多い傾向です。
+                長時間使ったときの感じ方は、靴・足の形・使う時間で大きく変わります。両商品を長時間使ったときの違いを比べた公開データは確認できていないため、当サイトでは比較していません。
               </p>
             </div>
 
@@ -444,21 +434,14 @@ export default function PitsoleVsTentialPage() {
             単品購入の場合
           </h3>
           <p className="text-sm md:text-base text-gray-700 leading-relaxed mb-4">
-            単品での購入価格は、ピットソールが6,578円（税込）、TENTIALが7,980円（税込）と、ピットソールの方が約1,400円安価です。この価格差だけでも年間3〜4足使用する場合は4,200〜5,600円の差になります。
+            単品での購入価格は、ピットソールが6,578円（税込）、TENTIALが7,980円（税込）と、ピットソールの方が約1,400円安価です。
           </p>
 
           <h3 className="text-base md:text-lg font-bold text-gray-900 mb-3">
             まとめ買いの場合
           </h3>
           <p className="text-sm md:text-base text-gray-700 leading-relaxed mb-4">
-            ピットソールはまとめ買い割引が用意されており、6足セットで単品比約39%OFFになります。1足あたり約4,026円まで下がるため（公式サイトにて2026年7月確認）、継続使用を前提にする場合は非常にお得です。TENTIALにはまとめ買い割引がないため、常に定価での購入となります。
-          </p>
-
-          <h3 className="text-base md:text-lg font-bold text-gray-900 mb-3">
-            1日あたりのコスト
-          </h3>
-          <p className="text-sm md:text-base text-gray-700 leading-relaxed mb-6">
-            使用期間を4ヶ月（約120日）として計算すると、ピットソール（まとめ買い時）は1日あたり約34円、TENTIALは1日あたり約67円となります。年間で考えると約12,000円以上の差が出ます。コストパフォーマンスの面ではピットソールのまとめ買いが圧倒的に有利です。
+            ピットソールの公式ショップ（BACCHUS ONLINE SHOP）で確認できたのは単品の価格です。複数足のセットは楽天市場の公式店などで販売されていますが、セットの内容と価格は時期によって変わるため、当サイトの<Link href="/pitsole/price/" className="text-[#8a6a4f] hover:underline">料金ページ</Link>の確認日を見たうえで、購入前に販売ページで確かめてください。TENTIALのまとめ買いの有無は当サイトでは確認していません。
           </p>
 
           <p className="text-sm md:text-base text-gray-700 leading-relaxed mb-6">
@@ -478,56 +461,12 @@ export default function PitsoleVsTentialPage() {
             口コミ・評判の比較
           </h2>
 
-          <p className="text-sm md:text-base text-gray-700 leading-relaxed mb-6">
-            両製品の利用者から寄せられている代表的な口コミを分類して比較します。
+          <p className="text-sm md:text-base text-gray-700 leading-relaxed mb-4">
+            このページでは、出典を示せない口コミの要約や傾向は掲載していません。ピットソールの口コミは、楽天市場の公式店（BACCHUS ONLINE SHOP）のレビューの評価・件数を、参照日と出典つきで<Link href="/pitsole/" className="text-[#8a6a4f] underline">ピットソールのページ</Link>にまとめています。口コミの本文は投稿者に著作権があるため転載していません。
           </p>
-
-          <h3 className="text-base md:text-lg font-bold text-gray-900 mb-3">
-            ピットソールの高評価ポイント
-          </h3>
-          <ul className="text-sm md:text-base text-gray-700 space-y-2 mb-4 list-disc list-inside">
-            <li>歩くだけでダイエット効果を実感できた</li>
-            <li>姿勢がよくなり腰痛が楽になった</li>
-            <li>まとめ買いでコスパがよい</li>
-            <li>足裏の疲れが減り長時間歩けるようになった</li>
-            <li>スニーカーに入れると歩きやすさが格段に向上する</li>
-          </ul>
-
-          <h3 className="text-base md:text-lg font-bold text-gray-900 mb-3">
-            ピットソールの注意点
-          </h3>
-          <ul className="text-sm md:text-base text-gray-700 space-y-2 mb-6 list-disc list-inside">
-            <li>最初の数日はアーチ部分に違和感がある（慣れれば解消）</li>
-            <li>ビジネスシューズには厚みがある</li>
-            <li>即効性はなく2〜4週間で効果を実感する人が多い</li>
-          </ul>
-
-          <h3 className="text-base md:text-lg font-bold text-gray-900 mb-3">
-            TENTIALの高評価ポイント
-          </h3>
-          <ul className="text-sm md:text-base text-gray-700 space-y-2 mb-4 list-disc list-inside">
-            <li>クッション性が高く足が疲れにくい</li>
-            <li>薄型でビジネスシューズにも使いやすい</li>
-            <li>初日から違和感なく使える</li>
-            <li>デザインがシンプルでどの靴にも合う</li>
-          </ul>
-
-          <h3 className="text-base md:text-lg font-bold text-gray-900 mb-3">
-            TENTIALの注意点
-          </h3>
-          <ul className="text-sm md:text-base text-gray-700 space-y-2 mb-6 list-disc list-inside">
-            <li>ダイエット効果は感じにくい</li>
-            <li>アーチサポートが控えめで物足りないと感じる人もいる</li>
-            <li>まとめ買い割引がなく長期コストが高い</li>
-            <li>価格の割にサポート力が弱いという声もある</li>
-          </ul>
-
-          <div className="bg-amber-50 border border-amber-200 rounded-lg p-4">
-            <p className="text-sm text-gray-700 leading-relaxed">
-              <span className="font-bold text-amber-700">口コミ総評：</span>
-              ピットソールは「効果重視」の評価が高く、TENTIALは「手軽さ・快適性重視」の評価が高い傾向です。目的が明確な方にはピットソール、まず試してみたいという方にはTENTIALが向いています。
-            </p>
-          </div>
+          <p className="text-sm md:text-base text-gray-700 leading-relaxed mb-6">
+            TENTIALの口コミについては、当サイトでは評価・件数を確認していません。購入を検討する場合は、販売ページのレビュー件数と評価を確認してください。
+          </p>
         </section>
 
         {/* Section 7 */}
@@ -546,12 +485,10 @@ export default function PitsoleVsTentialPage() {
                 ピットソールがおすすめの方
               </h3>
               <ul className="text-sm md:text-base text-gray-700 space-y-2 list-disc list-inside">
-                <li>歩くだけでダイエット効果を得たい</li>
-                <li>姿勢を改善して腰痛や膝痛を軽減したい</li>
+                <li>ダイエットサポートをうたう商品を選びたい</li>
                 <li>ランニングやウォーキングを習慣にしている</li>
                 <li>コスパ重視で長期的に使い続けたい</li>
                 <li>公式に確認できる根拠を重視する</li>
-                <li>骨盤矯正や体幹強化に興味がある</li>
               </ul>
               <div className="mt-4">
                 <Link
@@ -598,7 +535,7 @@ export default function PitsoleVsTentialPage() {
                 Q. ピットソールとTENTIALはどちらがダイエット向きですか？
               </h3>
               <p className="text-sm text-gray-700 leading-relaxed">
-                A. ダイエット目的であればピットソールが適しています。世界特許取得の骨格アライメント理論に基づき、歩行時の筋肉の使われ方に着目した設計です。TENTIALは疲労軽減に特化した設計のため、長時間歩行の快適性を重視する方に向いています。
+                A. ダイエットサポートをうたっているのはピットソールです（販売元の案内）。TENTIALはダイエットを目的とした商品としては案内されていません。どちらも、歩くだけで体重が減る効果や期間を示す公開データは当サイトでは確認できていません。
               </p>
             </div>
 
@@ -625,7 +562,7 @@ export default function PitsoleVsTentialPage() {
                 Q. スポーツ用途にはどちらが適していますか？
               </h3>
               <p className="text-sm text-gray-700 leading-relaxed">
-                A. スポーツ用途ではどちらも対応可能ですが、ランニングやウォーキングなど動きのあるスポーツにはピットソールの3点サポート構造が安定性を発揮します。立ち姿勢が多いゴルフやテニスでは、TENTIALの衝撃吸収性能も有効です。用途に応じて選ぶのがベストです。
+                A. スポーツ用途ではどちらも対応可能ですが、スポーツごとに両商品を比べた公開データは確認できていないため、当サイトではどちらが向くかを判断していません。競技で使う場合は、各公式の対応用途とサイズを確認してください。
               </p>
             </div>
 
@@ -655,9 +592,8 @@ export default function PitsoleVsTentialPage() {
               比較結果まとめ
             </h3>
             <ul className="text-sm text-gray-700 space-y-2">
-              <li><span className="font-bold">ダイエット効果：</span>ピットソールが優位（世界特許あり）</li>
+              <li><span className="font-bold">ダイエット：</span>ピットソールは販売元がダイエットサポートをうたう（効果の大きさを比べたデータはなし）</li>
               <li><span className="font-bold">衝撃吸収：</span>TENTIALがやや優位（高反発素材）</li>
-              <li><span className="font-bold">姿勢改善：</span>ピットソールが優位（3点サポート構造）</li>
               <li><span className="font-bold">コスパ：</span>ピットソールが優位（まとめ買い割引あり）</li>
               <li><span className="font-bold">ビジネス使い：</span>TENTIALが優位（薄型設計）</li>
               <li><span className="font-bold">初心者の使いやすさ：</span>TENTIALがやや優位（違和感が少ない）</li>
@@ -665,7 +601,7 @@ export default function PitsoleVsTentialPage() {
           </div>
 
           <p className="text-sm md:text-base text-gray-700 leading-relaxed mb-6">
-            総合的に見ると、「効果」と「コスパ」の両面でピットソールが優位です。特にダイエットや姿勢改善を目的とする方にはピットソールを強くおすすめします。一方、足の疲れの軽減やビジネスシューズでの使用を主目的とする方にはTENTIALも選択肢に入ります。
+            ダイエットサポートをうたう商品を探している方にはピットソールが、公式の打ち出しに合っています。当サイトは両商品を使用しておらず、効果の大きさを比べたデータも確認できていないため、価格・サイズ・返品条件を公式で確かめてから選んでください。一方、足の疲れの軽減やビジネスシューズでの使用を主目的とする方にはTENTIALも選択肢に入ります。
           </p>
 
           <div className="bg-[#faf7f3] border border-[#e8ded6] rounded-lg p-4">
