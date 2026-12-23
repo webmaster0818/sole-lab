@@ -7,7 +7,7 @@ export const metadata: Metadata = {
   title:
     "インソールダイエットは効果ない？正しい期待値と成功の条件",
   description:
-    "「インソールダイエットは効果ない」と感じる3つの理由を解説。科学的に期待できる効果の範囲、成功する人の共通点、おすすめ3商品を紹介。正しい期待値を持つことがダイエット成功の第一歩です。",
+    "「インソールダイエットは効果ない」と感じる3つの理由を解説。科学的に期待できる効果の範囲、使うときに意識したいこと、3商品の特徴を紹介。正しい期待値を持つことがダイエット成功の第一歩です。",
   alternates: {
     canonical: "https://sole-laboratory.com/articles/insole-expectations/",
   },
@@ -27,7 +27,7 @@ const structuredData = {
   headline:
     "インソールダイエットは効果ない？正しい期待値と成功の条件",
   description:
-    "インソールダイエットは効果ないと感じる理由を分析し、科学的に期待できる効果の範囲と成功する人の共通点を解説。",
+    "インソールダイエットは効果ないと感じる理由を分析し、科学的に期待できる効果の範囲と使うときに意識したいことを解説。",
   author: { "@type": "Organization", name: "ソールラボ 編集部", url: "https://sole-laboratory.com/about/" },
   publisher: {
     "@type": "Organization",
@@ -35,7 +35,7 @@ const structuredData = {
     url: "https://sole-laboratory.com",
   },
   datePublished: "2026-04-16",
-  dateModified: "2026-04-16",
+  dateModified: "2026-12-23",
 };
 
 const faqs = [
@@ -276,7 +276,7 @@ export default function InsoleExpectationsPage() {
                   インソールは「歩行の質を高めるツール」です。つまり、歩かなければ効果はほぼゼロです。テレワークで1日2,000歩以下、という生活ではインソールの恩恵を十分に受けることができません。
                 </p>
                 <p>
-                  インソールの効果を実感するには、最低でも1日5,000歩以上の歩行が推奨されます。理想的には1日8,000〜10,000歩を目指したいところです。通勤・買い物・散歩などの日常歩行を意識的に増やすことが、インソールダイエット成功の鍵です。
+                  何歩歩けば変化が出るかの目安は、3商品の公式サイトに記載がありません。まずは今より歩く時間を増やすことから始めてください。通勤・買い物・散歩などの日常歩行を意識的に増やすことが、インソールダイエット成功の鍵です。
                 </p>
                 <p>
                   「インソールを買ったのに痩せない」のではなく、「歩いていないから痩せない」のです。インソールはあくまでも「歩行の効率を上げるブースター」であり、エンジン（歩行）が動いていなければブースターも機能しません。
@@ -351,108 +351,44 @@ export default function InsoleExpectationsPage() {
 
           <div className="space-y-4 text-gray-700 text-sm md:text-base leading-relaxed mt-8">
             <p>
-              足底アーチサポートが姿勢改善や筋活動量の変化に寄与するという研究報告は複数存在します。ただし、インソール単体での体重減少を直接的に証明した大規模はまだ限られています。
+              当サイトが紹介している3商品の公式サイトに、体重の減少量を示す試験結果の掲載は確認できていません。
             </p>
             <p>
-              現時点で科学的に妥当な評価は「インソールは歩行の質を高めることで、間接的にダイエットをサポートする」というものです。「魔法のアイテム」ではないけれど、「意味がないもの」でもない。この中間の理解が最も正確です。
+              そのため、インソールは「履けば体重が減る商品」ではなく、歩くときの足元を支える用品として考えてください。体重を減らすには、食事と運動の見直しが中心になります。
             </p>
           </div>
         </div>
       </section>
 
-      {/* 数値で見る効果のイメージ */}
+      {/* 数値の扱い */}
       <section className="py-12 md:py-16">
         <div className="max-w-4xl mx-auto px-4">
           <h2 className="text-xl md:text-2xl font-bold text-gray-900 mb-6">
-            数値で見る効果のリアルなイメージ
+            効果を数値で示せない理由
           </h2>
-          <div className="space-y-4 text-gray-700 text-sm md:text-base leading-relaxed mb-8">
+          <div className="space-y-4 text-gray-700 text-sm md:text-base leading-relaxed">
             <p>
-              「間接的にサポート」と言われても具体的にどれくらいの変化があるのかイメージしにくいと思います。あくまで理論上の参考値ですが、効果の規模感をお伝えします。
-            </p>
-          </div>
-
-          <div className="card">
-            <h3 className="text-base font-bold text-gray-900 mb-4">
-              インソール使用による変化のシミュレーション（理論値）
-            </h3>
-            <div className="overflow-x-auto">
-              <table className="w-full text-sm">
-                <thead>
-                  <tr className="border-b border-gray-200">
-                    <th className="py-2 text-left text-gray-500 font-medium">
-                      項目
-                    </th>
-                    <th className="py-2 text-left text-gray-500 font-medium">
-                      インソールなし
-                    </th>
-                    <th className="py-2 text-left text-[#8a6a4f] font-medium">
-                      インソールあり
-                    </th>
-                  </tr>
-                </thead>
-                <tbody>
-                  {[
-                    {
-                      item: "歩行時の筋活動量",
-                      without: "基準値",
-                      with: "約5〜15%増加（研究報告に基づく推定）",
-                    },
-                    {
-                      item: "30分ウォーキングの消費カロリー",
-                      without: "約100〜160kcal",
-                      with: "約105〜184kcal（5〜15%増を仮定）",
-                    },
-                    {
-                      item: "月間の追加消費カロリー",
-                      without: "−",
-                      with: "約150〜720kcal（毎日30分歩行の場合）",
-                    },
-                    {
-                      item: "半年での理論上の体脂肪減少量",
-                      without: "−",
-                      with: "約0.1〜0.6kg（インソール効果分のみ）",
-                    },
-                  ].map((row) => (
-                    <tr
-                      key={row.item}
-                      className="border-b border-gray-100"
-                    >
-                      <td className="py-2 text-gray-900 font-medium">
-                        {row.item}
-                      </td>
-                      <td className="py-2 text-gray-600">{row.without}</td>
-                      <td className="py-2 text-gray-900">{row.with}</td>
-                    </tr>
-                  ))}
-                </tbody>
-              </table>
-            </div>
-            <p className="text-xs text-gray-500 mt-3">
-              ※ 上記はMETs法と既存の研究データに基づく理論上の推定値です。実際の効果は個人差・使用状況により大きく異なります。
-            </p>
-          </div>
-
-          <div className="space-y-4 text-gray-700 text-sm md:text-base leading-relaxed mt-8">
-            <p>
-              インソール単体での効果は「半年で0.1〜0.6kg」と、実際にはごくわずかです。しかし、これに姿勢改善による基礎代謝向上、歩行量の増加、むくみ軽減によるサイズダウンが加わると、体感的な変化はもっと大きくなります。
+              以前このページに載せていた、消費カロリーや体脂肪の減少量の試算は、元になる研究を示せないため外しました。インソールを使った場合に消費カロリーが何％増えるかを、当サイトは確認できていません。
             </p>
             <p>
-              さらに重要なのは、インソールが「歩くこと自体のモチベーション」を高める効果です。足の疲れが軽減され、姿勢が良くなることで歩くのが楽しくなり、結果的に歩行量が増える。この好循環こそが、インソールダイエットの本当の価値と言えるでしょう。
+              公開されている件数としては、口コミサイトのダイエットカフェによるピットソールの集計があります。1ヶ月以上使って体重に触れた口コミ38件のうち、1kg以上減ったのは12件、減らなかったのは26件でした。詳しくは<Link href="/articles/pitsole-not-working/" className="text-[#8a6a4f] underline">ピットソールは痩せない？</Link>で紹介しています。
             </p>
           </div>
+          <p className="text-xs text-gray-500 mt-4">
+            出典: <a href="https://www.diet-cafe.jp/2022/06/pitsole.html" target="_blank" rel="nofollow noopener" className="underline">ダイエットカフェ「ピットソール（Pitsole）の効果と52件の口コミ」</a>（2026年12月22日参照）
+          </p>
         </div>
       </section>
 
-      {/* 成功する人の3つの共通点 */}
+      {/* 使うときに意識したい3つのこと */}
       <section className="py-12 md:py-16 bg-gray-50">
         <div className="max-w-4xl mx-auto px-4">
           <h2 className="text-xl md:text-2xl font-bold text-gray-900 mb-6">
-            インソールダイエットに成功する人の3つの共通点
+            インソールを使うときに意識したい3つのこと
           </h2>
           <div className="space-y-4 text-gray-700 text-sm md:text-base leading-relaxed mb-8">
             <p>
-              口コミやレビューを分析すると、インソールダイエットで「効果を実感した」と報告している人には共通するパターンがあります。逆に言えば、この3つの条件を満たせば、あなたも効果を実感できる可能性が高まります。
+              使った人の成功例を集計したデータはないため、「成功する人の共通点」は示せません。ここでは、期待しすぎずに使うための考え方を3つにまとめました。
             </p>
           </div>
 
@@ -460,18 +396,18 @@ export default function InsoleExpectationsPage() {
             {[
               {
                 num: "01",
-                title: "正しい期待値を持っている",
-                desc: "成功する人は「インソールで劇的に痩せる」とは考えていません。「歩行の質を高めて、トータルのダイエットを効率化するツール」として位置付けています。そのため、体重だけでなく、姿勢・歩き方・疲労感・むくみなど多角的に効果を評価しています。",
+                title: "体重が減る前提で買わない",
+                desc: "インソールは歩くときの足元を支える用品です。体重を減らす目的では、食事と運動の見直しを中心に考え、履き心地や歩きやすさを確かめるつもりで使ってください。",
                 tips: [
                   "体重計だけでなく、鏡での姿勢チェックや歩行時の感覚変化も記録する",
                   "「インソール＋ウォーキング＋食事管理」のトータルで取り組む意識を持つ",
-                  "月0.5kg減を目標にし、達成できたら大成功と捉える",
+                  "体重の目標は、インソールではなく食事と運動の計画で決める",
                 ],
               },
               {
                 num: "02",
-                title: "毎日一定の歩行量を確保している",
-                desc: "成功者は1日5,000歩以上、できれば8,000歩以上を日常的に歩いています。特別なウォーキングの時間を作るのが難しくても、通勤時に一駅分歩く、エレベーターではなく階段を使うなど、日常の中で歩行量を確保する工夫をしています。",
+                title: "歩く時間を増やす",
+                desc: "特別なウォーキングの時間を作るのが難しくても、通勤時に一駅分歩く、エレベーターではなく階段を使うなど、日常の中で歩く時間を増やせます。",
                 tips: [
                   "スマホの歩数計で毎日の歩数を記録する",
                   "最寄り駅の一駅手前で降りて歩く（往復で約2,000〜3,000歩追加）",
@@ -480,10 +416,10 @@ export default function InsoleExpectationsPage() {
               },
               {
                 num: "03",
-                title: "3ヶ月以上継続している",
-                desc: "成功者に最も共通するのが「3ヶ月以上の継続」です。1ヶ月目は「効果があるのか分からない」と不安を感じつつも、2ヶ月目に歩行の変化を実感し始め、3ヶ月目に体型の変化を感じるというパターンが典型的です。途中で諦めなかった人だけが、効果を手にしています。",
+                title: "続けるかどうかを記録で判断する",
+                desc: "何ヶ月で変化が出るかの目安は、3商品の公式サイトに記載がありません。歩きやすさや足の痛みの有無を記録し、合わないと感じたら無理に続けないでください。",
                 tips: [
-                  "最初の1ヶ月は「慣らし期間」と割り切り、効果を求めすぎない",
+                  "最初は短い時間から始め、痛みが出たら使用を中止する",
                   "週単位・月単位で変化を記録し、小さな変化を見逃さない",
                   "体重以外の変化（姿勢・疲労感・むくみ）もモチベーションの材料にする",
                 ],
@@ -503,7 +439,7 @@ export default function InsoleExpectationsPage() {
                 </p>
                 <div className="bg-[#faf7f3] rounded-xl p-4">
                   <p className="text-xs font-bold text-[#8a6a4f] mb-2">
-                    成功者の実践ポイント
+                    実践のポイント
                   </p>
                   <ul className="space-y-1">
                     {item.tips.map((tip) => (

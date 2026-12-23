@@ -5,15 +5,11 @@ import Breadcrumb from "../../components/Breadcrumb";
 import SupervisorSource from "../../components/SupervisorSource";
 
 export const metadata: Metadata = {
-  title:
-    "スリムアップインソールは痩せない？口コミから効果を検証",
-  description:
-    "スリムアップインソールは本当に痩せないのか？口コミを徹底分析し、効果が出ない原因と正しい使い方を解説。痩せた人と痩せなかった人の共通点、他製品との比較も紹介。",
+  title: "スリムアップインソールは痩せない？公式の説明と口コミ件数で確認",
+  description: "スリムアップインソールで痩せないと感じたときの確認点を、公式通販の説明と楽天公式店のレビュー（3.57点・7件）で整理しました。違和感が出たときの対処、サイズ、交換の条件も出典つきで紹介します。",
   openGraph: { images: ["/og-default.png"],
-    title:
-      "スリムアップインソールは痩せない？口コミから効果を検証｜ソールラボ",
-    description:
-      "スリムアップインソールは本当に痩せないのか？口コミを分析し、効果が出ない原因と正しい使い方を解説。",
+    title: "スリムアップインソールは痩せない？公式の説明と口コミ件数で確認｜ソールラボ",
+    description: "スリムアップインソールで痩せないと感じたときの確認点を、公式通販の説明と楽天公式店のレビュー（3.57点・7件）で整理しました。違和感が出たときの対処、サイズ、交換の条件も出典つきで紹介します。",
     url: "https://sole-laboratory.com/articles/slimup-not-working/",
     type: "article",
   },
@@ -25,10 +21,8 @@ export const metadata: Metadata = {
 const structuredData = {
   "@context": "https://schema.org",
   "@type": "Article", image: "https://sole-laboratory.com/og-image.png",
-  headline:
-    "スリムアップインソールは痩せない？口コミから効果を検証",
-  description:
-    "スリムアップインソールは本当に痩せないのか？口コミを徹底分析し、効果が出ない原因と正しい使い方を解説。",
+  headline: "スリムアップインソールは痩せない？公式の説明と口コミ件数で確認",
+  description: "スリムアップインソールで痩せないと感じたときの確認点を、公式通販の説明と楽天公式店のレビュー（3.57点・7件）で整理しました。違和感が出たときの対処、サイズ、交換の条件も出典つきで紹介します。",
   author: { "@type": "Organization", name: "ソールラボ 編集部", url: "https://sole-laboratory.com/about/" },
   publisher: {
     "@type": "Organization",
@@ -36,34 +30,34 @@ const structuredData = {
     url: "https://sole-laboratory.com",
   },
   datePublished: "2026-04-28",
-  dateModified: "2026-07-05",
+  dateModified: "2026-12-23",
 };
 
 const faqs = [
   {
     question: "スリムアップインソールを履くだけで痩せますか？",
     answer:
-      "スリムアップインソールを履くだけで劇的に痩せることはありません。公式は「履いて歩き続けることで下半身痩せを目指せる」インソールと説明しており、毎日歩くことが前提です。",
+      "履くだけで体重が減ると期待して買うのはおすすめしません。公式通販は「履いて歩き続けることで下半身痩せを目指せる」インソールと説明しており、歩くことが前提です。体重の減少量は記載されていません（2026年12月23日確認）。",
   },
   {
-    question: "スリムアップインソールの効果はいつから実感できますか？",
+    question: "効果はいつから実感できますか？",
     answer:
-      "足裏の感覚変化や姿勢の改善は早い方で1〜2週間で感じます。体重や体型の変化を実感するには2〜3ヶ月の継続使用が目安です。毎日の歩行量が多い方ほど早く効果を実感しやすい傾向があります。",
+      "公式通販の商品ページに、期間の目安は記載されていません（2026年12月23日確認）。",
   },
   {
-    question: "スリムアップインソールで痩せた人はどんな使い方をしていますか？",
+    question: "痩せた人はどんな使い方をしていますか？",
     answer:
-      "効果を実感した方に共通するのは、毎日装着して1日5,000歩以上歩いている、3ヶ月以上継続使用している、足の実寸に合ったサイズ（S：23.0〜24.5cm／M：25.0〜26.5cm）を選んでいるという点です。立ち仕事や営業職の方に効果を実感した声が多い傾向にあります。",
+      "痩せた人の使い方を集計した公開データは、当サイトでは見つけられていません。職業や歩数による違いも、確かめられる資料がありません。",
   },
   {
-    question: "スリムアップインソールとピットソール、どちらが効果がありますか？",
+    question: "足裏の突起が痛いときはどうすればよいですか？",
     answer:
-      "ピットソールは世界特許技術とがあり、エビデンスの強さではピットソールが優れています。一方、スリムアップインソールは美容整体師監修の3つの構造（フリーフィンガーサポート・アーチプッシュアップ・スリーアップバランス）が特徴です。価格は公式通販で1足6,980円（税込）で、セット販売の記載はありません（2026年11月2日確認）。整体師監修の構造を重視するならスリムアップインソール、エビデンス重視ならピットソールがおすすめです。",
+      "公式通販は、痛みや強い不快感を感じた場合は「無理せず一旦ご使用を中止し」、和らいでから短時間の使用で再開するよう案内しています。痛みが続く場合は、かかりつけの医師に相談してください（2026年12月23日確認）。",
   },
   {
-    question: "スリムアップインソールの口コミは信頼できますか？",
+    question: "痩せなかった場合、返品できますか？",
     answer:
-      "SNS上にはPR投稿も含まれているため、購入者の詳細なレビューやダイエットカフェなどの第三者サイトの口コミも参考にしてください。監修者の井上剛志氏はYouTube登録者136万人超（公式の表記。注記として「2024年4月2日時点・メーカー調べ」とあります）の美容整体師で、専門家としての信頼性は一定程度担保されています。",
+      "公式通販の商品ページにある交換の条件は「商品到着後8日以内にご連絡いただき、未開封であれば交換」です。開封して使ったあとの交換は、この条件に当てはまりません（2026年12月23日確認）。",
   },
 ];
 
@@ -131,550 +125,166 @@ export default function SlimupNotWorkingPage() {
       />
 
       {/* Hero */}
-      <section className="bg-gradient-to-b from-red-50 to-white py-12 md:py-20">
+      <section className="bg-gradient-to-b from-[#faf7f3] to-white py-12 md:py-20">
         <div className="max-w-4xl mx-auto px-4">
           <p className="text-sm text-[#8a6a4f] font-medium mb-2">
-            スリムアップインソール検証
+            スリムアップインソールの口コミ
           </p>
           <h1 className="text-2xl md:text-4xl font-bold text-gray-900 leading-tight mb-4">
             スリムアップインソールは
             <span className="text-[#8a6a4f]">痩せない</span>？
             <br />
-            口コミから効果を検証
+            公式の説明と口コミ件数で確認
           </h1>
-          <p className="text-gray-600 text-sm md:text-base leading-relaxed mb-6">
-            「スリムアップインソールを使ったけど痩せなかった」という口コミを見て購入を迷っていませんか？この記事では、ネガティブな口コミの原因を徹底分析し、スリムアップインソールに期待できる効果と正しい使い方を解説します。
+          <p className="text-gray-600 text-sm md:text-base leading-relaxed mb-4">
+            公式通販は「下半身痩せを目指せる」と説明していますが、体重が何kg減るかや、変化が出るまでの期間は記載していません。確認できる公式の説明とレビューの件数をもとに、買う前に知っておきたいことを整理しました。当サイトは商品を使用していません。
           </p>
-          <div className="flex flex-wrap gap-2 text-xs">
-            <span className="bg-red-100 text-[#8a6a4f] px-3 py-1 rounded-full font-medium">
-              スリムアップインソール 痩せない
-            </span>
-            <span className="bg-red-100 text-[#8a6a4f] px-3 py-1 rounded-full font-medium">
-              口コミ検証
-            </span>
-            <span className="bg-gray-100 text-gray-600 px-3 py-1 rounded-full">
-              2026年4月更新
-            </span>
+          <p className="text-xs text-gray-500">最終更新: 2026年12月23日</p>
+          <div className="card mt-6 border-l-4 border-l-[#8a6a4f]">
+            <p className="font-bold text-gray-900 mb-3">この記事の要点</p>
+            <ul className="space-y-2 text-sm text-gray-700 leading-relaxed list-disc pl-5">
+              <li>公式の説明は「履いて歩き続けることで下半身痩せを目指せる」で、体重の数値や期間の記載は見当たらない</li>
+              <li>楽天の公式店のレビューは7件と少なく、評価の傾向は判断できない</li>
+              <li>痛みや強い不快感が出たら使用を中止するよう、公式が案内している</li>
+              <li>公式通販の交換は、未開封で到着後8日以内に連絡した場合が対象</li>
+            </ul>
           </div>
         </div>
       </section>
 
-      {/* この記事でわかること */}
       <div className="max-w-3xl mx-auto px-4 mt-8">
         <VerificationNote />
       </div>
 
-      <section className="py-12 md:py-16">
+      <section id="kouka" className="py-12 md:py-16 bg-gray-50">
         <div className="max-w-4xl mx-auto px-4">
           <h2 className="text-xl md:text-2xl font-bold text-gray-900 mb-6">
-            「スリムアップインソール 痩せない」で検索するあなたへ
+            公式は痩せる効果をどう説明しているか
           </h2>
           <div className="space-y-4 text-gray-700 text-sm md:text-base leading-relaxed">
             <p>
-              「スリムアップインソール 痩せない」で検索すると、口コミを並べただけの記事が多く見つかります。しかし、なぜ痩せないのか、どうすれば効果が出るのかまで踏み込んだ記事は少ないのが現状です。
+              公式通販は「履いて歩き続けることで下半身痩せを目指せる」と説明しています。特徴として挙げているのは、フリーフィンガーサポート・アーチプッシュアップ・スリーアップバランスの3つの構造です。体重が何kg減るか、どのくらいの期間で変わるかの記載は見当たりません。
             </p>
             <p>
-              この記事では、<strong>美容整体師・井上剛志氏監修の3つの構造の仕組み</strong>を踏まえた上で、<strong>痩せない原因の構造的な分析</strong>と<strong>効果を最大化するための具体的なアドバイス</strong>をお伝えします。
+              美容整体師の井上剛志氏が監修した商品ですが、監修は痩せる効果を証明するものではありません。
             </p>
           </div>
+          <SupervisorSource />
+          <p className="text-xs text-gray-500 mt-4">
+            出典: <a href="https://ichiban-boshi.com/shop/products/B_sui_s" target="_blank" rel="nofollow noopener" className="underline">公式通販 一番星 スリムアップインソール商品ページ</a>（2026年12月23日参照）
+          </p>
         </div>
       </section>
 
-      {/* スリムアップインソールの仕組み */}
-      <section className="py-12 md:py-16 bg-gray-50">
+      <section id="hyouka" className="py-12 md:py-16">
         <div className="max-w-4xl mx-auto px-4">
           <h2 className="text-xl md:text-2xl font-bold text-gray-900 mb-6">
-            スリムアップインソールの仕組みをおさらい
+            口コミの掲載状況（評価点と件数）
           </h2>
-          <div className="space-y-4 text-gray-700 text-sm md:text-base leading-relaxed mb-8">
+          <div className="space-y-4 text-gray-700 text-sm md:text-base leading-relaxed">
             <p>
-              痩せない原因を理解するには、まずスリムアップインソールの仕組みを正しく知る必要があります。仕組みを理解しないまま使うと、過度な期待や間違った使い方に繋がります。
+              口コミの本文は投稿者の著作物のため転載していません。ここでは、出典を確認できる評価点と件数だけを載せます。
             </p>
           </div>
-
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
-            <div className="bg-white border border-gray-200 rounded-xl p-5">
-              <h3 className="text-base font-bold text-gray-900 mb-2">
-                3つの構造
-              </h3>
-              <p className="text-sm text-gray-600 leading-relaxed">
-                美容整体師・井上剛志氏の監修。公式は「姿勢を整え足裏刺激し、美脚を目指す特殊構造」と説明し、3つの構造（フリーフィンガーサポート・アーチプッシュアップ・スリーアップバランス）を挙げています。
-              </p>
-              <SupervisorSource className="mt-3" />
-            </div>
-            <div className="bg-white border border-gray-200 rounded-xl p-5">
-              <h3 className="text-base font-bold text-gray-900 mb-2">
-                アーチプッシュアップ（公式のPOINT②）
-              </h3>
-              <p className="text-sm text-gray-600 leading-relaxed">
-                公式通販は「アーチプッシュアップ」について「アーチを押し上げ血流対策！」と説明しています（2026年11月2日確認）。
-              </p>
-            </div>
-            <div className="bg-white border border-gray-200 rounded-xl p-5">
-              <h3 className="text-base font-bold text-gray-900 mb-2">
-                S/Mの2サイズ展開
-              </h3>
-              <p className="text-sm text-gray-600 leading-relaxed">
-                S（23.0〜24.5cm）・M（25.0〜26.5cm）の2サイズ選択式（公式サイトにて2026年7月確認）。足の実寸に合ったサイズを選ぶことで、足裏のサポートポイントが最適な位置にフィットします。
-              </p>
-            </div>
+          <div className="overflow-x-auto my-6">
+            <table className="w-full text-sm border border-gray-200 bg-white">
+              <thead>
+                <tr className="bg-[#faf7f3]"><th className="p-3 text-left border border-gray-200">掲載先</th><th className="p-3 text-left border border-gray-200">口コミの評価</th><th className="p-3 text-left border border-gray-200">件数</th><th className="p-3 text-left border border-gray-200">★5〜★1の内訳</th></tr>
+              </thead>
+              <tbody>
+                <tr><td className="p-3 border border-gray-200">楽天市場 イッティ公式（単品）</td><td className="p-3 border border-gray-200">3.57点</td><td className="p-3 border border-gray-200">7件</td><td className="p-3 border border-gray-200">3件・1件・1件・1件・1件</td></tr>
+              </tbody>
+            </table>
           </div>
-
-          <div className="mt-6 bg-amber-50 border border-amber-200 rounded-xl p-5">
-            <p className="text-sm text-gray-700 leading-relaxed">
-              <span className="font-bold text-[#c9a76c]">重要：</span>
-              スリムアップインソールは「履くだけで脂肪が燃える」商品ではありません。公式も「履いて歩き続けることで下半身痩せを目指せる」と説明しているとおり、歩くことで使う商品です。毎日歩くことが前提の設計である点を理解しておいてください。
-            </p>
-          </div>
-        </div>
-      </section>
-
-      {/* 痩せない口コミの3大原因 */}
-      <section className="py-12 md:py-16">
-        <div className="max-w-4xl mx-auto px-4">
-          <h2 className="text-xl md:text-2xl font-bold text-gray-900 mb-6">
-            「痩せない」口コミの3大原因を分析
-          </h2>
-          <div className="space-y-4 text-gray-700 text-sm md:text-base leading-relaxed mb-8">
+          <div className="space-y-4 text-gray-700 text-sm md:text-base leading-relaxed">
             <p>
-              口コミサイトやSNSで「スリムアップインソール 痩せない」と投稿している方の声を分析すると、大きく3つの原因が浮かび上がります。
-            </p>
-          </div>
-
-          <div className="space-y-6">
-            <div className="bg-white border border-gray-200 rounded-xl p-5 md:p-6 border-l-4 border-l-[#8a6a4f]">
-              <div className="flex items-start gap-3">
-                <span className="text-2xl font-bold text-[#8a6a4f] shrink-0">
-                  01
-                </span>
-                <div>
-                  <h3 className="text-base font-bold text-gray-900 mb-3">
-                    使用期間が短すぎる
-                  </h3>
-                  <p className="text-sm text-gray-600 leading-relaxed mb-3">
-                    「2週間使ったけど全く変化なし」「1ヶ月経っても体重が変わらない」という口コミが目立ちます。しかし、体の変化には時間がかかります。特に姿勢を整えるタイプのインソールは、まず姿勢が改善され、次に歩行フォームが変わり、その結果として筋肉の使い方が変わる段階的なプロセスです。
-                  </p>
-                  <div className="bg-red-50 border border-red-100 rounded-lg p-4">
-                    <p className="text-sm text-gray-700">
-                      <span className="font-bold text-[#8a6a4f]">実態：</span>
-                      姿勢の変化は1〜2週間で感じる方もいますが、体重・体型の変化は2〜3ヶ月の継続使用が必要です。1ヶ月未満で「効果なし」と断定するのは早計です。
-                    </p>
-                  </div>
-                </div>
-              </div>
-            </div>
-
-            <div className="bg-white border border-gray-200 rounded-xl p-5 md:p-6 border-l-4 border-l-[#8a6a4f]">
-              <div className="flex items-start gap-3">
-                <span className="text-2xl font-bold text-[#8a6a4f] shrink-0">
-                  02
-                </span>
-                <div>
-                  <h3 className="text-base font-bold text-gray-900 mb-3">
-                    歩行量が不足している
-                  </h3>
-                  <p className="text-sm text-gray-600 leading-relaxed mb-3">
-                    スリムアップインソールの効果は「歩く」ことで発揮されます。デスクワーク中心で1日3,000歩未満の方が、インソールだけに頼っても十分な効果は得られません。公式も歩き「ながら」で使う商品と説明しているため、歩行量が少ないと効果も限定的です。
-                  </p>
-                  <div className="bg-red-50 border border-red-100 rounded-lg p-4">
-                    <p className="text-sm text-gray-700">
-                      <span className="font-bold text-[#8a6a4f]">実態：</span>
-                      効果を実感するには1日5,000歩以上が目安。通勤で往復20分歩けば約3,000〜4,000歩。あと1,000〜2,000歩を意識的に増やすだけで目標に近づけます。
-                    </p>
-                  </div>
-                </div>
-              </div>
-            </div>
-
-            <div className="bg-white border border-gray-200 rounded-xl p-5 md:p-6 border-l-4 border-l-[#8a6a4f]">
-              <div className="flex items-start gap-3">
-                <span className="text-2xl font-bold text-[#8a6a4f] shrink-0">
-                  03
-                </span>
-                <div>
-                  <h3 className="text-base font-bold text-gray-900 mb-3">
-                    サイズが合っていない
-                  </h3>
-                  <p className="text-sm text-gray-600 leading-relaxed mb-3">
-                    スリムアップインソールはS（23.0〜24.5cm）・M（25.0〜26.5cm）の2サイズ選択式です（公式サイトにて2026年7月確認）。足の実寸に合わないサイズを選ぶと、拇趾球・小趾球・踵骨の3つの支点を支える位置が足裏に合わず、効果が大幅に低下します。
-                  </p>
-                  <div className="bg-red-50 border border-red-100 rounded-lg p-4">
-                    <p className="text-sm text-gray-700">
-                      <span className="font-bold text-[#8a6a4f]">実態：</span>
-                      購入前にかかとからつま先までの実寸を測り、対応範囲に合うサイズを選ぶことをおすすめします。靴の元の中敷きが取り外せる場合は、外してから入れるとフィット感が高まります。
-                    </p>
-                  </div>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      {/* 正しい期待値 */}
-      <section className="py-12 md:py-16 bg-gray-50">
-        <div className="max-w-4xl mx-auto px-4">
-          <h2 className="text-xl md:text-2xl font-bold text-gray-900 mb-6">
-            スリムアップインソールに期待できる効果・期待できない効果
-          </h2>
-
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
-            <div className="bg-white border border-emerald-200 rounded-xl p-5">
-              <h3 className="text-base font-bold text-emerald-700 mb-4">
-                期待できる効果
-              </h3>
-              <ul className="space-y-3">
-                {[
-                  "姿勢の改善（猫背・反り腰の軽減）",
-                  "歩行時の筋肉活動量の増加",
-                  "足の疲れやむくみの軽減",
-                  "骨盤ポジションの改善",
-                  "長期的な体型変化のサポート",
-                  "抗菌防臭による衛生面の向上",
-                  "立ち仕事時の足裏の負担軽減",
-                ].map((item) => (
-                  <li
-                    key={item}
-                    className="text-sm text-gray-600 flex items-start gap-2"
-                  >
-                    <span className="text-emerald-500 shrink-0 mt-0.5">
-                      &#10003;
-                    </span>
-                    {item}
-                  </li>
-                ))}
-              </ul>
-            </div>
-
-            <div className="bg-white border border-red-200 rounded-xl p-5">
-              <h3 className="text-base font-bold text-red-600 mb-4">
-                期待できない効果
-              </h3>
-              <ul className="space-y-3">
-                {[
-                  "1〜2週間での体重減少",
-                  "食事制限なしでの大幅なダイエット",
-                  "運動不足の完全な代替",
-                  "医療レベルの治療効果",
-                  "部分痩せ（お腹だけ、太ももだけ等）",
-                  "筋トレと同等の筋力アップ効果",
-                  "リバウンド防止の保証",
-                ].map((item) => (
-                  <li
-                    key={item}
-                    className="text-sm text-gray-600 flex items-start gap-2"
-                  >
-                    <span className="text-red-400 shrink-0 mt-0.5">
-                      &#10007;
-                    </span>
-                    {item}
-                  </li>
-                ))}
-              </ul>
-            </div>
-          </div>
-
-          <div className="mt-6 bg-white border border-gray-200 rounded-xl p-5">
-            <h3 className="text-base font-bold text-gray-900 mb-3">
-              結論
-            </h3>
-            <p className="text-sm text-gray-600 leading-relaxed">
-              スリムアップインソールは「魔法のダイエットアイテム」ではなく「歩きながら姿勢を整えるためのサポートツール」です。美容整体師監修の3つの構造を備えていますが、効果を発揮するには毎日の歩行と2〜3ヶ月の継続が不可欠です。
-            </p>
-          </div>
-        </div>
-      </section>
-
-      {/* 痩せた人と痩せなかった人の比較 */}
-      <section className="py-12 md:py-16">
-        <div className="max-w-4xl mx-auto px-4">
-          <h2 className="text-xl md:text-2xl font-bold text-gray-900 mb-6">
-            痩せた人と痩せなかった人の違いを比較
-          </h2>
-
-          <div className="bg-white border border-gray-200 rounded-xl overflow-hidden">
-            <div className="overflow-x-auto">
-              <table className="w-full text-sm">
-                <thead>
-                  <tr className="border-b border-gray-200 bg-gray-50">
-                    <th className="py-3 px-4 text-left text-gray-500 font-medium">
-                      比較項目
-                    </th>
-                    <th className="py-3 px-4 text-left text-emerald-600 font-medium">
-                      効果を実感した人
-                    </th>
-                    <th className="py-3 px-4 text-left text-red-500 font-medium">
-                      効果を感じなかった人
-                    </th>
-                  </tr>
-                </thead>
-                <tbody>
-                  {[
-                    {
-                      item: "使用期間",
-                      good: "3ヶ月以上",
-                      bad: "1ヶ月未満で中止",
-                    },
-                    {
-                      item: "1日の歩数",
-                      good: "5,000歩以上",
-                      bad: "3,000歩未満",
-                    },
-                    {
-                      item: "装着頻度",
-                      good: "毎日（週5日以上）",
-                      bad: "週2〜3日",
-                    },
-                    {
-                      item: "サイズ選び",
-                      good: "実寸に合うサイズ（S/M）を選択",
-                      bad: "実寸を測らずサイズが不適合",
-                    },
-                    {
-                      item: "期待値",
-                      good: "段階的な変化を期待",
-                      bad: "短期間での大幅減量を期待",
-                    },
-                    {
-                      item: "職業・生活",
-                      good: "立ち仕事・営業職・外出多い",
-                      bad: "デスクワーク中心・在宅",
-                    },
-                  ].map((row) => (
-                    <tr key={row.item} className="border-b border-gray-100">
-                      <td className="py-3 px-4 text-gray-900 font-medium">
-                        {row.item}
-                      </td>
-                      <td className="py-3 px-4 text-gray-700">{row.good}</td>
-                      <td className="py-3 px-4 text-gray-500">{row.bad}</td>
-                    </tr>
-                  ))}
-                </tbody>
-              </table>
-            </div>
-          </div>
-
-          <div className="mt-6 bg-emerald-50 border border-emerald-200 rounded-xl p-5">
-            <p className="text-sm text-gray-700 leading-relaxed">
-              <span className="font-bold text-emerald-700">ポイント：</span>
-              効果を実感した人の最大の共通点は「毎日使って歩いている」ことです。特に立ち仕事や営業職など、日常的に歩行量が多い方の満足度が高い傾向にあります。
-            </p>
-          </div>
-        </div>
-      </section>
-
-      {/* 効果的な使い方 */}
-      <section className="py-12 md:py-16 bg-gray-50">
-        <div className="max-w-4xl mx-auto px-4">
-          <h2 className="text-xl md:text-2xl font-bold text-gray-900 mb-6">
-            効果を最大化する5つの使い方
-          </h2>
-
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
-            {[
-              {
-                num: "01",
-                title: "実寸に合ったサイズを選ぶ",
-                desc: "S（23.0〜24.5cm）・M（25.0〜26.5cm）の2サイズ選択式です（公式サイトにて2026年7月確認）。購入前に足の実寸を測って対応範囲に合うサイズを選び、装着時はサポートポイントが土踏まずのアーチ部分の正しい位置にくるかご確認ください。",
-              },
-              {
-                num: "02",
-                title: "最初は短時間から慣らす",
-                desc: "初日から1日中使うと足裏が疲れる場合があります。最初の3〜5日は2〜3時間の使用から始め、足裏の筋肉を徐々に慣らしていってください。筋肉痛は正しく使われている証拠です。",
-              },
-              {
-                num: "03",
-                title: "通勤靴に入れて毎日使う",
-                desc: "効果を出すには毎日の継続が最重要。通勤用のスニーカーやウォーキングシューズに入れるのが最も確実です。パンプスやヒールには合わない場合があるのでご注意ください。",
-              },
-              {
-                num: "04",
-                title: "意識的に歩く量を増やす",
-                desc: "1駅手前で降りて歩く、エレベーターの代わりに階段を使う、昼休みに10分散歩するなど、小さな工夫で歩数は増やせます。目標は1日5,000歩以上。スマホの歩数計で管理してください。",
-              },
-              {
-                num: "05",
-                title: "3ヶ月は判断を保留する",
-                desc: "1ヶ月で「効果なし」と判断するのは早すぎます。1ヶ月目は姿勢の変化、2ヶ月目は歩行の楽さ、3ヶ月目に体型変化というのが一般的な流れ。最低3ヶ月は継続してから判断してください。",
-              },
-            ].map((item) => (
-              <div key={item.num} className="bg-white border border-gray-200 rounded-xl p-5">
-                <div className="flex items-start gap-3">
-                  <span className="text-2xl font-bold text-[#8a6a4f] shrink-0">
-                    {item.num}
-                  </span>
-                  <div>
-                    <h3 className="text-base font-bold text-gray-900 mb-2">
-                      {item.title}
-                    </h3>
-                    <p className="text-sm text-gray-600 leading-relaxed">
-                      {item.desc}
-                    </p>
-                  </div>
-                </div>
-              </div>
-            ))}
-          </div>
-        </div>
-      </section>
-
-      {/* 他製品との比較 */}
-      <section className="py-12 md:py-16">
-        <div className="max-w-4xl mx-auto px-4">
-          <h2 className="text-xl md:text-2xl font-bold text-gray-900 mb-6">
-            ダイエットインソール3製品を比較
-          </h2>
-          <div className="space-y-4 text-gray-700 text-sm md:text-base leading-relaxed mb-8">
-            <p>
-              「スリムアップインソールで痩せない」と感じた方向けに、他の選択肢も含めた比較を行います。
-            </p>
-          </div>
-
-          <div className="bg-white border border-gray-200 rounded-xl overflow-hidden">
-            <div className="overflow-x-auto">
-              <table className="w-full text-sm">
-                <thead>
-                  <tr className="border-b border-gray-200 bg-gray-50">
-                    <th className="py-3 px-4 text-left text-gray-500 font-medium">
-                      比較項目
-                    </th>
-                    <th className="py-3 px-4 text-left text-gray-500 font-medium">
-                      スリムアップインソール
-                    </th>
-                    <th className="py-3 px-4 text-left text-gray-500 font-medium">
-                      ピットソール
-                    </th>
-                    <th className="py-3 px-4 text-left text-gray-500 font-medium">
-                      ランウェイキュアソール
-                    </th>
-                  </tr>
-                </thead>
-                <tbody>
-                  {[
-                    {
-                      item: "監修・技術",
-                      slimup: "美容整体師・井上剛志氏",
-                      pitsole: "世界特許取得",
-                      runway: "3点アーチサポート",
-                    },
-                    {
-                      item: "サイズ",
-                      slimup: "S・Mの2サイズ（〜26.5cm）",
-                      pitsole: "XS〜Lの4サイズ",
-                      runway: "M・Lの2サイズ",
-                    },
-                    {
-                      item: "セット最安値",
-                      slimup: "公式通販にセット販売の記載なし（2026年11月2日確認）",
-                      pitsole: "4,026円/足（6足セット）",
-                      runway: "約5,987円/足",
-                    },
-                    {
-                      item: "男女対応",
-                      slimup: "公式表記なし（最大26.5cm）",
-                      pitsole: "男女兼用",
-                      runway: "女性向け",
-                    },
-                    {
-                      item: "おすすめな人",
-                      slimup: "整体アプローチ重視",
-                      pitsole: "エビデンス重視",
-                      runway: "姿勢サポート重視",
-                    },
-                  ].map((row) => (
-                    <tr key={row.item} className="border-b border-gray-100">
-                      <td className="py-3 px-4 text-gray-900 font-medium">
-                        {row.item}
-                      </td>
-                      <td className="py-3 px-4 text-gray-700">{row.slimup}</td>
-                      <td className="py-3 px-4 text-gray-700">{row.pitsole}</td>
-                      <td className="py-3 px-4 text-gray-500">{row.runway}</td>
-                    </tr>
-                  ))}
-                </tbody>
-              </table>
-            </div>
-          </div>
-
-          <div className="space-y-4 text-gray-700 text-sm md:text-base leading-relaxed mt-6">
-            <p>
-              スリムアップインソールの最大の強みは、美容整体師監修の3つの構造です。エビデンスではピットソールに劣りますが、S（23.0〜24.5cm）・M（25.0〜26.5cm）の2サイズ選択式で最大26.5cmまで対応しています（公式サイトにて2026年7月確認）。
+              痩せた人と痩せなかった人の件数を集計した公開データは、当サイトでは見つけられていません。そのため「痩せた人の共通点」や割合は書いていません。
             </p>
             <p>
-              どの製品を選んでも「毎日使って歩く」ことが最も重要です。3商品の詳細比較はランキングページをご参照ください。
+              7件では1件の評価で平均点が大きく動きます。点数だけで良し悪しを決めないでください。
             </p>
           </div>
+          <p className="text-xs text-gray-500 mt-4">
+            出典: <a href="https://review.rakuten.co.jp/item/1/304721_10001278/1.1/" target="_blank" rel="nofollow noopener" className="underline">楽天市場 イッティ公式 スリムアップインソール単品のレビュー</a>（2026年12月23日参照）
+          </p>
         </div>
       </section>
 
-      {/* 口コミ検証 */}
-      <section className="py-12 md:py-16 bg-gray-50">
+      <section id="tsukaikata" className="py-12 md:py-16 bg-gray-50">
         <div className="max-w-4xl mx-auto px-4">
           <h2 className="text-xl md:text-2xl font-bold text-gray-900 mb-6">
-            実際の口コミを客観的に検証
+            公式が案内している正しい使い方
           </h2>
-
-          <div className="space-y-4 text-gray-700 text-sm md:text-base leading-relaxed mb-6">
+          <div className="space-y-4 text-gray-700 text-sm md:text-base leading-relaxed">
             <p>
-              当サイトは、出典を示せない口コミの本文を掲載していません。職業や使用期間を付けた体験談も作成していません。ここに載せるのは、出典を示せるレビューの実数だけです。
+              合わないと感じている場合は、次の点が公式の案内どおりになっているかを確かめてください。
             </p>
           </div>
-
-          <div className="bg-white rounded-xl p-5 border border-[#e8ded6]">
-            <p className="text-sm font-bold text-gray-900 mb-2">楽天公式店の商品レビュー（実数）</p>
-            <p className="text-sm text-gray-700 leading-relaxed">
-              総合 <strong>3.6</strong> / 5.0（<strong>5件</strong>）。内訳は ★5：2件／★4：1件／★3：1件／★1：1件です。
-              <span className="block text-xs text-gray-500 mt-1">出典：イッティ公式 楽天市場店（単品の商品レビュー・2026年10月14日参照）</span>
-            </p>
-            <p className="text-sm text-gray-700 leading-relaxed mt-3">
-              <strong>件数が5件と少ないため、傾向を断定できる段階ではありません。</strong>レビューの本文は投稿者に著作権があるため転載していません。内容は出典リンク先でご確認ください。
+          <div className="overflow-x-auto my-6">
+            <table className="w-full text-sm border border-gray-200 bg-white">
+              <thead>
+                <tr className="bg-[#faf7f3]"><th className="p-3 text-left border border-gray-200">確認する点</th><th className="p-3 text-left border border-gray-200">公式の案内</th></tr>
+              </thead>
+              <tbody>
+                <tr><td className="p-3 border border-gray-200">サイズ</td><td className="p-3 border border-gray-200">Sサイズ 23〜24.5cm／Mサイズ 25〜26.5cm</td></tr>
+                <tr><td className="p-3 border border-gray-200">靴に入らないとき</td><td className="p-3 border border-gray-200">つま先やサイドのカット部分を少しずつ調整し、靴の形に合わせる</td></tr>
+                <tr><td className="p-3 border border-gray-200">使う時間</td><td className="p-3 border border-gray-200">就寝時以外は1日中使っても問題ない。違和感があるときは着用時間を短くする</td></tr>
+                <tr><td className="p-3 border border-gray-200">素足での使用</td><td className="p-3 border border-gray-200">素足でも使えるが、靴下やストッキングの着用をすすめている</td></tr>
+                <tr><td className="p-3 border border-gray-200">お手入れ</td><td className="p-3 border border-gray-200">乾いた布で汚れを拭き取る。汚れがひどい場合は中性洗剤等で洗い、陰干しする（頻繁な水洗いは推奨していない）</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <div className="space-y-4 text-gray-700 text-sm md:text-base leading-relaxed">
+            <p>
+              1日に何歩歩けばよいか、何ヶ月で体重が減るかについて、公式サイトに目安の記載は見当たりません。
             </p>
           </div>
-
-          <div className="mt-6 bg-amber-50 border border-amber-200 rounded-xl p-5">
-            <p className="text-sm text-gray-700 leading-relaxed">
-              <span className="font-bold text-[#c9a76c]">効果が出ないときに確認したいこと：</span>
-              インソールは歩くことで働く仕組みなので、<strong>使用期間が短い場合や、1日の歩行量が少ない場合は変化が分かりにくくなります</strong>。サイズは公式サイトでS（23.0〜24.5cm）・M（25.0〜26.5cm）の2種類から実寸で選び、カットはつま先・サイドの微調整に使います（公式案内）。なお、使用期間や歩行量ごとの結果を示した公表データは確認できていません。
-            </p>
-          </div>
+          <p className="text-xs text-gray-500 mt-4">
+            出典: <a href="https://ichiban-boshi.com/shop/products/B_sui_s" target="_blank" rel="nofollow noopener" className="underline">公式通販 一番星 スリムアップインソール商品ページ</a>（2026年12月23日参照）
+          </p>
         </div>
       </section>
 
-      {/* 関連ページ */}
-      <section className="py-8">
-        <div className="max-w-3xl mx-auto px-4">
-          <h2 className="text-lg font-bold text-gray-900 mb-4">関連ページ</h2>
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-3">
-            <Link href="/slim-up-insole/" className="block p-3 border border-[#e8ded6] rounded-xl hover:bg-[#faf7f3] transition-colors">
-              <p className="text-sm font-semibold text-gray-900">スリムアップインソールの口コミ・効果を検証</p>
-              <p className="text-xs text-gray-500 mt-1">3つの構造の仕組みから最安値情報まで詳しく解説</p>
-            </Link>
-            <Link href="/articles/slimup-coupon/" className="block p-3 border border-[#e8ded6] rounded-xl hover:bg-[#faf7f3] transition-colors">
-              <p className="text-sm font-semibold text-gray-900">スリムアップインソールの最安値・キャンペーン情報</p>
-              <p className="text-xs text-gray-500 mt-1">2026年最新のお得な購入方法を解説</p>
-            </Link>
-            <Link href="/articles/slimup-guide/" className="block p-3 border border-[#e8ded6] rounded-xl hover:bg-[#faf7f3] transition-colors">
-              <p className="text-sm font-semibold text-gray-900">スリムアップインソールのサイズ選び・使い方ガイド</p>
-              <p className="text-xs text-gray-500 mt-1">S/M 2サイズの選び方と効果的な使い方を解説</p>
-            </Link>
-            <Link href="/ranking/" className="block p-3 border border-[#e8ded6] rounded-xl hover:bg-[#faf7f3] transition-colors">
-              <p className="text-sm font-semibold text-gray-900">ダイエットインソールおすすめ3選を比較</p>
-              <p className="text-xs text-gray-500 mt-1">ピットソール・ランウェイキュアソール・スリムアップインソールを比較</p>
+      <section id="mae" className="py-12 md:py-16">
+        <div className="max-w-4xl mx-auto px-4">
+          <h2 className="text-xl md:text-2xl font-bold text-gray-900 mb-6">
+            買う前に確認したいこと
+          </h2>
+          <div className="space-y-4 text-gray-700 text-sm md:text-base leading-relaxed">
+            <p>
+              体重を減らすことが一番の目的なら、食事と運動の見直しを先に考えるほうが確実です。スリムアップインソールは、ふだんの靴に入れて歩く中敷きとして使いたい人に向いています。
+            </p>
+            <p>
+              公式通販で交換できるのは、未開封で、到着後8日以内に連絡した場合です。開封する前に、足の長さとサイズ表を見比べてください。
+            </p>
+            <p>
+              ほかの商品と比べたい場合は<Link href="/ranking/" className="text-[#8a6a4f] underline">ダイエットインソール3商品の比較</Link>、体重が減る仕組みの考え方は<Link href="/articles/diet-mechanism/" className="text-[#8a6a4f] underline">ダイエットインソールで痩せるのは本当か</Link>で整理しています。
+            </p>
+          </div>
+          <div className="mt-8 text-center">
+            <Link
+              href="/slim-up-insole/"
+              className="inline-block bg-[#8a6a4f] hover:bg-[#6f543c] text-white font-medium px-8 py-3 rounded-lg transition-colors text-sm md:text-base"
+            >
+              スリムアップインソールの口コミ・価格を詳しく見る
             </Link>
           </div>
+          <p className="text-xs text-gray-500 mt-4">
+            出典: <a href="https://ichiban-boshi.com/shop/products/B_sui_s" target="_blank" rel="nofollow noopener" className="underline">公式通販 一番星 スリムアップインソール商品ページ</a>（2026年12月23日参照）
+          </p>
         </div>
       </section>
 
       {/* FAQ */}
-      <section className="py-12 md:py-16">
+      <section className="py-12 md:py-16 bg-gray-50">
         <div className="max-w-4xl mx-auto px-4">
           <h2 className="text-xl md:text-2xl font-bold text-gray-900 mb-6">
             よくある質問（FAQ）
           </h2>
           <div className="space-y-4">
             {faqs.map((faq) => (
-              <details key={faq.question} className="bg-white border border-gray-200 rounded-lg group">
-                <summary className="cursor-pointer text-base font-bold text-gray-900 list-none flex items-center justify-between gap-2 px-5 py-4">
+              <details key={faq.question} className="card group">
+                <summary className="cursor-pointer text-base font-bold text-gray-900 list-none flex items-center justify-between gap-2">
                   <span className="flex items-start gap-2">
                     <span className="text-[#8a6a4f] shrink-0">Q.</span>
                     {faq.question}
@@ -683,7 +293,7 @@ export default function SlimupNotWorkingPage() {
                     &#9662;
                   </span>
                 </summary>
-                <p className="px-5 pb-4 text-sm text-gray-600 leading-relaxed pl-10">
+                <p className="mt-3 text-sm text-gray-600 leading-relaxed pl-6">
                   <span className="text-[#8a6a4f] font-bold">A.</span>{" "}
                   {faq.answer}
                 </p>
@@ -693,30 +303,22 @@ export default function SlimupNotWorkingPage() {
         </div>
       </section>
 
-      {/* まとめ */}
-      <section className="py-12 md:py-16 bg-gray-50">
-        <div className="max-w-4xl mx-auto px-4">
-          <h2 className="text-xl md:text-2xl font-bold text-gray-900 mb-6">
-            まとめ：スリムアップインソールは「歩けば効果あり」
-          </h2>
-          <div className="space-y-4 text-gray-700 text-sm md:text-base leading-relaxed">
-            <p>
-              「スリムアップインソール 痩せない」という口コミの多くは、使用期間の不足、歩行量の不足、サイズ選びの不適切さに起因しています。スリムアップインソール自体は美容整体師監修の3つの構造を備えた、理にかなったインソールです。
-            </p>
-            <p>
-              効果を出すためのポイントは3つ。毎日装着して1日5,000歩以上歩くこと、最低3ヶ月は継続すること、足の実寸に合ったサイズ（S：23.0〜24.5cm／M：25.0〜26.5cm）を選ぶこと。この3つを実践すれば、姿勢改善から始まり、段階的に体型の変化を実感できる可能性があります。
-            </p>
-            <p>
-              S/Mの2サイズから実寸で選べるシンプルなサイズ体系（公式サイトにて2026年7月確認）は、スリムアップインソールの特徴です。サイズを合わせ、毎日歩く靴で続けてください。
-            </p>
-          </div>
-
-          <div className="mt-8 text-center">
-            <Link
-              href="/slim-up-insole/"
-              className="inline-block bg-[#8a6a4f] hover:bg-[#6f543c] text-white font-medium px-8 py-3 rounded-lg transition-colors text-sm md:text-base"
-            >
-              スリムアップインソールの詳細レビューを見る
+      {/* 関連記事 */}
+      <section className="py-12 md:py-16">
+        <div className="max-w-3xl mx-auto px-4">
+          <h2 className="text-xl font-bold text-gray-900 mb-6">関連記事</h2>
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
+            <Link href="/articles/slimup-guide/" className="block p-4 border border-[#e8ded6] rounded-xl hover:bg-[#faf7f3] transition-colors">
+              <p className="text-sm font-semibold text-gray-900">スリムアップインソールの使い方ガイド</p>
+            </Link>
+            <Link href="/slim-up-insole/price/" className="block p-4 border border-[#e8ded6] rounded-xl hover:bg-[#faf7f3] transition-colors">
+              <p className="text-sm font-semibold text-gray-900">スリムアップインソールの価格・販売店</p>
+            </Link>
+            <Link href="/articles/diet-mechanism/" className="block p-4 border border-[#e8ded6] rounded-xl hover:bg-[#faf7f3] transition-colors">
+              <p className="text-sm font-semibold text-gray-900">ダイエットインソールで痩せるのは本当か</p>
+            </Link>
+            <Link href="/ranking/" className="block p-4 border border-[#e8ded6] rounded-xl hover:bg-[#faf7f3] transition-colors">
+              <p className="text-sm font-semibold text-gray-900">ダイエットインソール3商品の比較</p>
             </Link>
           </div>
         </div>

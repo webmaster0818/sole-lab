@@ -32,7 +32,7 @@ const structuredData = {
     url: "https://sole-laboratory.com",
   },
   datePublished: "2026-05-17",
-  dateModified: "2026-11-28",
+  dateModified: "2026-12-23",
 };
 
 const faqStructuredData = {
@@ -172,7 +172,7 @@ export default function PumpsInsolePage() {
 
           <h3 className="text-base md:text-lg font-bold text-gray-900 mb-3">ヒールの傾斜による前方荷重</h3>
           <p className="text-sm md:text-base text-gray-700 leading-relaxed mb-4">
-            パンプスのヒールが高いほど、体重が前方（つま先側）に偏ります。5cmのヒールでは体重の約70%以上がつま先に集中すると言われており、これが足指の痛み、タコ、魚の目の原因になります。本来かかとで受けるべき荷重がつま先に集中するため、足裏全体の疲労も蓄積しやすくなります。
+            パンプスのヒールが高いほど、体重が前方（つま先側）に偏ります。つま先側への負担が増えると、足指の痛みやタコ、魚の目につながることがあります。本来かかとで受けるべき荷重がつま先に集中するため、足裏全体の疲労も蓄積しやすくなります。
           </p>
 
           <h3 className="text-base md:text-lg font-bold text-gray-900 mb-3">前滑りによる足指の圧迫</h3>

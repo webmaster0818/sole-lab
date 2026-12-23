@@ -36,7 +36,7 @@ const structuredData = {
     url: "https://sole-laboratory.com",
   },
   datePublished: "2026-04-16",
-  dateModified: "2026-11-08",
+  dateModified: "2026-12-23",
 };
 
 const faqs = [
@@ -435,30 +435,8 @@ export default function SlimupGuidePage() {
               </h3>
               <div className="space-y-3 text-sm text-gray-600 leading-relaxed">
                 <p>
-                  スリムアップインソールの効果は「歩く」ことで発揮されます。最低でも1日5,000歩、できれば8,000歩以上を目指してください。
+                  公式は「履いて歩き続けることで下半身痩せを目指せる」と説明しています。1日に何歩歩けばよいかの目安は、公式の商品ページに記載がありません（2026年12月23日確認）。無理なく続けられる範囲で、ふだんより歩く時間を増やしてください。
                 </p>
-                <div className="bg-gray-100 rounded-lg p-4">
-                  <h4 className="text-sm font-bold text-gray-900 mb-2">
-                    歩数の目安と消費カロリー
-                  </h4>
-                  <ul className="space-y-1 text-sm text-gray-600">
-                    <li>
-                      ・3,000歩（約20分）：約100kcal ← 最低ライン
-                    </li>
-                    <li>
-                      ・5,000歩（約35分）：約165kcal ← 効果実感の目安
-                    </li>
-                    <li>
-                      ・8,000歩（約55分）：約260kcal ← 理想的
-                    </li>
-                    <li>
-                      ・10,000歩（約70分）：約330kcal ← 最大効果
-                    </li>
-                  </ul>
-                  <p className="text-xs text-gray-500 mt-2">
-                    ※ 体重60kgの場合の概算値。インソール使用時はさらに10〜15%の上乗せが期待できます。
-                  </p>
-                </div>
               </div>
             </div>
           </div>
