@@ -5,14 +5,14 @@ import Breadcrumb from "../../components/Breadcrumb";
 
 export const metadata: Metadata = {
   title:
-    "ピットソールは男性にも効果ある？メンズ向けガイド",
+    "ピットソールは男性でも使える？サイズと革靴への入れ方",
   description:
-    "ピットソールは男性でも使える？メンズ向けのサイズ選び・ビジネスシューズへの装着方法・男性の口コミ・効果実感までの期間を解説。立ち仕事・営業職・通勤で使いたい男性必見のガイド。",
+    "ピットソールは男性でも使えるかを公式の記載で確認。対応する靴のサイズ（最大27.5cm）、革靴への入れ方、入れられない靴、公式に書かれていないことをまとめました。",
   openGraph: { images: ["/og-default.png"],
     title:
-      "ピットソールは男性にも効果ある？メンズ向けガイド｜ソールラボ",
+      "ピットソールは男性でも使える？サイズと革靴への入れ方｜ソールラボ",
     description:
-      "ピットソールは男性でも使える？メンズ向けのサイズ選び・ビジネスシューズへの装着方法・効果を解説。",
+      "ピットソールの男性向けサイズ選びと革靴への入れ方を、公式の記載をもとにまとめました。",
     url: "https://sole-laboratory.com/articles/pitsole-mens/",
     type: "article",
   },
@@ -25,9 +25,9 @@ const structuredData = {
   "@context": "https://schema.org",
   "@type": "Article", image: "https://sole-laboratory.com/og-image.png",
   headline:
-    "ピットソールは男性にも効果ある？メンズ向けガイド",
+    "ピットソールは男性でも使える？サイズと革靴への入れ方",
   description:
-    "ピットソールは男性でも使える？メンズ向けのサイズ選び・ビジネスシューズへの装着・効果を解説。",
+    "ピットソールの男性向けサイズ選びと革靴への入れ方を、公式の記載をもとにまとめました。",
   author: { "@type": "Organization", name: "ソールラボ 編集部", url: "https://sole-laboratory.com/about/" },
   publisher: {
     "@type": "Organization",
@@ -35,34 +35,34 @@ const structuredData = {
     url: "https://sole-laboratory.com",
   },
   datePublished: "2026-04-16",
-  dateModified: "2026-10-30",
+  dateModified: "2026-12-24",
 };
 
 const faqs = [
   {
     question: "ピットソールは男性用・女性用がありますか？",
     answer:
-      "ピットソールに男性用・女性用の区別はありません。XS（21〜22.5cm）・S（23〜24.5cm）・M（25〜26cm）・L（26.5〜27.5cm）の4サイズ展開で、男女問わず足のサイズに合わせて選べます。男性の場合はMサイズまたはLサイズが該当する方が多く見られます。",
+      "公式の商品ページに、男性用・女性用の区別は書かれていません。XS（21〜22.5cm）・S（23〜24.5cm）・M（25〜26cm）・L（26.5〜27.5cm）の4サイズで、ふだん履いている靴のサイズを基準に選ぶよう案内されています（2026年12月24日確認）。",
   },
   {
     question: "ピットソールはビジネスシューズに入りますか？",
     answer:
-      "はい、多くのビジネスシューズに装着可能です。ただし、先の細い革靴やタイトなデザインの靴は中のスペースが限られるため、元の中敷きを取り外してからピットソールを入れてください。つま先部分をカットして調整することで、より快適にフィットさせることができます。",
+      "公式は、中敷きを取り外せるスニーカー・パンプス・革靴を推奨しています。ヒールの高い靴やサンダルには適していません（2026年12月24日確認）。元の中敷きを取り出して入れ替え、長さはつま先側のカットラインで調整します。",
   },
   {
-    question: "男性がピットソールを使って効果を実感するまでの期間は？",
+    question: "男性はどのくらいの期間で変化を感じますか？",
     answer:
-      "個人差がありますが、姿勢の改善は1〜2週間で実感する方が多く見られます。体重や体型の変化は2〜3ヶ月の継続使用が目安です。男性は女性に比べて筋肉量が多いため、歩行時の筋活動量増加効果をより早く実感しやすい傾向があります。",
+      "公式の商品ページには、変化を感じるまでの期間も、男女による違いも書かれていません（2026年12月24日確認）。ピットソールは医療機器ではなく、当サイトでは「何週間で変わる」といった目安を示せる根拠を確認できていません。",
   },
   {
     question: "足のサイズが27.5cmを超える場合はどうすればいいですか？",
     answer:
-      "公式サイトの対応足長は最大27.5cm（Lサイズ）までです（公式サイトにて2026年11月16日確認）。27.5cmを超える方は、一般的なアーチサポートインソールの大きいサイズを検討されることをおすすめします。",
+      "公式のサイズ表は、Lサイズの26.5〜27.5cmが最大です（2026年12月24日確認）。ふだん27.5cmを超える靴を履いている方に合うサイズはありません。大きいサイズを用意している別のインソールを探してください。",
   },
   {
     question: "ピットソールを営業の外回りで使っても大丈夫ですか？",
     answer:
-      "むしろ営業職の方にこそおすすめです。営業で1日中歩き回る方はピットソールの効果を最大限に引き出せます。足裏アーチのサポートにより疲労が軽減されるため、夕方の足のだるさや腰の痛みの改善も期待できます。汗をかきやすい方は、抗菌消臭スプレーとの併用をおすすめします。",
+      "中敷きを取り外せる革靴やスニーカーなら使えます。疲れや腰の痛みが軽くなるという説明は、公式の商品ページにはありません。足に痛みや疾患がある場合は、専門機関に相談してから使うよう案内されています（2026年12月24日確認）。",
   },
 ];
 
@@ -137,12 +137,12 @@ export default function PitsoleMensPage() {
           </p>
           <h1 className="text-2xl md:text-4xl font-bold text-gray-900 leading-tight mb-4">
             ピットソールは
-            <span className="text-[#8a6a4f]">男性</span>にも効果ある？
+            <span className="text-[#8a6a4f]">男性</span>でも使える？
             <br />
-            メンズ向けガイド
+            サイズと革靴への入れ方
           </h1>
           <p className="text-gray-600 text-sm md:text-base leading-relaxed mb-6">
-            ピットソールは女性向けのイメージが強いですが、実は男性にも十分対応しています。この記事では、男性ならではのサイズ選び、ビジネスシューズへの装着方法、男性ユーザーの口コミを解説します。
+            ピットソールは、靴のサイズが27.5cmまでなら男性も使えます。この記事では、男性のサイズ選び、革靴への入れ方、確認できる口コミの範囲を、公式の記載をもとにまとめます。
           </p>
           <div className="flex flex-wrap gap-2 text-xs">
             <span className="bg-[#f3ece4] text-[#6f543c] px-3 py-1 rounded-full font-medium">
@@ -152,7 +152,7 @@ export default function PitsoleMensPage() {
               メンズ
             </span>
             <span className="bg-gray-100 text-gray-600 px-3 py-1 rounded-full">
-              2026年7月更新
+              2026年12月更新
             </span>
           </div>
         </div>
@@ -170,28 +170,14 @@ export default function PitsoleMensPage() {
           </h2>
           <div className="space-y-4 text-gray-700 text-sm md:text-base leading-relaxed">
             <p>
-              <strong>ピットソールは男性でも問題なく使用できます</strong>。ピットソールには男性用・女性用の区別はなく、XS〜Lの4サイズ展開で最大27.5cmまで対応しています（公式サイトにて2026年7月確認）。
+              <strong>ピットソールは男性でも問題なく使用できます</strong>。ピットソールには男性用・女性用の区別はなく、XS〜Lの4サイズで、靴のサイズ27.5cmまで対応しています（公式サイトにて2026年12月24日確認）。
             </p>
             <p>
-              SNSやネット上ではピットソールの広告が女性向けに展開されているため「女性専用の商品なのでは？」と思われがちですが、足裏のアーチサポートによる姿勢改善・筋肉活性化の仕組みは男女共通です。むしろ、男性は筋肉量が多いぶん、歩行時の筋活動量増加効果がより顕著に表れる可能性があります。
+              公式は、中敷きを取り外せるスニーカー・パンプス・革靴での使用を推奨しています。男性のほうが変化が出やすい、といった男女差の説明は公式にはありません。
             </p>
             <p>
-              なお、公式サイトの対応足長は最大27.5cmまでで、それを超えるサイズには対応していない点に注意が必要です。日本人男性の平均足サイズは約26cm前後であるため、多くの男性はM（25〜26cm）またはL（26.5〜27.5cm）で対応可能です。
+              サイズ表の数字は「対応する靴のサイズ」です。ふだん25〜26cmの靴ならM、26.5〜27.5cmの靴ならLを選びます。27.5cmを超える靴に合うサイズはありません。
             </p>
-          </div>
-
-          <div className="card mt-8">
-            <h3 className="text-base font-bold text-gray-900 mb-4">
-              競合サイトとの情報の違い
-            </h3>
-            <div className="space-y-3 text-sm text-gray-600 leading-relaxed">
-              <p>
-                ピットソールに関する多くの記事は女性向けに書かれており、男性の使用について詳しく解説しているサイトはほとんどありません。「ピットソール 男性」で検索しても、女性向けレビューの中に「男性も使えます」と一言添えてあるだけのケースが大半です。
-              </p>
-              <p>
-                この記事では、男性特有のニーズ（ビジネスシューズへの装着、大きめサイズの選び方、男性の体格での効果実感期間など）に焦点を当て、男性がピットソールを購入・使用する際に必要な情報を網羅します。
-              </p>
-            </div>
           </div>
         </div>
       </section>
@@ -204,7 +190,7 @@ export default function PitsoleMensPage() {
           </h2>
           <div className="space-y-4 text-gray-700 text-sm md:text-base leading-relaxed mb-8">
             <p>
-              ピットソールのサイズ選びは効果を左右する重要なポイントです。男性は足の幅が広い傾向があるため、女性とは異なるポイントに注意が必要です。
+              公式は、ふだん履いている靴のサイズを基準に選ぶよう案内しています。サイズ表は長さだけで、幅の目安は書かれていません。
             </p>
           </div>
 
@@ -234,14 +220,14 @@ export default function PitsoleMensPage() {
                   <tr className="border-b border-gray-100">
                     <td className="py-3 text-gray-900">XS</td>
                     <td className="py-3 text-gray-900">21〜22.5cm</td>
-                    <td className="py-3 text-gray-500">男性には小さい</td>
+                    <td className="py-3 text-gray-500">ふだん21〜22.5cmの靴の方</td>
                     <td className="py-3 text-gray-400">-</td>
                   </tr>
                   <tr className="border-b border-gray-100">
                     <td className="py-3 text-gray-900">S</td>
                     <td className="py-3 text-gray-900">23〜24.5cm</td>
                     <td className="py-3 text-gray-500">
-                      小さめの足の男性向け
+                      ふだん23〜24.5cmの靴の方
                     </td>
                     <td className="py-3 text-gray-900">△</td>
                   </tr>
@@ -251,7 +237,7 @@ export default function PitsoleMensPage() {
                       25〜26cm
                     </td>
                     <td className="py-3 text-[#8a6a4f] font-medium">
-                      多くの男性に最適
+                      ふだん25〜26cmの靴の方
                     </td>
                     <td className="py-3 text-[#8a6a4f] font-bold">◎</td>
                   </tr>
@@ -261,7 +247,7 @@ export default function PitsoleMensPage() {
                       26.5〜27.5cm
                     </td>
                     <td className="py-3 text-[#8a6a4f] font-medium">
-                      足が大きめの男性向け
+                      ふだん26.5〜27.5cmの靴の方
                     </td>
                     <td className="py-3 text-[#8a6a4f] font-bold">◎</td>
                   </tr>
@@ -286,19 +272,19 @@ export default function PitsoleMensPage() {
                   <span className="text-[#8a6a4f] shrink-0 mt-0.5">
                     &#10003;
                   </span>
-                  靴のサイズと同じか、0.5cm大きめのピットソールを選ぶ
+                  ふだん履いている靴のサイズを基準に選び、境目のときは大きいほうを選ぶ
                 </li>
                 <li className="flex items-start gap-2">
                   <span className="text-[#8a6a4f] shrink-0 mt-0.5">
                     &#10003;
                   </span>
-                  幅広タイプのスニーカーなら相性抜群
+                  つま先側のカットラインに沿って長さを調整する
                 </li>
                 <li className="flex items-start gap-2">
                   <span className="text-[#8a6a4f] shrink-0 mt-0.5">
                     &#10003;
                   </span>
-                  ランニングシューズとの併用も可能
+                  裏面のL／Rの刻印で左右を確認する
                 </li>
               </ul>
             </div>
@@ -341,7 +327,7 @@ export default function PitsoleMensPage() {
               男性のサイズ選びのコツ
             </h3>
             <p className="text-sm text-gray-600 leading-relaxed">
-              男性は足の幅が広い方が多いため、長さだけでなく幅のフィット感もご確認ください。ピットソールはつま先部分をカットできるので、長さは調整可能ですが、幅は調整できません。足幅が4E以上の方は、幅広の靴と組み合わせることで快適に使用できます。また、迷った場合は大きめのサイズを選んでカットで調整するのが安全です。
+              長さは、つま先側のカットラインで調整できます。幅については公式の案内がないため、入れたあとに靴の中で足が窮屈にならないかを確かめてください。サイズの境目にあたる方は、大きいほうを選んで先端をカットする方法が案内されています。
             </p>
           </div>
         </div>
@@ -380,7 +366,7 @@ export default function PitsoleMensPage() {
                 <li className="flex items-start gap-2">
                   <span className="text-[#8a6a4f] mt-0.5 shrink-0">&#10003;</span>
                   <span>
-                    男性向けの参考になる確認済みの事実として、L（26.5〜27.5cm）の男性対応サイズが公式に用意されており、ビジネスシューズでの使用も公式に案内されています（公式サイト・2026年7月確認）。
+                    男性向けの参考になる確認済みの事実として、L（26.5〜27.5cm）の男性対応サイズが公式に用意されており、革靴での使用も公式が推奨しています（中敷きを取り外せるもの。公式サイト・2026年12月24日確認）。
                   </span>
                 </li>
               </ul>
@@ -392,7 +378,7 @@ export default function PitsoleMensPage() {
             <div className="card border-l-4 border-l-[#8a6a4f]">
               <p className="text-sm text-gray-700 leading-relaxed">
                 <span className="font-bold text-gray-900">編集部の整理：</span>
-                男性に限定した口コミが少ない現状では、「歩行量が多い使い方ほど設計の狙いに合う」という製品特性（歩行時の筋肉活動をサポートする設計）と、サイズ・靴との適合性を判断材料にするのが現実的です。営業・立ち仕事など歩行量の多い方は効果を検証しやすく、デスクワーク中心の方は歩行機会を意識的に増やす前提でご検討ください。
+                男性に限定した口コミが少ないため、サイズが合うか、手持ちの靴に入るかを判断材料にするのが現実的です。
               </p>
             </div>
           </div>
@@ -458,126 +444,27 @@ export default function PitsoleMensPage() {
         </div>
       </section>
 
-      {/* 男性の効果実感期間 */}
+      {/* 公式で確認できること・できないこと */}
       <section className="py-12 md:py-16">
         <div className="max-w-4xl mx-auto px-4">
           <h2 className="text-xl md:text-2xl font-bold text-gray-900 mb-6">
-            男性の効果実感タイムライン
+            効果について公式で確認できること・できないこと
           </h2>
-          <div className="space-y-4 text-gray-700 text-sm md:text-base leading-relaxed mb-8">
+          <div className="space-y-4 text-gray-700 leading-relaxed">
             <p>
-              男性は女性と比べて筋肉量が多いため、歩行時の筋活動量増加効果がより顕著に表れやすいと考えられます。ただし、体脂肪率が低い方は体重の変化幅が小さくなる傾向があります。
+              公式の商品ページは、ピットソールを「医療機器ではありません」と説明しています。足に痛みや疾患がある場合は、専門機関に相談してから使うよう案内しています。
             </p>
-          </div>
-
-          <div className="space-y-4">
-            {[
-              {
-                period: "1〜2週間",
-                title: "初期適応期間",
-                changes: [
-                  "足裏にアーチサポートの刺激を感じる",
-                  "ふくらはぎや太ももに軽い筋肉痛が出ることも",
-                  "歩き方が変わった感覚（重心の位置が変わる）",
-                  "足の疲れ方が変化する（最初は増えるが徐々に軽減）",
-                ],
-                color: "border-l-gray-400",
-              },
-              {
-                period: "1ヶ月目",
-                title: "姿勢改善期間",
-                changes: [
-                  "歩行フォームが安定してくる",
-                  "猫背や反り腰が改善してくる",
-                  "立ち姿勢が楽になる",
-                  "足の疲れが明らかに軽減される",
-                  "靴の減り方が均等になってくる",
-                ],
-                color: "border-l-[#8a6a4f]",
-              },
-              {
-                period: "2〜3ヶ月目",
-                title: "体型変化期間",
-                changes: [
-                  "ズボンのウエストにゆとりが出始める",
-                  "体重の変化（個人差あり）",
-                  "下半身の引き締まりを実感",
-                  "基礎代謝の向上による疲れにくさ",
-                  "周囲から「姿勢が良くなった」と言われることも",
-                ],
-                color: "border-l-[#8a6a4f]",
-              },
-              {
-                period: "半年以上",
-                title: "定着期間",
-                changes: [
-                  "正しい姿勢・歩き方が習慣化される",
-                  "体型の変化が写真で明確に分かる",
-                  "腰痛や膝の痛みの軽減を実感する方も",
-                ],
-                color: "border-l-emerald-600",
-              },
-            ].map((item) => (
-              <div
-                key={item.period}
-                className={`card border-l-4 ${item.color}`}
-              >
-                <div className="flex items-start gap-3">
-                  <span className="bg-gray-100 text-gray-700 text-xs font-bold px-3 py-1 rounded-full shrink-0">
-                    {item.period}
-                  </span>
-                  <div>
-                    <h3 className="text-base font-bold text-gray-900 mb-3">
-                      {item.title}
-                    </h3>
-                    <ul className="space-y-1">
-                      {item.changes.map((change) => (
-                        <li
-                          key={change}
-                          className="text-sm text-gray-600 flex items-start gap-2"
-                        >
-                          <span className="text-[#8a6a4f] shrink-0 mt-0.5">
-                            &#10003;
-                          </span>
-                          {change}
-                        </li>
-                      ))}
-                    </ul>
-                  </div>
-                </div>
-              </div>
-            ))}
-          </div>
-        </div>
-      </section>
-
-      {/* 男性ならではのメリット */}
-      <section className="py-12 md:py-16 bg-gray-50">
-        <div className="max-w-4xl mx-auto px-4">
-          <h2 className="text-xl md:text-2xl font-bold text-gray-900 mb-6">
-            男性がピットソールを使うメリット
-          </h2>
-
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
-            {[
-              {
-                title: "ジム不要の「ながらダイエット」",
-                desc: "通勤や営業の移動時間がそのままダイエットタイムに変わります。ジムに通う時間や費用がかからず、日常の歩行を効率化するだけなので、忙しいビジネスマンにとって最も手軽なダイエット方法です。月額ジム代（8,000〜15,000円）と比べてもコストパフォーマンスは優秀です。",
-              },
-              {
-                title: "腰痛・膝痛の予防",
-                desc: "デスクワークや長時間の運転で腰に負担がかかっている男性にも効果的です。足裏のアーチが整うことで骨盤の位置が改善され、腰への負担が軽減されます。また、正しい歩行フォームにより膝への負担も減り、将来的な膝痛のリスクを下げられます。",
-              },
-            ].map((item) => (
-              <div key={item.title} className="card">
-                <h3 className="text-base font-bold text-gray-900 mb-3">
-                  {item.title}
-                </h3>
-                <p className="text-sm text-gray-600 leading-relaxed">
-                  {item.desc}
-                </p>
-              </div>
-            ))}
+            <p>
+              次の内容は、公式の商品ページで確認できませんでした。以前この記事に載せていた「1〜2週間で姿勢が変わる」「2〜3ヶ月で体型が変わる」といった期間の目安は、根拠を示せないため外しました。
+            </p>
+            <ul className="list-disc pl-5 space-y-2">
+              <li>変化を感じるまでの期間</li>
+              <li>男性と女性での違い</li>
+              <li>腰痛・膝痛の予防や、体重・体型の変化</li>
+            </ul>
+            <p className="text-xs text-gray-500">
+              出典: <a href="https://bacchus-inc.jp/shop/products/N-PITSOLE-S_ec" target="_blank" rel="nofollow noopener" className="underline">BACCHUS ONLINE SHOP「Pitsole」商品ページ</a>（2026年12月24日確認）
+            </p>
           </div>
         </div>
       </section>
@@ -592,19 +479,19 @@ export default function PitsoleMensPage() {
             {[
               {
                 title: "27.5cmを超えるサイズは非対応",
-                desc: "ピットソールの公式サイトに掲載されている最大サイズはL（26.5〜27.5cm）です。27.5cmを超える男性は使用できません。購入前に自分の足のサイズを正確に測定してください。靴のサイズではなく、実際の足の長さで確認することをおすすめします。",
+                desc: "公式のサイズ表は、L（26.5〜27.5cm）が最大です。数字は「対応する靴のサイズ」なので、ふだん履いている靴のサイズで確認してください。",
               },
               {
-                title: "革靴のタイプによる向き不向き",
-                desc: "紐タイプの革靴（ストレートチップ・プレーントゥなど）はピットソールとの相性が良好です。一方、ローファーやスリッポンタイプは甲のフィット感が変わりやすいため、装着後のフィット感を必ず確認してください。先の極端に細いイタリアンタイプの革靴には不向きな場合もあります。",
+                title: "中敷きを外せない革靴",
+                desc: "公式が推奨しているのは、中敷きを取り外せる革靴です。中敷きが接着されている靴は、元の中敷きが薄く、靴にゆとりがある場合に限って重ねて使えると案内されています。",
               },
               {
                 title: "汗・ムレ対策",
-                desc: "男性は女性に比べて足の発汗量が多い傾向があります。ピットソールを清潔に保つため、帰宅後は靴から取り出して風通しの良い場所で乾かしてください。週に1回程度、ウェットティッシュで拭くか、消臭スプレーを使うと衛生的に使えます。",
+                desc: "公式の商品ページは水洗いを推奨していません。使ったあとは靴から取り出し、風通しの良い場所で乾かしてください。",
               },
               {
-                title: "複数足セットがお得",
-                desc: "通勤用・プライベート用など複数の靴で使う場合は、4足セット（1足あたり4,530円）や6足セット（1足あたり4,026円）がコスパに優れます（公式サイトにて2026年7月確認）。毎日入れ替える手間も省けます。特に革靴とスニーカーの両方で使いたい男性には、セット購入をおすすめします。",
+                title: "複数の靴で使う場合",
+                desc: "通勤用・プライベート用など複数の靴で使う場合は、4足セット（1足あたり4,530円）や6足セット（1足あたり4,026円）があります（楽天市場の公式店にて2026年11月13日確認）。公式ショップはお客様都合の返品・交換を受け付けていないため、まず1足でサイズと靴に合うかを確かめてから選んでください。",
               },
             ].map((item) => (
               <div key={item.title} className="card">
@@ -627,12 +514,12 @@ export default function PitsoleMensPage() {
             27.5cmを超える場合について
           </h3>
           <p className="text-sm md:text-base text-gray-700 leading-relaxed mb-4">
-            2026年時点で、ピットソールには<strong>Lサイズ（26.5〜27.5cm）が最大サイズとして掲載</strong>されています（公式サイトにて2026年11月16日確認）。足のサイズが27.5cmを超える男性は対応範囲外です。なお、サイズ展開は<strong>ブラック・ピンクのカラーのみ</strong>の展開である点に注意してください。
+            ピットソールは<strong>Lサイズ（26.5〜27.5cm）が最大</strong>です（公式サイトにて2026年12月24日確認）。ふだん27.5cmを超える靴を履いている方は対応範囲外です。
           </p>
           <div className="bg-white rounded-lg p-4 border border-[#e8ded6]">
             <h4 className="font-bold text-[#6f543c] mb-2">ビジネスシューズでの使用ポイント</h4>
             <p className="text-sm text-gray-700 leading-relaxed">
-              ビジネスシューズは靴自体が大きめに作られていることが多いため、足のサイズが28cm前後の方でもLサイズで十分入るケースがあります。足の実寸が27.5cm以内かを先に確認してください。
+              革靴とスニーカーでは、同じ人でもサイズ表記が違うことがあります。入れたい靴に書かれているサイズを見て、サイズ表と照らし合わせてください。
             </p>
           </div>
         </div>
@@ -670,17 +557,17 @@ export default function PitsoleMensPage() {
       <section className="py-12 md:py-16">
         <div className="max-w-4xl mx-auto px-4">
           <h2 className="text-xl md:text-2xl font-bold text-gray-900 mb-6">
-            まとめ：ピットソールは男性のダイエット・健康管理の味方
+            まとめ：靴のサイズ27.5cmまでなら男性も使える
           </h2>
           <div className="space-y-4 text-gray-700 text-sm md:text-base leading-relaxed">
             <p>
-              ピットソールは女性向けのイメージが先行していますが、男性でも十分に効果を発揮するダイエットサポートインソールです。特に、毎日の通勤や営業で歩く機会が多い男性は、ピットソールの効果を最大限に引き出しやすいと言えます。
+              ピットソールは、ふだん履いている靴が27.5cmまでなら男性も使えます。25〜26cmならM、26.5〜27.5cmならLを選びます。
             </p>
             <p>
-              M（25〜26cm）とL（26.5〜27.5cm）の2サイズで多くの男性に対応します。ビジネスシューズにも装着可能です。ジムに通う時間がない忙しいビジネスマンにとって、日常の歩行をダイエットに変える最も手軽な選択肢の一つでしょう。
+              入れられるのは、中敷きを取り外せるスニーカーや革靴です。元の中敷きと入れ替え、つま先側のカットラインで長さを合わせます。
             </p>
             <p>
-              ただし、27.5cmを超える足のサイズには対応していないことと、効果を実感するには最低3ヶ月の継続が必要な点は理解しておいてください。正しいサイズで毎日使い続ければ、姿勢改善・体型変化・健康数値の改善が期待できます。
+              変化を感じるまでの期間や、腰痛・体重への影響は、公式の商品ページに書かれていません。医療機器ではないため、足に痛みや疾患がある方は専門機関に相談してから使ってください。
             </p>
           </div>
 
