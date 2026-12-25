@@ -20,10 +20,10 @@ const structuredData = {
   author: { "@type": "Organization", name: "ソールラボ 編集部", url: "https://sole-laboratory.com/about/" },
   publisher: { "@type": "Organization", name: "ソールラボ", url: "https://sole-laboratory.com" },
   datePublished: "2026-06-05",
-  dateModified: "2026-07-10",
+  dateModified: "2026-12-25",
 };
 
-const faqs = [{"q": "インソールの違和感はいつ消えますか？", "a": "多くは数日〜2週間で足が慣れて違和感が和らぎます。短時間から徐々に使用時間を延ばすのが慣らしのコツです。"}, {"q": "痛みが続く場合はどうすれば？", "a": "2週間ほど慣らしても痛みが減らない・悪化する場合は、サイズやアーチの高さが合っていない可能性があります。無理に使わず別の製品をご検討ください。"}, {"q": "最初から長時間履いても大丈夫ですか？", "a": "いきなり長時間履くと痛みや疲れが出やすくなります。最初は短時間から始め、徐々に慣らすのがおすすめです。"}, {"q": "新しい靴の慣らし期間はどれくらい？", "a": "素材や個人差によりますが、一般的には数日〜2週間ほど、短時間の着用を繰り返すうちに馴染んでいくことが多く見られます。革靴など硬い素材ほど時間がかかる傾向があります。"}, {"q": "インソールで靴擦れは防げますか？", "a": "靴の中での足の動きを抑えてフィットを整えることで、こすれによる靴擦れを軽減できる場合があります。ただし靴自体のサイズや形が合っていないと根本解決にはなりません。"}, {"q": "靴擦れの傷がある時もインソールを使ってよいですか？", "a": "傷や水ぶくれがある部位を圧迫・刺激しないよう注意してください。痛みや傷が長引く・悪化する場合は無理に使わず、皮膚科などの医療機関にご相談ください。"}, {"q": "かかとの靴擦れにはインソールとかかとパッドのどちらが良いですか？", "a": "かかと全体が上下に動いて浮くタイプの靴擦れなら、インソールで足の位置を安定させてフィットを整えるのが一般的な対処です。履き口の縁など一点が当たって痛い場合は、その部位を保護するパッドのほうが向いています。両方を併用する場合は、靴が窮屈になりすぎないかご確認ください。"}, {"q": "新しい靴と新しいインソールを同時に使い始めてもいいですか？", "a": "同時に始めると、違和感や痛みが出たときに靴とインソールのどちらが原因か分かりにくくなります。まず靴だけで数日〜1週間ほど短時間の着用で慣らし、そのあとにインソールを加えると、原因の切り分けがしやすく慣らしもスムーズです。"}];
+const faqs = [{"q": "インソールの違和感はいつ消えますか？", "a": "商品と足の状態によって変わります。インソールメーカーのユニソルは、使い始めの1〜2週間に筋肉痛のような痛みなどが出ることがあり、足に馴染むまで数週間かかることがあると案内しています（2026年12月25日確認）。1日30分程度から始め、少しずつ時間を延ばしてください。"}, {"q": "痛みが続く場合はどうすれば？", "a": "2週間ほど慣らしても痛みが減らない・悪化する場合は、サイズやアーチの高さが合っていない可能性があります。無理に使わず別の製品をご検討ください。"}, {"q": "最初から長時間履いても大丈夫ですか？", "a": "いきなり長時間履くと痛みや疲れが出やすくなります。最初は短時間から始め、徐々に慣らすのがおすすめです。"}, {"q": "新しい靴の慣らし期間はどれくらい？", "a": "素材や個人差によりますが、一般的には数日〜2週間ほど、短時間の着用を繰り返すうちに馴染んでいくことが多く見られます。革靴など硬い素材ほど時間がかかる傾向があります。"}, {"q": "インソールで靴擦れは防げますか？", "a": "靴の中での足の動きを抑えてフィットを整えることで、こすれによる靴擦れを軽減できる場合があります。ただし靴自体のサイズや形が合っていないと根本解決にはなりません。"}, {"q": "靴擦れの傷がある時もインソールを使ってよいですか？", "a": "傷や水ぶくれがある部位を圧迫・刺激しないよう注意してください。痛みや傷が長引く・悪化する場合は無理に使わず、皮膚科などの医療機関にご相談ください。"}, {"q": "かかとの靴擦れにはインソールとかかとパッドのどちらが良いですか？", "a": "かかと全体が上下に動いて浮くタイプの靴擦れなら、インソールで足の位置を安定させてフィットを整えるのが一般的な対処です。履き口の縁など一点が当たって痛い場合は、その部位を保護するパッドのほうが向いています。両方を併用する場合は、靴が窮屈になりすぎないかご確認ください。"}, {"q": "新しい靴と新しいインソールを同時に使い始めてもいいですか？", "a": "同時に始めると、違和感や痛みが出たときに靴とインソールのどちらが原因か分かりにくくなります。まず靴だけで数日〜1週間ほど短時間の着用で慣らし、そのあとにインソールを加えると、原因の切り分けがしやすく慣らしもスムーズです。"}];
 
 const faqStructuredData = {
   "@context": "https://schema.org",
@@ -45,7 +45,7 @@ const breadcrumbStructuredData = {
   ],
 };
 
-const points = [{"t": "短時間から徐々に慣らす", "b": "最初は1日1〜2時間など短時間から始め、数日〜2週間かけて使用時間を延ばすと、足が無理なく適応します。"}, {"t": "サイズ・アーチの高さを確認", "b": "痛みが強い場合はサイズが合っていないか、アーチが高すぎる可能性があります。カットして調整し、合わなければ別の高さをご検討ください。"}, {"t": "靴とのフィットを確認", "b": "インソールで靴が窮屈になっていないか確認。窮屈なら元の中敷きを外す・薄型に変えるなどで調整します。"}];
+const points = [{"t": "短時間から徐々に慣らす", "b": "最初は1日30分ほどから始め、足の様子を見ながら数週間かけて使用時間を延ばします。"}, {"t": "サイズ・アーチの高さを確認", "b": "痛みが強い場合はサイズが合っていないか、アーチが高すぎる可能性があります。カットして調整し、合わなければ別の高さをご検討ください。"}, {"t": "靴とのフィットを確認", "b": "インソールで靴が窮屈になっていないか確認。窮屈なら元の中敷きを外す・薄型に変えるなどで調整します。"}];
 const related = [{"href": "/articles/correct-usage-insole/", "label": "効果的な使い方"}, {"href": "/articles/size-adjustment/", "label": "インソールのサイズ調整"}, {"href": "/articles/thickness-guide-insole/", "label": "インソールの厚みの選び方"}, {"href": "/articles/how-to-choose/", "label": "インソールの選び方"}, {"href": "/articles/heel-pain-insole/", "label": "かかとの痛みのインソール対策"}];
 
 export default function BreakingInPage() {
@@ -69,13 +69,32 @@ export default function BreakingInPage() {
 
         <div className="bg-[#faf7f3] border border-[#e8ded6] rounded-xl p-5 mb-10">
           <p className="font-bold text-[#8a6a4f] text-sm mb-2">この記事の結論</p>
-          <p className="text-sm md:text-base text-gray-800 leading-relaxed">アーチサポートのあるインソールは、最初の数日〜2週間ほど違和感や軽い痛みを感じることがあります。短時間から徐々に慣らすのが基本です。ただし強い痛みが続く・悪化する場合は、サイズ不適合や合っていない可能性があるため使用を見直してください。</p>
+          <p className="text-sm md:text-base text-gray-800 leading-relaxed">慣れるまでの期間は商品と足の状態で変わります。インソールメーカーのユニソルは、足に馴染むまで数週間かかることがあるとし、1日30分程度から使用時間を増やす方法を案内しています（2026年12月25日確認）。強い痛みが出る場合や、使うほど悪化する場合は慣れの問題ではないことがあるため、使用を止めてサイズや形を見直してください。</p>
         </div>
 
         <section className="mb-12">
           <h2 className="text-lg md:text-2xl font-bold text-gray-900 border-l-4 border-[#8a6a4f] pl-3 mb-6">なぜ最初は違和感・痛みが出るのか</h2>
           <p className="text-sm md:text-base text-gray-700 leading-relaxed mb-4">これまでアーチを支えられていなかった足に、急にしっかりしたサポートが入ると、土踏まずが押し上げられる感覚や、使っていなかった筋肉が刺激される違和感が出ることがあります。これは足がサポートに適応していく過程で起こる一時的なものが多く見られます。</p>
           <p className="text-sm md:text-base text-gray-700 leading-relaxed mb-4">一方で、サイズが合っていない、アーチの高さが足に合わない、靴の中で窮屈になっているなど、製品が合っていないことが原因の痛みもあります。一時的な慣らしの違和感と、合わない痛みを見極めることが大切です。</p>
+        </section>
+
+        <section id="maker" className="mb-12">
+          <h2 className="text-lg md:text-2xl font-bold text-gray-900 border-l-4 border-[#8a6a4f] pl-3 mb-6">インソールに慣れるまでの期間は？メーカーの案内</h2>
+          <p className="text-sm md:text-base text-gray-700 leading-relaxed mb-4">慣らし方はメーカーによって案内が違います。使っている商品の説明書が最優先ですが、見当をつけるための例として2社の公式の記載を並べます。</p>
+          <div className="overflow-x-auto mb-4">
+            <table className="w-full text-sm border border-gray-200 rounded-xl">
+              <thead><tr className="bg-[#faf7f3] text-gray-900"><th className="p-3 text-left border-b border-gray-200">項目</th><th className="p-3 text-left border-b border-gray-200"><a href="https://www.unisol-fan.jp/user/" className="text-[#8a6a4f] underline" target="_blank" rel="noopener noreferrer nofollow">ユニソル</a></th><th className="p-3 text-left border-b border-gray-200"><Link href="/slim-up-insole/" className="text-[#8a6a4f] underline">スリムアップインソール</Link>（公式通販 一番星）</th></tr></thead>
+              <tbody className="text-gray-700">
+                <tr><td className="p-3 border-b border-gray-200 font-medium">慣れるまでの期間</td><td className="p-3 border-b border-gray-200">「足に馴染むまでに数週間かかることがございます」</td><td className="p-3 border-b border-gray-200">期間の記載なし。「徐々に慣れていくことが期待されます」</td></tr>
+                <tr><td className="p-3 border-b border-gray-200 font-medium">始め方</td><td className="p-3 border-b border-gray-200">「1日30分程度の使用から始め、徐々に使用時間を増やしてください」</td><td className="p-3 border-b border-gray-200">時間の記載なし</td></tr>
+                <tr><td className="p-3 border-b border-gray-200 font-medium">初めに出やすい症状</td><td className="p-3 border-b border-gray-200">使い始めの1〜2週間に、筋肉痛のような痛み・足の指の付け根の痛み・今まで痛くなかった箇所の違和感</td><td className="p-3 border-b border-gray-200">「最初は突起部分に違和感を感じることがあるかもしれません」</td></tr>
+                <tr><td className="p-3 border-b border-gray-200 font-medium">痛みが出たとき</td><td className="p-3 border-b border-gray-200">使用時間を減らし、短時間から再度始める。必要に応じて担当者に相談</td><td className="p-3 border-b border-gray-200">「無理せず一旦ご使用を中止し」、痛みが続く場合は「かかりつけの医師にご相談ください。」</td></tr>
+                <tr><td className="p-3 border-b border-gray-200 font-medium">確認日</td><td className="p-3 border-b border-gray-200">2026年12月25日</td><td className="p-3 border-b border-gray-200">2026年12月6日</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p className="text-sm md:text-base text-gray-700 leading-relaxed mb-4">ユニソルは、特にゆっくり慣らしたほうがよい方として、運動不足の方、足や膝などにすでに痛みがある方、浮指がある方、バランスが崩れている方を挙げています。当てはまる場合は、次の手順の1段階目を長めに取ってください。</p>
+          <p className="text-xs text-gray-500">これは各社が自社の商品について案内している内容で、すべてのインソールに当てはまるものではありません。</p>
         </section>
 
         <section className="mb-12">
@@ -123,9 +142,9 @@ export default function BreakingInPage() {
           <h2 className="text-lg md:text-2xl font-bold text-gray-900 border-l-4 border-[#8a6a4f] pl-3 mb-6">慣らし期間中のインソール活用手順</h2>
           <p className="text-sm md:text-base text-gray-700 leading-relaxed mb-4">インソールの慣らしは「短時間から段階的に」が基本です。次のようなステップで進めると、違和感の原因を切り分けながら無理なく慣らせます。</p>
           <ol className="list-decimal pl-6 space-y-3 mb-4 text-sm md:text-base text-gray-700 leading-relaxed">
-            <li><span className="font-bold">室内で30分〜1時間試す:</span> まず家の中で履き、土踏まずの当たり方・つま先の余裕・かかとの収まりを確認します。この段階で強い痛みがあれば、サイズやアーチの高さが合っていない可能性があります。</li>
+            <li><span className="font-bold">室内で30分ほど試す:</span> まず家の中で履き、土踏まずの当たり方・つま先の余裕・かかとの収まりを確認します。この段階で強い痛みがあれば、サイズやアーチの高さが合っていない可能性があります。</li>
             <li><span className="font-bold">短い外出で1〜2時間使う:</span> 近所の買い物や通勤の一部など、途中でやめられる場面で使います。歩行時の違和感が「気になるが痛くはない」程度なら、そのまま様子を見ます。</li>
-            <li><span className="font-bold">半日→終日へ延ばす:</span> 数日〜2週間かけて使用時間を延ばします。使用後に足裏やふくらはぎの張りが翌日まで残る場合は、延ばすペースを緩めてください。</li>
+            <li><span className="font-bold">半日→終日へ延ばす:</span> 数週間かけて使用時間を延ばします。使用後に足裏やふくらはぎの張りが翌日まで残る場合は、延ばすペースを緩めてください。</li>
             <li><span className="font-bold">悪化したら一段階戻す:</span> 痛みが増えたら使用時間を一つ前の段階に戻します。戻しても痛む・悪化する場合は、その製品が合っていない可能性を疑ってください。</li>
           </ol>
           <p className="text-sm md:text-base text-gray-700 leading-relaxed mb-4">なお、新しい靴と新しいインソールを同時に使い始めると、違和感の原因がどちらにあるか分からなくなります。まず靴だけを数日慣らしてからインソールを加えると、切り分けがしやすくなります。どのタイプのインソールが自分に合うか迷う場合は、<Link href="/diagnosis/" className="text-[#8a6a4f] underline font-medium">6つの質問で相性がわかるタイプ診断</Link>も参考にしてください。</p>
