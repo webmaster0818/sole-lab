@@ -500,7 +500,7 @@ export default function DeskWorkPage() {
           <h2 className="text-lg font-bold text-gray-900 mb-4">関連ページ</h2>
           <div className="grid grid-cols-1 md:grid-cols-2 gap-3">
             <Link href="/articles/standing-work/" className="block p-3 border border-[#e8ded6] rounded-xl hover:bg-[#faf7f3] transition-colors">
-              <p className="text-sm font-semibold text-gray-900">立ち仕事で足が疲れない最強インソール3選</p>
+              <p className="text-sm font-semibold text-gray-900">立ち仕事のインソールの選び方｜厚労省の指針と3商品の公式情報</p>
               <p className="text-xs text-gray-500 mt-1">立ち仕事の足の疲れ対策とおすすめインソール</p>
             </Link>
             <Link href="/articles/walking-insole/" className="block p-3 border border-[#e8ded6] rounded-xl hover:bg-[#faf7f3] transition-colors">

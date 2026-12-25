@@ -738,7 +738,7 @@ export default function HowToChoosePage() {
               <p className="text-sm font-semibold text-gray-900">歩くだけダイエットは本当に効果ある？インソールで効率UP</p>
             </Link>
             <Link href="/articles/standing-work/" className="block p-4 border border-[#e8ded6] rounded-xl hover:bg-[#faf7f3] transition-colors">
-              <p className="text-sm font-semibold text-gray-900">立ち仕事で足が疲れない最強インソール3選</p>
+              <p className="text-sm font-semibold text-gray-900">立ち仕事のインソールの選び方｜厚労省の指針と3商品の公式情報</p>
             </Link>
             <Link href="/ranking/" className="block p-4 border border-[#8a6a4f] rounded-xl hover:bg-[#faf7f3] transition-colors bg-[#faf7f3]/50">
               <p className="text-sm font-semibold text-[#8a6a4f]">おすすめダイエットインソール3選を見る →</p>

@@ -47,7 +47,7 @@ const breadcrumbStructuredData = {
 };
 
 const points = [{"t": "「足の疲れケア」か「ボディメイク」かを決める", "b": "立ち仕事や日常の足の疲れ・衝撃をやわらげたいならドクターショールのようなジェルクッション系が候補です。姿勢・歩行を整えてボディメイクを狙うなら、その目的で設計されたサポート系インソールが合います。"}, {"t": "クッション型とサポート型の違いを理解する", "b": "ジェルで衝撃を受け止めるクッション型と、アーチや骨格を支えて歩行を整えるサポート型では役割が異なります。求める変化がどちらなのかを先に決めると選びやすくなります。"}, {"t": "入手のしやすさと続けやすさで考える", "b": "インソールは毎日使ってこそ意味があります。購入チャネルや交換のしやすさ、毎日履く靴に入れられるかという「続けやすさ」も選択基準に加えてください。"}];
-const related = [{"href": "/articles/drugstore-insole/", "label": "ドラッグストアのインソール事情"}, {"href": "/articles/foot-fatigue-insole/", "label": "足のだるさ・疲れ対策インソール"}, {"href": "/articles/standing-work/", "label": "立ち仕事で疲れないインソール"}, {"href": "/articles/how-to-choose/", "label": "失敗しないインソールの選び方"}];
+const related = [{"href": "/articles/drugstore-insole/", "label": "ドラッグストアのインソール事情"}, {"href": "/articles/foot-fatigue-insole/", "label": "足のだるさ・疲れ対策インソール"}, {"href": "/articles/standing-work/", "label": "立ち仕事のインソールの選び方"}, {"href": "/articles/how-to-choose/", "label": "失敗しないインソールの選び方"}];
 
 export default function SchollComparisonPage() {
   return (

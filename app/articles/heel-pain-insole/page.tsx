@@ -48,7 +48,7 @@ const breadcrumbStructuredData = {
 };
 
 const points = [{"t": "かかとを深く包むヒールカップ", "b": "かかとが横ブレせず安定すると、着地の衝撃が一点に集中しにくくなります。かかと部分が深く立ち上がった『ヒールカップ』構造のインソールを選ぶことをおすすめします。"}, {"t": "土踏まずのアーチサポート", "b": "足底腱膜への張力はアーチの崩れで強まります。内側縦アーチをしっかり支える設計なら、かかと付着部への引っ張りをやわらげる助けになります。"}, {"t": "着地衝撃を吸収するクッション", "b": "かかと部に適度なクッションがあると、硬い床やアスファルトでの衝撃が和らぎます。柔らかすぎず、沈み込みすぎない弾力のある素材が理想です。"}];
-const related = [{"href": "/articles/plantar-fasciitis/", "label": "足底筋膜炎のインソール対策"}, {"href": "/articles/morton-disease-insole/", "label": "モートン病のインソール"}, {"href": "/articles/splay-foot-insole/", "label": "開張足のインソール対策"}, {"href": "/articles/size-adjustment/", "label": "インソールのサイズ調整方法"}, {"href": "/articles/foot-arch/", "label": "足のアーチと崩れのチェック"}, {"href": "/articles/standing-work/", "label": "立ち仕事で疲れないインソール"}, {"href": "/articles/how-to-choose/", "label": "失敗しないインソールの選び方"}];
+const related = [{"href": "/articles/plantar-fasciitis/", "label": "足底筋膜炎のインソール対策"}, {"href": "/articles/morton-disease-insole/", "label": "モートン病のインソール"}, {"href": "/articles/splay-foot-insole/", "label": "開張足のインソール対策"}, {"href": "/articles/size-adjustment/", "label": "インソールのサイズ調整方法"}, {"href": "/articles/foot-arch/", "label": "足のアーチと崩れのチェック"}, {"href": "/articles/standing-work/", "label": "立ち仕事のインソールの選び方"}, {"href": "/articles/how-to-choose/", "label": "失敗しないインソールの選び方"}];
 
 export default function HeelPainPage() {
   return (

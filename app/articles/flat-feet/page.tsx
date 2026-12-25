@@ -754,7 +754,7 @@ export default function FlatFeetPage() {
           <h2 className="text-xl font-bold text-gray-900 mb-6">関連記事</h2>
           <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
             <Link href="/articles/standing-work/" className="block p-4 border border-[#e8ded6] rounded-xl hover:bg-[#faf7f3] transition-colors">
-              <p className="text-sm font-semibold text-gray-900">立ち仕事で足が疲れない最強インソール3選</p>
+              <p className="text-sm font-semibold text-gray-900">立ち仕事のインソールの選び方｜厚労省の指針と3商品の公式情報</p>
             </Link>
             <Link href="/articles/pelvis-correction/" className="block p-4 border border-[#e8ded6] rounded-xl hover:bg-[#faf7f3] transition-colors">
               <p className="text-sm font-semibold text-gray-900">骨盤矯正インソールの考え方と選び方</p>

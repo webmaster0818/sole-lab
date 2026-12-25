@@ -46,7 +46,7 @@ const breadcrumbStructuredData = {
 };
 
 const points = [{"t": "ナースシューズに入る薄型設計", "b": "ナースシューズは中敷きスペースが浅めです。厚すぎると窮屈になるため、薄型でアーチサポートのある設計を選ぶことをおすすめします。元の中敷きを外して入れるのも手です。"}, {"t": "アーチサポートで歩行と立ちを支える", "b": "歩行距離が長い看護師には、内側縦アーチをしっかり支える設計が必須。疲れの蓄積を抑えます。"}, {"t": "通気性・抗菌で蒸れ対策", "b": "長時間勤務で靴の中は蒸れがち。通気性や抗菌・防臭機能があると快適さが保てます。"}];
-const related = [{"href": "/articles/standing-work/", "label": "立ち仕事で疲れないインソール"}, {"href": "/articles/care-worker-insole/", "label": "介護士のインソール"}, {"href": "/articles/swelling-insole/", "label": "むくみ対策インソール"}, {"href": "/articles/walking-insole/", "label": "ウォーキング用インソール"}];
+const related = [{"href": "/articles/standing-work/", "label": "立ち仕事のインソールの選び方"}, {"href": "/articles/care-worker-insole/", "label": "介護士のインソール"}, {"href": "/articles/swelling-insole/", "label": "むくみ対策インソール"}, {"href": "/articles/walking-insole/", "label": "ウォーキング用インソール"}];
 
 export default function NursePage() {
   return (

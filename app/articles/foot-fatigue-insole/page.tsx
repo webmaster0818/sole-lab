@@ -46,7 +46,7 @@ const breadcrumbStructuredData = {
 };
 
 const points = [{"t": "アーチサポートで筋肉の踏ん張りを減らす", "b": "だるさ対策の中心は、内側縦アーチをしっかり支えて足裏とふくらはぎの筋肉の働きすぎを抑えることです。長時間でも沈み込みにくい、適度な硬さのサポートを選ぶことをおすすめします。"}, {"t": "着地の衝撃をやわらげるクッション", "b": "硬い床・アスファルトからの衝撃は疲労の蓄積源です。かかと部に弾力のあるクッションを備えたものが向いています。柔らかすぎて沈み込むものは逆に疲れるためご注意ください。"}, {"t": "毎日履く靴に合う厚みと通気性", "b": "だるさ対策は毎日続けることが大切です。通勤靴・仕事靴に無理なく入る厚みで、蒸れにくい素材だと一日快適に使えます。"}];
-const related = [{"href": "/articles/swelling-insole/", "label": "むくみ対策インソール"}, {"href": "/articles/standing-work/", "label": "立ち仕事で疲れないインソール"}, {"href": "/articles/arch-pain-insole/", "label": "土踏まずの痛み・疲れの対策"}, {"href": "/articles/walking-insole/", "label": "ウォーキング用インソール"}];
+const related = [{"href": "/articles/swelling-insole/", "label": "むくみ対策インソール"}, {"href": "/articles/standing-work/", "label": "立ち仕事のインソールの選び方"}, {"href": "/articles/arch-pain-insole/", "label": "土踏まずの痛み・疲れの対策"}, {"href": "/articles/walking-insole/", "label": "ウォーキング用インソール"}];
 
 export default function FootFatiguePage() {
   return (

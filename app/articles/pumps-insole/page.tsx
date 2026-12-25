@@ -541,7 +541,7 @@ export default function PumpsInsolePage() {
               <p className="text-sm font-semibold text-gray-900">外反母趾向けインソールおすすめ</p>
             </Link>
             <Link href="/articles/standing-work/" className="block p-4 border border-[#e8ded6] rounded-xl hover:bg-[#faf7f3] transition-colors">
-              <p className="text-sm font-semibold text-gray-900">立ち仕事で足が疲れないインソール3選</p>
+              <p className="text-sm font-semibold text-gray-900">立ち仕事のインソールの選び方｜厚労省の指針と3商品の公式情報</p>
             </Link>
             <Link href="/articles/leg-slimming/" className="block p-4 border border-[#e8ded6] rounded-xl hover:bg-[#faf7f3] transition-colors">
               <p className="text-sm font-semibold text-gray-900">脚痩せが気になる人のインソールの選び方【公式で確かめられる範囲】</p>

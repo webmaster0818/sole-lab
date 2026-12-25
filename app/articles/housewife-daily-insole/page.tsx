@@ -47,7 +47,7 @@ const breadcrumbStructuredData = {
 };
 
 const points = [{"t": "買い物用スニーカーへのアーチサポートを基本に", "b": "一日のうち足への負担が大きいのが、荷物を持って歩く買い物の時間です。よく履くスニーカーに、土踏まずを支えるインソールを入れるのが最も効果を感じやすい使い方です。"}, {"t": "キッチンの立ち時間にはクッション性を", "b": "硬いフローリングでの立ち仕事には、足裏への圧力をやわらげるクッション性が役立ちます。室内履きを使う方は、入れられる薄型タイプを選ぶことをおすすめします。"}, {"t": "履き替えの多い生活にはカットで調整できるタイプ", "b": "家の中はスリッパ、ゴミ出しはサンダル、買い物はスニーカーと、家事は履き替えの連続です。カットできるタイプなら、よく履く靴の形に合わせて調整できます。"}];
-const related = [{"href": "/articles/standing-work/", "label": "立ち仕事で疲れないインソール"}, {"href": "/articles/walking-insole/", "label": "ウォーキング用インソール"}, {"href": "/articles/swelling-insole/", "label": "むくみ対策インソール"}, {"href": "/articles/indoor-slippers-insole/", "label": "室内・スリッパのインソール"}];
+const related = [{"href": "/articles/standing-work/", "label": "立ち仕事のインソールの選び方"}, {"href": "/articles/walking-insole/", "label": "ウォーキング用インソール"}, {"href": "/articles/swelling-insole/", "label": "むくみ対策インソール"}, {"href": "/articles/indoor-slippers-insole/", "label": "室内・スリッパのインソール"}];
 
 export default function HousewifeDailyPage() {
   return (
