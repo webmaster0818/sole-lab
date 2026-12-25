@@ -63,7 +63,7 @@ export const themeGroups: { name: string; items: ThemeItem[] }[] = [
       },
       {
         "href": "/articles/factory-work-insole/",
-        "title": "工場の立ち仕事の足の疲れにおすすめのインソール｜安全靴対応の選び方"
+        "title": "工場の立ち仕事のインソールの選び方｜安全靴に入れる前の注意点"
       },
       {
         "href": "/articles/hairdresser-insole/",

@@ -21,7 +21,7 @@ const structuredData = {
   author: { "@type": "Organization", name: "ソールラボ 編集部", url: "https://sole-laboratory.com/about/" },
   publisher: { "@type": "Organization", name: "ソールラボ", url: "https://sole-laboratory.com" },
   datePublished: "2026-06-13",
-  dateModified: "2026-06-13",
+  dateModified: "2026-12-25",
 };
 
 const faqs = [{"q": "運転中にインソールが邪魔になりませんか？", "a": "薄型〜標準の厚みでフィット感のあるものなら、ペダル操作への影響は感じにくい傾向があります。厚すぎるものや靴の中でズレるものは避け、必要ならカットしてサイズを合わせてください。"}, {"q": "座っている時間が長くても意味はありますか？", "a": "あります。ドライバーの足の負担は乗り降りや階段など歩行時の衝撃に集中するため、その瞬間の衝撃を吸収できることが重要です。運転中のむくみには休憩時の足首運動を併用してください。"}, {"q": "宅配で階段の上り下りが多く膝が心配です。", "a": "アーチサポートと衝撃吸収のあるインソールは、着地時の負担を分散する補助になります。ただし膝の痛みがすでにある場合は、悪化する前に整形外科で診てもらうことをおすすめします。"}];
@@ -116,7 +116,7 @@ export default function DeliveryDriverPage() {
         <section className="mb-12">
           <h2 className="text-lg md:text-2xl font-bold text-gray-900 border-l-4 border-[#8a6a4f] pl-3 mb-6">運転と歩行を繰り返す働き方でのケア</h2>
           <p className="text-sm md:text-base text-gray-700 leading-relaxed mb-4">長距離運転が続く日は、休憩のたびに車から出て足首を回したり、かかとの上げ下げをすると血流が促され、むくみ・だるさの予防になります。インソールはあくまで衝撃と荷重を分散する補助なので、休憩時のリセットと組み合わせるのが効果的です。</p>
-          <p className="text-sm md:text-base text-gray-700 leading-relaxed mb-4">膝や足裏、かかとの痛みが続く場合は、乗降の衝撃の積み重ねによる炎症などの可能性もあります。自己判断で我慢せず、整形外科で相談してください。安全靴指定の現場では、つま先の芯に干渉しない厚みかどうかもご確認ください。</p>
+          <p className="text-sm md:text-base text-gray-700 leading-relaxed mb-4">膝や足裏、かかとの痛みが続く場合は、乗降の衝撃の積み重ねによる炎症などの可能性もあります。自己判断で我慢せず、整形外科で相談してください。安全靴指定の現場では、<Link href="/articles/safety-shoes-insole/" className="text-[#8a6a4f] underline">安全靴の中敷きの決まり</Link>を先に確認し、靴のメーカーと職場に相談してください。</p>
         </section>
 
         <section className="mb-12">

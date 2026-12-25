@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import Breadcrumb from "../../components/Breadcrumb";
+import SafetyShoeNotice from "../../components/SafetyShoeNotice";
 
 export const metadata: Metadata = {
   title: "インソールの厚みの選び方【2026年】靴のタイプ別の目安を解説",
@@ -20,10 +21,10 @@ const structuredData = {
   author: { "@type": "Organization", name: "ソールラボ 編集部", url: "https://sole-laboratory.com/about/" },
   publisher: { "@type": "Organization", name: "ソールラボ", url: "https://sole-laboratory.com" },
   datePublished: "2026-06-05",
-  dateModified: "2026-07-10",
+  dateModified: "2026-12-25",
 };
 
-const faqs = [{"q": "インソールの厚みはどう選べば良いですか？", "a": "靴の内寸とのバランスで選びます。中が浅い革靴・安全靴は薄型、スニーカーは標準、サイズ調整やクッション重視なら厚型が目安です。"}, {"q": "厚いインソールを入れると窮屈になりますか？", "a": "靴によっては窮屈になります。元の中敷きを外して入れ替える、薄型を選ぶなどで調整してください。足指が動かせる余裕を残すことが大切です。"}, {"q": "薄型でもアーチサポートはありますか？", "a": "はい、薄型でもアーチサポート設計の製品があります。革靴や安全靴など中が浅い靴には、薄型でサポート力のあるものが向いています。"}, {"q": "ブーツにはどの厚みのインソールが良いですか？", "a": "内寸に余裕のあるブーツなら標準〜厚手も入りますが、履き口が固定されるタイトなブーツでは厚手は甲の圧迫につながりやすくなります。元の中敷きを外せるかを確認し、外せない場合は薄型が無難です。着脱して実際の窮屈さを確かめながら選ぶことをおすすめします。"}, {"q": "厚すぎるインソールを買ってしまったらどうすればいいですか？", "a": "まず元の中敷きを外して入れ替え、それでもきつい場合はカット対応の製品なら先端を少しずつ削って調整します。改善しなければ無理に使い続けず、そのインソールは内寸に余裕のある別の靴に回し、きつかった靴には薄型を選び直すのが安全です。"}];
+const faqs = [{"q": "インソールの厚みはどう選べば良いですか？", "a": "靴の内寸とのバランスで選びます。中が浅い革靴・パンプスは薄型、スニーカーは標準、サイズ調整やクッション重視なら厚型が目安です。"}, {"q": "厚いインソールを入れると窮屈になりますか？", "a": "靴によっては窮屈になります。元の中敷きを外して入れ替える、薄型を選ぶなどで調整してください。足指が動かせる余裕を残すことが大切です。"}, {"q": "薄型でもアーチサポートはありますか？", "a": "はい、薄型でもアーチサポート設計の製品があります。革靴など中が浅い靴には、薄型でサポート力のあるものが向いています。"}, {"q": "ブーツにはどの厚みのインソールが良いですか？", "a": "内寸に余裕のあるブーツなら標準〜厚手も入りますが、履き口が固定されるタイトなブーツでは厚手は甲の圧迫につながりやすくなります。元の中敷きを外せるかを確認し、外せない場合は薄型が無難です。着脱して実際の窮屈さを確かめながら選ぶことをおすすめします。"}, {"q": "厚すぎるインソールを買ってしまったらどうすればいいですか？", "a": "まず元の中敷きを外して入れ替え、それでもきつい場合はカット対応の製品なら先端を少しずつ削って調整します。改善しなければ無理に使い続けず、そのインソールは内寸に余裕のある別の靴に回し、きつかった靴には薄型を選び直すのが安全です。"}];
 
 const faqStructuredData = {
   "@context": "https://schema.org",
@@ -45,7 +46,7 @@ const breadcrumbStructuredData = {
   ],
 };
 
-const points = [{"t": "中が浅い靴は薄型", "b": "革靴・パンプス・安全靴・スパイクなど内寸が狭い靴は、薄型でアーチサポートのあるものを選ぶことをおすすめします。"}, {"t": "スニーカーは標準", "b": "余裕のあるスニーカーには標準的な厚みが向き、クッションとサポートのバランスが取れます。"}, {"t": "調整・クッション重視は厚型", "b": "靴がぶかぶか・クッションを重視したい場合は厚型が有効。ただし窮屈にならないか確認を。"}];
+const points = [{"t": "中が浅い靴は薄型", "b": "革靴・パンプス・スパイクなど内寸が狭い靴は、薄型でアーチサポートのあるものを選ぶことをおすすめします。"}, {"t": "スニーカーは標準", "b": "余裕のあるスニーカーには標準的な厚みが向き、クッションとサポートのバランスが取れます。"}, {"t": "調整・クッション重視は厚型", "b": "靴がぶかぶか・クッションを重視したい場合は厚型が有効。ただし窮屈にならないか確認を。"}];
 const related = [{"href": "/articles/size-adjustment/", "label": "インソールのサイズ調整"}, {"href": "/articles/business-shoes-insole/", "label": "革靴のインソール"}, {"href": "/articles/pumps-insole/", "label": "パンプスのインソール"}, {"href": "/articles/boots-insole/", "label": "ブーツのインソール"}, {"href": "/articles/safety-shoes-insole/", "label": "安全靴のインソール"}, {"href": "/articles/how-to-choose/", "label": "インソールの選び方"}];
 
 export default function ThicknessGuidePage() {
@@ -69,17 +70,17 @@ export default function ThicknessGuidePage() {
 
         <div className="bg-[#faf7f3] border border-[#e8ded6] rounded-xl p-5 mb-10">
           <p className="font-bold text-[#8a6a4f] text-sm mb-2">この記事の結論</p>
-          <p className="text-sm md:text-base text-gray-800 leading-relaxed">インソールの厚みは、靴の内寸とのバランスで選びます。革靴・パンプス・安全靴・スパイクなど中が浅い靴は薄型、スニーカーは標準、サイズ調整やクッション重視なら厚型が目安です。元の中敷きを外すかどうかも考慮してください。</p>
+          <p className="text-sm md:text-base text-gray-800 leading-relaxed">インソールの厚みは、靴の内寸とのバランスで選びます。革靴・パンプス・スパイクなど中が浅い靴は薄型、スニーカーは標準、サイズ調整やクッション重視なら厚型が目安です。元の中敷きを外すかどうかも考慮してください。</p>
         </div>
 
         <section className="mb-12">
           <h2 className="text-lg md:text-2xl font-bold text-gray-900 border-l-4 border-[#8a6a4f] pl-3 mb-6">厚みで何が変わるのか</h2>
           <p className="text-sm md:text-base text-gray-700 leading-relaxed mb-4">インソールの厚みは、サポート力・クッション性・靴の中の窮屈さに影響します。厚いほどクッションやサイズ調整の効果は高まりますが、靴の中が狭くなり、合わないと窮屈で痛くなります。薄いほど靴を選びませんが、サポートやクッションは控えめになります。</p>
-          <p className="text-sm md:text-base text-gray-700 leading-relaxed mb-4">靴の内寸とのバランスが重要で、中が浅い革靴やパンプス、安全靴には薄型が、余裕のあるスニーカーには標準が向きます。元の中敷きを外して入れ替えれば、その分厚みに余裕が生まれます。</p>
+          <p className="text-sm md:text-base text-gray-700 leading-relaxed mb-4">靴の内寸とのバランスが重要で、中が浅い革靴やパンプスには薄型が、余裕のあるスニーカーには標準が向きます。元の中敷きを外して入れ替えれば、その分厚みに余裕が生まれます。</p>
         </section>
 
         <section className="mb-12">
-          <h2 className="text-lg md:text-2xl font-bold text-gray-900 border-l-4 border-[#8a6a4f] pl-3 mb-6">厚みの選び方の選び方3つのポイント</h2>
+          <h2 className="text-lg md:text-2xl font-bold text-gray-900 border-l-4 border-[#8a6a4f] pl-3 mb-6">インソールの厚みを決める3つのポイント</h2>
           {points.map((p, i) => (
             <div key={p.t} className="bg-white border border-gray-200 rounded-xl p-5 md:p-6 mb-4 shadow-sm">
               <div className="flex items-center gap-3 mb-3">
@@ -104,7 +105,7 @@ export default function ThicknessGuidePage() {
                 </tr>
               </thead>
               <tbody className="text-gray-700">
-                <tr><td className="p-3 border-b border-gray-200 font-medium">薄型</td><td className="p-3 border-b border-gray-200">かさばらず靴を選ばない。クッションやサイズ調整の効果は控えめ。</td><td className="p-3 border-b border-gray-200">革靴・パンプス・安全靴・スパイクなど中が浅い靴。サポートだけ加えたいとき。</td></tr>
+                <tr><td className="p-3 border-b border-gray-200 font-medium">薄型</td><td className="p-3 border-b border-gray-200">かさばりにくい。クッションやサイズ調整の効果は控えめ。</td><td className="p-3 border-b border-gray-200">革靴・パンプス・スパイクなど中が浅い靴。サポートだけ加えたいとき。</td></tr>
                 <tr><td className="p-3 border-b border-gray-200 font-medium">標準</td><td className="p-3 border-b border-gray-200">サポートとクッションのバランスが取りやすい中間的な厚み。</td><td className="p-3 border-b border-gray-200">余裕のあるスニーカー・運動靴。日常使い全般。</td></tr>
                 <tr><td className="p-3 font-medium">厚手</td><td className="p-3">クッション性・サイズ調整効果が高い。靴の中が狭くなりやすい。</td><td className="p-3">ぶかぶかの靴のサイズ調整、衝撃をやわらげたい用途。元の中敷きを外して使うことが多い。</td></tr>
               </tbody>
@@ -146,6 +147,8 @@ export default function ThicknessGuidePage() {
               <p className="text-sm text-gray-700 leading-relaxed">筒で足首まで覆われるため着脱時の確認がしにくく、厚みの失敗に気づきにくい靴です。内寸に余裕のあるワークブーツ系なら標準〜厚手でフィットを高められますが、タイトなブーツでは薄型が無難です。冬用にはクッションと保温を兼ねる素材もあります。詳しくは<Link href="/articles/boots-insole/" className="text-[#8a6a4f] underline">ブーツのインソール</Link>をご覧ください。</p>
             </div>
           </div>
+          <h3 className="text-base md:text-lg font-bold text-gray-900 mb-3">安全靴は厚みで選ばない</h3>
+          <SafetyShoeNotice />
           <p className="text-sm md:text-base text-gray-700 leading-relaxed">どのタイプのインソールが自分に合うか迷う場合は、<Link href="/diagnosis/" className="text-[#8a6a4f] underline font-medium">6つの質問でわかるタイプ診断</Link>も参考にしてください。</p>
         </section>
 

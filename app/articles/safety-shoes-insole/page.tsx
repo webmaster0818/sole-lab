@@ -1,11 +1,12 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import Breadcrumb from "../../components/Breadcrumb";
+import SafetyShoeNotice from "../../components/SafetyShoeNotice";
 
 export const metadata: Metadata = {
-  title: "安全靴のインソールの選び方【2026年】薄型で足の疲れ・痛み対策",
+  title: "安全靴にインソールは入れてよい？中敷き交換のJISの決まりと選び方",
   description:
-    "安全靴で足が疲れる・痛い方へ。中が狭い安全靴に入る薄型インソールの選び方、衝撃吸収・耐久性のポイント、おすすめ3選を解説。工場・建設・物流に。",
+    "安全靴の中敷きは、同じ靴メーカーの同等品への交換に限ると取扱説明書で警告することがJISで決まっています。市販インソールを入れる前の確認点と、足が疲れるときの対処を出典つきで解説。",
   alternates: {
     canonical: "https://sole-laboratory.com/articles/safety-shoes-insole/",
   },
@@ -14,16 +15,16 @@ export const metadata: Metadata = {
 const structuredData = {
   "@context": "https://schema.org",
   "@type": "Article", image: "https://sole-laboratory.com/og-image.png",
-  headline: "安全靴のインソールの選び方｜薄型で足の疲れ・痛みを軽くする",
+  headline: "安全靴にインソールは入れてよい？中敷き交換のJISの決まりと選び方",
   description:
-    "安全靴で足が疲れる・痛い方へ。中が狭い安全靴に入る薄型インソールの選び方、衝撃吸収・耐久性のポイント、おすすめ3選を解説。工場・建設・物流に。",
+    "安全靴の中敷きは、同じ靴メーカーの同等品への交換に限ると取扱説明書で警告することがJISで決まっています。市販インソールを入れる前の確認点と、足が疲れるときの対処を出典つきで解説。",
   author: { "@type": "Organization", name: "ソールラボ 編集部", url: "https://sole-laboratory.com/about/" },
   publisher: { "@type": "Organization", name: "ソールラボ", url: "https://sole-laboratory.com" },
   datePublished: "2026-06-05",
-  dateModified: "2026-06-05",
+  dateModified: "2026-12-25",
 };
 
-const faqs = [{"q": "安全靴に入る薄いインソールはありますか？", "a": "はい、薄型でアーチサポートのあるインソールなら安全靴にも入ります。つま先の保護芯に干渉しないよう、必要なら元の中敷きを外して使ってください。"}, {"q": "安全靴の足の疲れに効果はありますか？", "a": "硬い靴底と硬い床の衝撃を吸収し、アーチを支えることで足裏の疲れ・痛みを軽減する補助になります。"}, {"q": "安全靴の元の中敷きは外すべきですか？", "a": "必ずしも外す必要はありません。インソールを重ねてつま先がきつくなる場合や、保護芯に当たる場合は元の中敷きを外して厚みを調整します。余裕があれば外さずに上に敷いても問題ありません。"}, {"q": "鉄板（踏み抜き防止インソール）入りの安全靴でも使えますか？", "a": "底に踏み抜き防止板が入った安全靴でも、その上に敷く市販インソールは併用できます。ただし元々中の厚みが増えている分、薄型を選ぶか元の中敷きと入れ替えて、つま先やかかとが窮屈にならないか履いてご確認ください。"}, {"q": "どのくらいで交換すべきですか？", "a": "毎日長時間使う現場作業ではへたりやすくなります。交換の目安は商品ごとに異なります（ピットソールの公式ショップは3〜6か月を目安としています）。クッションが薄くなったら効果低下のサインです。"}];
+const faqs = [{"q": "安全靴に市販のインソールを入れてもよいですか？", "a": "JIS規格の安全靴は、中敷きの交換を同じ靴メーカーが供給する同等のものに限ると、取扱説明書で警告することになっています（出典：日本安全靴工業会の資料・2026年12月25日確認）。市販のインソールを入れる前に、靴のメーカーと職場の安全担当者に確認してください。"}, {"q": "元の中敷きを外して入れ替えてもよいですか？", "a": "取り外せる中敷きの安全靴は、中敷きを入れた状態で性能試験をしています。外したまま履かず、替えるときは同じ靴メーカーの同等品を使ってください（出典：日本安全靴工業会の資料・2026年12月25日確認）。"}, {"q": "元の中敷きの上に重ねて敷いてもよいですか？", "a": "重ねると中が狭くなり、つま先部の安全性に影響するおそれがあります。靴のメーカーが認めている場合を除き、重ねて使わないでください。"}, {"q": "静電気対策の安全靴でも使えますか？", "a": "中敷きを替えると、静電気帯電防止の性能が妨げられるおそれがあります。交換は同じ靴メーカーが供給する同等のものに限るとされています（出典：日本安全靴工業会の資料・2026年12月25日確認）。指定品以外は入れず、職場の安全担当者に確認してください。"}, {"q": "中敷きはいつ交換すればよいですか？", "a": "交換の時期は、靴のメーカーと中敷きのメーカーの案内に従ってください。クッションが戻らない、左右で沈み方が違う、表面が破れているときは、早めに状態を確認してください。"}];
 
 const faqStructuredData = {
   "@context": "https://schema.org",
@@ -45,7 +46,7 @@ const breadcrumbStructuredData = {
   ],
 };
 
-const points = [{"t": "保護芯に干渉しない薄型", "b": "安全靴はつま先に保護芯（先芯）が入り中が狭いため、厚すぎるとつま先が窮屈になり保護芯に当たることも。薄型を選ぶか、元の中敷きを外して厚みを調整してください。サイズに余裕がないと逆に足を締め付け、長時間履くと痛みやしびれの原因になります。"}, {"t": "長時間の立ち仕事に向くクッションとアーチ", "b": "コンクリートなど硬い床の上で1日中立つ・歩く作業では、踵への着地衝撃が繰り返し足裏に伝わります。踵（ヒール）部のクッションで衝撃を和らげ、土踏まず（アーチ）を支える設計だと、アーチの落ち込みを防ぎ足裏全体の負担を分散できます。"}, {"t": "汗・蒸れ対策で快適さと衛生を保つ", "b": "安全靴は通気性が低く、長時間履くと内部に汗がこもりがちです。吸湿性のある表面素材や通気を意識したインソールを選び、こまめに乾燥させると、蒸れ・においや皮膚トラブルを抑えやすくなります。"}, {"t": "毎日使える耐久性", "b": "作業現場で毎日長時間使うため、へたりにくい耐久性のある素材を選ぶことをおすすめします。クッションがつぶれてくると衝撃吸収やアーチサポートの効果が落ちます。"}];
+const points = [{"t": "靴の取扱説明書で中敷きの決まりを確かめる", "b": "JIS規格の安全靴には、中敷きの交換についての注意を書いた取扱説明書が付いています。手元にないときは、靴のメーカーに品番を伝えて問い合わせてください。"}, {"t": "同じ靴メーカーの交換用中敷きを探す", "b": "JIS規格の安全靴では、同じ靴メーカーが供給する同等のものに限って交換します。へたった中敷きを新しい純正品に替えるのが、最初に試せる方法です。"}, {"t": "職場の安全担当者に確認する", "b": "会社から支給された靴や、靴の種類が決められている現場では、自分の判断で中敷きを替えないでください。静電靴や導電靴は、とくに確認が必要です。"}, {"t": "靴のサイズと幅を見直す", "b": "足が当たる、かかとが浮くといった不具合は、中敷きではなく靴のサイズや幅が合っていないことも考えられます。合わないときは、靴の交換を職場に相談してください。"}];
 const related = [{"href": "/articles/factory-work-insole/", "label": "工場の立ち仕事インソール"}, {"href": "/articles/security-guard-insole/", "label": "警備員のインソール"}, {"href": "/articles/standing-work/", "label": "立ち仕事のインソール"}, {"href": "/articles/cheap-insole/", "label": "コスパの良いインソール"}];
 
 export default function SafetyShoesPage() {
@@ -63,23 +64,23 @@ export default function SafetyShoesPage() {
             <span className="inline-block bg-[#8a6a4f] text-white text-xs font-bold px-3 py-1 rounded-full">靴タイプ別</span>
             <time dateTime="2026-06-05" className="text-xs text-gray-500">2026年6月5日</time>
           </div>
-          <h1 className="text-xl md:text-3xl lg:text-4xl font-bold text-gray-900 leading-tight mb-4">安全靴のインソールの選び方｜薄型で足の疲れ・痛みを軽くする</h1>
-          <p className="text-sm md:text-base text-gray-700 leading-relaxed">つま先に保護芯の入った安全靴は、底が硬く中敷きも薄いため、長時間履くと足が疲れたり痛くなりがち。中が狭い安全靴に入る薄型インソールで、足裏の負担を軽くしてください。</p>
+          <h1 className="text-xl md:text-3xl lg:text-4xl font-bold text-gray-900 leading-tight mb-4">安全靴にインソールは入れてよい？中敷き交換のJISの決まりと選び方</h1>
+          <p className="text-sm md:text-base text-gray-700 leading-relaxed">つま先に保護芯の入った安全靴は、底が硬く中敷きも薄いため、長時間履くと足が疲れたり痛くなりがち。ただし、JIS規格の安全靴は、中敷きを自由に替えられるわけではありません。入れる前に確かめることを整理します。</p>
         </header>
 
         <div className="bg-[#faf7f3] border border-[#e8ded6] rounded-xl p-5 mb-10">
           <p className="font-bold text-[#8a6a4f] text-sm mb-2">この記事の結論</p>
-          <p className="text-sm md:text-base text-gray-800 leading-relaxed">安全靴には、つま先の保護芯に干渉しない薄型で、衝撃吸収とアーチサポート、毎日の使用に耐える耐久性を備えたインソールが向いています。</p>
+          <p className="text-sm md:text-base text-gray-800 leading-relaxed">JIS規格の安全靴の中敷きは、同じ靴メーカーの同等品に替えるのが決まりです。市販のインソールを入れたいときは、先に靴のメーカーと職場の安全担当者に確認してください。</p>
         </div>
 
         <section className="mb-12">
-          <h2 className="text-lg md:text-2xl font-bold text-gray-900 border-l-4 border-[#8a6a4f] pl-3 mb-6">安全靴で足が疲れる・痛む理由</h2>
-          <p className="text-sm md:text-base text-gray-700 leading-relaxed mb-4">安全靴は安全性を優先した設計で、底が硬く、つま先には保護芯が入っているため中の空間が狭めです。標準の中敷きは薄く硬いことが多く、クッション性とアーチサポートが不足しがちです。</p>
-          <p className="text-sm md:text-base text-gray-700 leading-relaxed mb-4">硬い床での立ち仕事や歩行で足裏のアーチが沈むと、衝撃を吸収できず疲れ・痛みが出やすくなります。薄型のインソールでアーチを支え衝撃を吸収すると、安全靴の弱点を補えます。</p>
+          <h2 className="text-lg md:text-2xl font-bold text-gray-900 border-l-4 border-[#8a6a4f] pl-3 mb-6">安全靴の中敷きを替える前に知っておくこと</h2>
+          <SafetyShoeNotice />
+          <p className="text-sm md:text-base text-gray-700 leading-relaxed mb-4">以前から履いている靴や、JISの表示がない作業用の靴では、扱いが違うことがあります。靴に付いている表示と取扱説明書を確認してください。</p>
         </section>
 
         <section className="mb-12">
-          <h2 className="text-lg md:text-2xl font-bold text-gray-900 border-l-4 border-[#8a6a4f] pl-3 mb-6">安全靴の選び方4つのポイント</h2>
+          <h2 className="text-lg md:text-2xl font-bold text-gray-900 border-l-4 border-[#8a6a4f] pl-3 mb-6">安全靴で足が疲れるときに確かめる4つのこと</h2>
           {points.map((p, i) => (
             <div key={p.t} className="bg-white border border-gray-200 rounded-xl p-5 md:p-6 mb-4 shadow-sm">
               <div className="flex items-center gap-3 mb-3">
@@ -92,30 +93,9 @@ export default function SafetyShoesPage() {
         </section>
 
         <section id="recommend" className="mb-12">
-          <h2 className="text-lg md:text-2xl font-bold text-gray-900 border-l-4 border-[#8a6a4f] pl-3 mb-6">安全靴におすすめのインソール3選</h2>
-          <p className="text-sm md:text-base text-gray-700 leading-relaxed mb-6">安全靴に入る薄型で、衝撃吸収とアーチサポートを両立したインソールが向いています。 詳しい比較は<Link href="/ranking/" className="text-[#8a6a4f] underline font-medium">おすすめランキング</Link>もご覧ください。</p>
-          <div className="overflow-x-auto mb-4">
-            <table className="w-full text-sm border border-gray-200 rounded-xl">
-              <thead>
-                <tr className="bg-[#faf7f3] text-gray-900">
-                  <th className="p-3 text-left border-b border-gray-200">商品</th>
-                  
-                  <th className="p-3 text-left border-b border-gray-200">特徴</th>
-                </tr>
-              </thead>
-              <tbody className="text-gray-700">
-                <tr><td className="p-3 border-b border-gray-200 font-medium"><Link href="/pitsole/" className="text-[#8a6a4f] underline">ピットソール</Link></td><td className="p-3 border-b border-gray-200">特許取得のアーチサポート。累計200万足（2025年4月時点）の実績で安定感。</td></tr>
-                <tr><td className="p-3 border-b border-gray-200 font-medium"><Link href="/runway-cure-sole/" className="text-[#8a6a4f] underline">ランウェイキュアソール</Link></td><td className="p-3 border-b border-gray-200">3点アーチ設計で姿勢サポート。女性向けのM・L2サイズ展開。</td></tr>
-                <tr><td className="p-3 font-medium"><Link href="/slim-up-insole/" className="text-[#8a6a4f] underline">スリムアップインソール</Link></td><td className="p-3">土踏まずをサポートする設計。素材はEVA・ポリエチレン。単品6,980円（税込・公式）。</td></tr>
-              </tbody>
-            </table>
-          </div>
-        </section>
-
-        <section className="mb-12">
-          <h2 className="text-lg md:text-2xl font-bold text-gray-900 border-l-4 border-[#8a6a4f] pl-3 mb-6">安全靴での使い方と注意</h2>
-          <p className="text-sm md:text-base text-gray-700 leading-relaxed mb-4">安全靴に入れる際は、つま先の保護芯に当たらないか、靴を履いてご確認ください。きつい場合は元の中敷きを外して厚みを調整します。</p>
-          <p className="text-sm md:text-base text-gray-700 leading-relaxed mb-4">毎日長時間の使用でへたりやすいため、商品ごとの交換目安（ピットソールの公式ショップは3〜6か月）を参考に交換すると効果を保てます。足裏の痛みが続く場合は受診を。</p>
+          <h2 className="text-lg md:text-2xl font-bold text-gray-900 border-l-4 border-[#8a6a4f] pl-3 mb-6">当サイトで紹介している3商品は安全靴で使えるか</h2>
+          <p className="text-sm md:text-base text-gray-700 leading-relaxed mb-4">当サイトで紹介しているピットソール・ランウェイキュアソール・スリムアップインソールは、公式サイトに安全靴で使えるという記載が見つかりませんでした（2026年12月25日確認）。ピットソールは「中敷きを取り外せるスニーカー・パンプス・革靴」を推奨しています。</p>
+          <p className="text-sm md:text-base text-gray-700 leading-relaxed mb-4">安全靴用としてはおすすめしていません。通勤や普段の靴で使うインソールを探している方は、<Link href="/ranking/" className="text-[#8a6a4f] underline font-medium">おすすめランキング</Link>で3商品の価格とレビューを比べられます。</p>
         </section>
 
         <section className="mb-12">
@@ -132,7 +112,7 @@ export default function SafetyShoesPage() {
 
         <div className="bg-[#8a6a4f] rounded-xl p-6 md:p-8 text-center mb-12">
           <p className="text-white font-bold text-lg mb-2">自分に合うインソールを見つけよう</p>
-          <p className="text-white/90 text-sm mb-5">安全靴の足の疲れ・痛みに。薄型の衝撃吸収インソールを比較することをおすすめします。</p>
+          <p className="text-white/90 text-sm mb-5">通勤や普段の靴で使うインソールは、価格とレビューで比べられます。</p>
           <Link href="/ranking/" className="inline-block bg-white text-[#8a6a4f] font-bold px-6 py-3 rounded-lg hover:bg-[#faf7f3] transition-colors">おすすめインソールランキングを見る</Link>
         </div>
 

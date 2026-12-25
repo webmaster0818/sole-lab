@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import VerificationNote from "../../components/VerificationNote";
 import Link from "next/link";
 import Breadcrumb from "../../components/Breadcrumb";
+import SafetyShoeNotice from "../../components/SafetyShoeNotice";
 
 export const metadata: Metadata = {
   title: "立ち仕事のインソールの選び方｜厚労省の指針と3商品の公式情報",
@@ -30,7 +31,7 @@ const structuredData = {
 
 const FAQS = [
   { q: "立ち仕事用のインソールはどのくらいで効果を実感できますか？", a: "期間の目安は示せません。当サイトで紹介している3商品の公式サイトに、立ち仕事の疲れが軽くなるまでの期間は書かれていません（2026年12月25日確認）。痛みやしびれが続く場合は、インソールで様子を見ずに整形外科で相談してください。" },
-  { q: "安全靴や作業靴にもインソールは入れられますか？", a: "3商品の公式サイトに、安全靴で使えるという記載は見つかりませんでした（2026年12月25日確認）。ピットソールは「中敷きを取り外せるスニーカー・パンプス・革靴」を推奨しています。安全靴や指定の作業靴は、中敷きを替えてよいかを職場と靴のメーカーに確認してください。" },
+  { q: "安全靴や作業靴にもインソールは入れられますか？", a: "3商品の公式サイトに、安全靴で使えるという記載は見つかりませんでした（2026年12月25日確認）。ピットソールは「中敷きを取り外せるスニーカー・パンプス・革靴」を推奨しています。JIS規格の安全靴は、中敷きの交換を同じ靴メーカーの同等品に限るとされています（日本安全靴工業会の資料・同日確認）。替える前に、職場と靴のメーカーに確認してください。" },
   { q: "インソールは毎日洗う必要がありますか？", a: "洗い方は商品で違います。スリムアップインソールは頻繁な水洗いを推奨していません。ランウェイキュアソールは手洗いができます。ピットソールは商品ページで「水洗いは推奨しておりません。固く絞った布で拭き、陰干ししてください。」と案内しています（いずれも2026年12月25日に公式で確認）。" },
   { q: "扁平足でも立ち仕事用インソールは使えますか？", a: "3商品の公式サイトに、扁平足の人の疲れが軽くなるという記載はありません。扁平足で痛みがある場合は、市販のインソールを選ぶ前に整形外科で相談してください。" },
   { q: "インソールの交換時期の目安はどのくらいですか？", a: "商品ごとに違います。ピットソールの公式ショップは3〜6か月を目安としています。ほかの2商品は、公式で交換時期の記載を確認できていません。表面のすり減りやへたりが見えたら交換を検討してください。" },
@@ -172,7 +173,7 @@ export default function StandingWorkPage() {
         <section id="how-to-choose" className="mb-14">
           <h2 className="text-lg md:text-2xl font-bold text-gray-900 border-l-4 border-[#8a6a4f] pl-3 mb-6">立ち仕事用に選ぶ前の3つの確認点</h2>
           <h3 className="text-base md:text-lg font-bold text-gray-900 mb-3">1. 職場で中敷きを替えてよいか</h3>
-          <p className="text-sm md:text-base text-gray-700 leading-relaxed mb-4">安全靴や、会社から支給された靴は、中敷きを替えると本来の性能が変わることがあります。職場の担当者と靴のメーカーに確認してください。</p>
+          <SafetyShoeNotice />
           <h3 className="text-base md:text-lg font-bold text-gray-900 mb-3">2. 靴の中に余裕があるか</h3>
           <p className="text-sm md:text-base text-gray-700 leading-relaxed mb-4">元の中敷きを外せる靴かどうかを先に見ます。ピットソールの公式ショップは、元の中敷きを取り外して使うよう案内しています。重ねる場合は、元の中敷きが薄く、靴にゆとりがあるものに限るとしています。</p>
           <h3 className="text-base md:text-lg font-bold text-gray-900 mb-3">3. 仕事のあとに手入れできるか</h3>

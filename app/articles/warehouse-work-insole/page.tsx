@@ -1,11 +1,12 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import Breadcrumb from "../../components/Breadcrumb";
+import SafetyShoeNotice from "../../components/SafetyShoeNotice";
 
 export const metadata: Metadata = {
   title: "倉庫作業・ピッキングの足の疲れに！インソールの選び方【2026年】歩き回り対策",
   description:
-    "広いコンクリート床の倉庫を一日中歩き回るピッキング・仕分け作業の方へ。長距離歩行と重量物の負担をやわらげるインソールの選び方、安全靴対応、おすすめ3選を解説。",
+    "広いコンクリート床の倉庫を一日中歩き回るピッキング・仕分け作業の方へ。長距離歩行と重量物の負担をやわらげるインソールの選び方、安全靴を履くときの注意点、おすすめ3選を解説。",
   alternates: {
     canonical: "https://sole-laboratory.com/articles/warehouse-work-insole/",
   },
@@ -16,14 +17,14 @@ const structuredData = {
   "@type": "Article", image: "https://sole-laboratory.com/og-image.png",
   headline: "倉庫作業・ピッキングにおすすめのインソール｜コンクリ床の歩き回り対策",
   description:
-    "広いコンクリート床の倉庫を一日中歩き回るピッキング・仕分け作業の方へ。長距離歩行と重量物の負担をやわらげるインソールの選び方、安全靴対応、おすすめ3選を解説。",
+    "広いコンクリート床の倉庫を一日中歩き回るピッキング・仕分け作業の方へ。長距離歩行と重量物の負担をやわらげるインソールの選び方、安全靴を履くときの注意点、おすすめ3選を解説。",
   author: { "@type": "Organization", name: "ソールラボ 編集部", url: "https://sole-laboratory.com/about/" },
   publisher: { "@type": "Organization", name: "ソールラボ", url: "https://sole-laboratory.com" },
   datePublished: "2026-06-13",
-  dateModified: "2026-06-13",
+  dateModified: "2026-12-25",
 };
 
-const faqs = [{"q": "工場用のインソール選びと何が違いますか？", "a": "工場のライン作業は『その場に立ち続ける』負担が中心ですが、倉庫のピッキングは『硬い床を長距離歩く』負担が中心です。倉庫作業では歩行の繰り返し衝撃に耐えるクッション性と、へたりにくさをより重視してください。"}, {"q": "安全靴にも入りますか？", "a": "薄型を選ぶか、元の中敷きを外して入れれば多くの安全靴で使えます。つま先の保護芯に干渉して窮屈にならないか、装着後に必ず確認してください。"}, {"q": "重い荷物を持つ日に足裏が痛くなります。", "a": "荷物のぶん足裏への荷重が増えるためです。アーチサポートで荷重を分散すると負担軽減の補助になりますが、痛みが続く場合は足底腱膜炎などの可能性もあるため整形外科でご相談ください。"}];
+const faqs = [{"q": "工場用のインソール選びと何が違いますか？", "a": "工場のライン作業は『その場に立ち続ける』負担が中心ですが、倉庫のピッキングは『硬い床を長距離歩く』負担が中心です。倉庫作業では歩行の繰り返し衝撃に耐えるクッション性と、へたりにくさをより重視してください。"}, {"q": "安全靴にも入りますか？", "a": "JIS規格の安全靴は、中敷きの交換を同じ靴メーカーが供給する同等のものに限ると、取扱説明書で警告することになっています（出典：日本安全靴工業会の資料・2026年12月25日確認）。市販のインソールを入れる前に、靴のメーカーと職場の安全担当者に確認してください。"}, {"q": "重い荷物を持つ日に足裏が痛くなります。", "a": "荷物のぶん足裏への荷重が増えるためです。アーチサポートで荷重を分散すると負担軽減の補助になりますが、痛みが続く場合は足底腱膜炎などの可能性もあるため整形外科でご相談ください。"}];
 
 const faqStructuredData = {
   "@context": "https://schema.org",
@@ -45,7 +46,7 @@ const breadcrumbStructuredData = {
   ],
 };
 
-const points = [{"t": "長距離歩行に耐える衝撃吸収", "b": "コンクリート床の歩行は一歩ごとの衝撃が大きく、距離が長いほど蓄積します。かかとから足裏全体で衝撃を受け止められるクッション性を重視してください。"}, {"t": "荷重に負けないアーチサポート", "b": "重い荷物を持つと足裏への荷重が増え、アーチが潰れやすくなります。歩行距離が長くても沈み込まない、しっかりした支えのある設計が向いています。"}, {"t": "安全靴に入る厚みと耐久性", "b": "安全靴指定の倉庫では、つま先の保護芯に干渉しない薄型を選ぶか、元の中敷きを外して入れてください。毎日長時間・長距離で使うため、へたりにくさも大切です。"}];
+const points = [{"t": "長距離歩行に耐える衝撃吸収", "b": "コンクリート床の歩行は一歩ごとの衝撃が大きく、距離が長いほど蓄積します。かかとから足裏全体で衝撃を受け止められるクッション性を重視してください。"}, {"t": "荷重に負けないアーチサポート", "b": "重い荷物を持つと足裏への荷重が増え、アーチが潰れやすくなります。歩行距離が長くても沈み込まない、しっかりした支えのある設計が向いています。"}, {"t": "安全靴の指定があるかを確かめる", "b": "安全靴指定の倉庫では、中敷きは同じ靴メーカーの同等品に替えるのが決まりです。指定がない倉庫では、毎日長い距離を歩くため、へたりにくさも見比べてください。"}];
 const related = [{"href": "/articles/factory-work-insole/", "label": "工場の立ち仕事インソール"}, {"href": "/articles/safety-shoes-insole/", "label": "安全靴用インソール"}, {"href": "/articles/standing-work/", "label": "立ち仕事のインソール"}, {"href": "/articles/cheap-insole/", "label": "コスパの良いインソール"}];
 
 export default function WarehouseWorkPage() {
@@ -69,7 +70,7 @@ export default function WarehouseWorkPage() {
 
         <div className="bg-[#faf7f3] border border-[#e8ded6] rounded-xl p-5 mb-10">
           <p className="font-bold text-[#8a6a4f] text-sm mb-2">この記事の結論</p>
-          <p className="text-sm md:text-base text-gray-800 leading-relaxed">倉庫作業・ピッキングには、コンクリート床を歩き続ける衝撃を吸収するクッション性と、歩行距離が長くてもアーチが沈み込まないサポート力を備えたインソールが向いています。安全靴指定の現場では、つま先の芯に干渉しない薄型を選ぶことをおすすめします。</p>
+          <p className="text-sm md:text-base text-gray-800 leading-relaxed">倉庫作業・ピッキングには、コンクリート床を歩き続ける衝撃を吸収するクッション性と、歩行距離が長くてもアーチが沈み込まないサポート力を備えたインソールが向いています。安全靴指定の現場では、市販品を入れる前に靴のメーカーと職場へ確認してください。</p>
         </div>
 
         <section className="mb-12">
@@ -113,8 +114,9 @@ export default function WarehouseWorkPage() {
         </section>
 
         <section className="mb-12">
-          <h2 className="text-lg md:text-2xl font-bold text-gray-900 border-l-4 border-[#8a6a4f] pl-3 mb-6">安全靴での使い方と疲れをためないコツ</h2>
-          <p className="text-sm md:text-base text-gray-700 leading-relaxed mb-4">安全靴に入れる場合は、つま先の保護芯まわりが窮屈にならないか必ず確認し、カットできるタイプでサイズを合わせると失敗しにくい傾向があります。フィットしないと靴の中で足が滑り、長距離歩行ではかえって疲れや靴ずれの原因になります。</p>
+          <h2 className="text-lg md:text-2xl font-bold text-gray-900 border-l-4 border-[#8a6a4f] pl-3 mb-6">安全靴の中敷きの決まりと、疲れをためないコツ</h2>
+          <SafetyShoeNotice />
+          <p className="text-sm md:text-base text-gray-700 leading-relaxed mb-4">安全靴以外の靴では、つま先に余裕が残るかを確認し、カットできるタイプでサイズを合わせます。フィットしないと靴の中で足が滑り、靴ずれの原因になります。</p>
           <p className="text-sm md:text-base text-gray-700 leading-relaxed mb-4">休憩時にふくらはぎと足裏を伸ばすと、歩き回りの疲れがリセットしやすくなります。毎日長距離を歩く使い方ではインソールがへたりやすいため、商品ごとの交換目安（ピットソールの公式ショップは3〜6か月）を参考に交換を。足裏やかかとの痛みが続く場合は我慢せず整形外科を受診してください。</p>
         </section>
 
