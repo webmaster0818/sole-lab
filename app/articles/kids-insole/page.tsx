@@ -25,7 +25,7 @@ const structuredData = {
   author: { "@type": "Organization", name: "ソールラボ 編集部", url: "https://sole-laboratory.com/about/" },
   publisher: { "@type": "Organization", name: "ソールラボ", url: "https://sole-laboratory.com" },
   datePublished: "2026-05-17",
-  dateModified: "2026-07-10",
+  dateModified: "2026-12-26",
 };
 
 const faqStructuredData = {
@@ -246,13 +246,14 @@ export default function KidsInsolePage() {
 
           <div className="bg-white border-2 border-gray-200 rounded-xl p-5 md:p-6 mb-6 shadow-sm relative">
             <span className="absolute -top-3 left-4 bg-gray-700 text-white text-xs font-bold px-3 py-1 rounded-full">おすすめ 5</span>
-            <h3 className="text-base md:text-xl font-bold text-gray-900 mt-2 mb-3">SIDAS（シダス） ジュニアプレー</h3>
-            <p className="text-sm md:text-base text-gray-700 leading-relaxed mb-3">フランスのインソール専門メーカーが開発した子供用スポーツモデルです。軽量で衝撃吸収性に優れ、走る・跳ぶなどの活発な動きをサポートします。サッカーや野球など、スポーツをしているお子さんに特におすすめです。</p>
-            <ul className="text-sm text-gray-700 space-y-1 mb-4">
-              <li className="flex items-start gap-2"><span className="text-[#8a6a4f] font-bold mt-0.5">+</span><span>子供用スポーツ専用設計</span></li>
-              <li className="flex items-start gap-2"><span className="text-[#8a6a4f] font-bold mt-0.5">+</span><span>軽量で動きを妨げない</span></li>
-              <li className="flex items-start gap-2"><span className="text-[#8a6a4f] font-bold mt-0.5">+</span><span>衝撃吸収性に優れ成長中の足を保護</span></li>
+            <h3 className="text-base md:text-xl font-bold text-gray-900 mt-2 mb-3">SIDAS（シダス） コンフォート ジュニア</h3>
+            <p className="text-sm md:text-base text-gray-700 leading-relaxed mb-3">ジュニア専用のモデルです。公式は、大人用より柔らかい立体形状で、靴の中で足が滑りにくいグリップ力があると説明しています。公式通販の価格は4,620円（税込）です。</p>
+            <ul className="text-sm text-gray-700 space-y-1 mb-3">
+              <li className="flex items-start gap-2"><span className="text-[#8a6a4f] font-bold mt-0.5">+</span><span>サイズは17.0〜18.0cm・19.0〜20.0cm・21.0〜22.0cmの3種類</span></li>
+              <li className="flex items-start gap-2"><span className="text-[#8a6a4f] font-bold mt-0.5">+</span><span>つま先の厚みは4.0mm</span></li>
+              <li className="flex items-start gap-2"><span className="text-[#8a6a4f] font-bold mt-0.5">+</span><span>通気性のあるメッシュ素材（公式は抗菌効果も記載）</span></li>
             </ul>
+            <p className="text-xs text-gray-500 leading-relaxed">出典：<a href="https://www.sidas.co.jp/view/item/000000000044" target="_blank" rel="noopener noreferrer" className="text-[#8a6a4f] underline">シダスジャパン公式オンラインショップ</a>（2026年12月26日確認）。シリーズの違いは<Link href="/articles/sidas-comparison/" className="text-[#8a6a4f] underline">シダスのインソールの選び方</Link>にまとめています。</p>
           </div>
 
           <div className="bg-[#faf7f3] border border-[#e8ded6] rounded-lg p-4">

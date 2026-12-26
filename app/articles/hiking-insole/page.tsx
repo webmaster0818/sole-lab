@@ -26,7 +26,7 @@ const structuredData = {
   author: { "@type": "Organization", name: "ソールラボ 編集部", url: "https://sole-laboratory.com/about/" },
   publisher: { "@type": "Organization", name: "ソールラボ", url: "https://sole-laboratory.com" },
   datePublished: "2026-05-17",
-  dateModified: "2026-05-17",
+  dateModified: "2026-12-26",
 };
 
 const faqStructuredData = {
@@ -232,12 +232,13 @@ export default function HikingInsolePage() {
           <div className="bg-white border-2 border-gray-200 rounded-xl p-5 md:p-6 mb-6 shadow-sm relative">
             <span className="absolute -top-3 left-4 bg-gray-700 text-white text-xs font-bold px-3 py-1 rounded-full">おすすめ 4</span>
             <h3 className="text-base md:text-xl font-bold text-gray-900 mt-2 mb-3">SIDAS（シダス） アウトドア3D</h3>
-            <p className="text-sm md:text-base text-gray-700 leading-relaxed mb-3">フランスのインソール専門メーカーが開発したアウトドア専用モデルです。硬質EVAベースに3D形状のアーチサポートを搭載し、重荷を背負った状態でもアーチが潰れません。抗菌防臭加工で連泊の山行でも衛生的に使用できます。</p>
-            <ul className="text-sm text-gray-700 space-y-1 mb-4">
-              <li className="flex items-start gap-2"><span className="text-[#8a6a4f] font-bold mt-0.5">+</span><span>硬質EVAベースで重荷でもアーチが潰れない</span></li>
-              <li className="flex items-start gap-2"><span className="text-[#8a6a4f] font-bold mt-0.5">+</span><span>抗菌防臭加工で連泊縦走にも対応</span></li>
-              <li className="flex items-start gap-2"><span className="text-[#8a6a4f] font-bold mt-0.5">+</span><span>アウトドア専門の設計思想</span></li>
+            <p className="text-sm md:text-base text-gray-700 leading-relaxed mb-3">アウトドア用のモデルです。公式は、クッション性と適度なグリップ力、ボリュームのある厚みを特徴に挙げています。かかとにはソフトEVAパッドを使っています。公式通販の価格は6,600円（税込）です。</p>
+            <ul className="text-sm text-gray-700 space-y-1 mb-3">
+              <li className="flex items-start gap-2"><span className="text-[#8a6a4f] font-bold mt-0.5">+</span><span>サイズはXS（22.0cm）〜XL（29.5cm）の5種類</span></li>
+              <li className="flex items-start gap-2"><span className="text-[#8a6a4f] font-bold mt-0.5">+</span><span>つま先の厚みは4.0mm</span></li>
+              <li className="flex items-start gap-2"><span className="text-[#8a6a4f] font-bold mt-0.5">+</span><span>前足部に通気口があり、表面はマイクロファイバー</span></li>
             </ul>
+            <p className="text-xs text-gray-500 leading-relaxed">出典：<a href="https://www.sidas.co.jp/view/item/000000000012" target="_blank" rel="noopener noreferrer" className="text-[#8a6a4f] underline">シダスジャパン公式オンラインショップ</a>（2026年12月26日確認）。シリーズの違いは<Link href="/articles/sidas-comparison/" className="text-[#8a6a4f] underline">シダスのインソールの選び方</Link>にまとめています。</p>
           </div>
 
           <div className="bg-white border-2 border-gray-200 rounded-xl p-5 md:p-6 mb-6 shadow-sm relative">

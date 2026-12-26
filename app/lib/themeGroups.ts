@@ -117,7 +117,7 @@ export const themeGroups: { name: string; items: ThemeItem[] }[] = [
       },
       {
         "href": "/articles/sidas-comparison/",
-        "title": "シダスのインソールはどんな人向け？ダイエット目的との使い分けガイド"
+        "title": "シダスのインソールの選び方｜4シリーズの違いと用途別の価格・サイズ"
       },
       {
         "href": "/articles/sorbo-comparison/",

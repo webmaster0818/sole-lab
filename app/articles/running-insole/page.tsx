@@ -32,7 +32,7 @@ const structuredData = {
     url: "https://sole-laboratory.com",
   },
   datePublished: "2026-05-17",
-  dateModified: "2026-05-17",
+  dateModified: "2026-12-26",
 };
 
 const faqStructuredData = {
@@ -429,26 +429,14 @@ export default function RunningInsolePage() {
             <span className="absolute -top-3 left-4 bg-gray-700 text-white text-xs font-bold px-3 py-1 rounded-full">
               おすすめ 4
             </span>
-            <h3 className="text-base md:text-xl font-bold text-gray-900 mt-2 mb-3">
-              SIDAS（シダス） ラン3Dプロテクト
-            </h3>
-            <p className="text-sm md:text-base text-gray-700 leading-relaxed mb-3">
-              フランスのインソール専門メーカーSIDASが開発したランニング専用モデルです。かかと部分にジェルパッドを搭載し、着地時の衝撃を効率的に吸収。3D形状が足裏にフィットし、長距離走でも安定した走りをサポートします。ランニング専用に開発された製品だけあり、走行時の安定感は抜群です。
-            </p>
-            <ul className="text-sm text-gray-700 space-y-1 mb-4">
-              <li className="flex items-start gap-2">
-                <span className="text-[#8a6a4f] font-bold mt-0.5">+</span>
-                <span>かかとのジェルパッドで着地衝撃を効率的に吸収</span>
-              </li>
-              <li className="flex items-start gap-2">
-                <span className="text-[#8a6a4f] font-bold mt-0.5">+</span>
-                <span>3D形状で足裏へのフィット感が高い</span>
-              </li>
-              <li className="flex items-start gap-2">
-                <span className="text-[#8a6a4f] font-bold mt-0.5">+</span>
-                <span>ランニング専門メーカーの知見を凝縮した設計</span>
-              </li>
+            <h3 className="text-base md:text-xl font-bold text-gray-900 mt-2 mb-3">SIDAS（シダス） ラン3DプロテクトJP</h3>
+            <p className="text-sm md:text-base text-gray-700 leading-relaxed mb-3">ランニング用のモデルです。公式は、安定感と衝撃吸収を求めるランナー向けと案内しています。かかとに大きめのジェルクッション、前足部に軽量クッション素材を使っています。公式通販の価格は6,600円（税込）です。</p>
+            <ul className="text-sm text-gray-700 space-y-1 mb-3">
+              <li className="flex items-start gap-2"><span className="text-[#8a6a4f] font-bold mt-0.5">+</span><span>サイズはXS（22.0cm）〜XL（29.5cm）の5種類</span></li>
+              <li className="flex items-start gap-2"><span className="text-[#8a6a4f] font-bold mt-0.5">+</span><span>つま先の厚みは3.5mm</span></li>
+              <li className="flex items-start gap-2"><span className="text-[#8a6a4f] font-bold mt-0.5">+</span><span>TPUシェルがかかととアーチを支える構造</span></li>
             </ul>
+            <p className="text-xs text-gray-500 leading-relaxed">出典：<a href="https://www.sidas.co.jp/view/item/000000000005" target="_blank" rel="noopener noreferrer" className="text-[#8a6a4f] underline">シダスジャパン公式オンラインショップ</a>（2026年12月26日確認）。シリーズの違いは<Link href="/articles/sidas-comparison/" className="text-[#8a6a4f] underline">シダスのインソールの選び方</Link>にまとめています。</p>
           </div>
 
           {/* Product 5 */}

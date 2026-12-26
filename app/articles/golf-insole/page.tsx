@@ -33,7 +33,7 @@ const structuredData = {
     url: "https://sole-laboratory.com",
   },
   datePublished: "2026-05-17",
-  dateModified: "2026-12-18",
+  dateModified: "2026-12-26",
 };
 
 const faqStructuredData = {
@@ -283,14 +283,13 @@ export default function GolfInsolePage() {
           <div className="bg-white border-2 border-gray-200 rounded-xl p-5 md:p-6 mb-6 shadow-sm relative">
             <span className="absolute -top-3 left-4 bg-gray-700 text-white text-xs font-bold px-3 py-1 rounded-full">おすすめ 4</span>
             <h3 className="text-base md:text-xl font-bold text-gray-900 mt-2 mb-3">SIDAS（シダス） ゴルフ3D</h3>
-            <p className="text-sm md:text-base text-gray-700 leading-relaxed mb-3">
-              フランスのインソール専門メーカーが開発したゴルフ専用モデルです。踏ん張り時の安定性を重視した設計で、スイング中の足のブレを最小限に抑えます。3D形状が足裏に密着し、長時間のラウンドでも快適さが持続します。
-            </p>
-            <ul className="text-sm text-gray-700 space-y-1 mb-4">
-              <li className="flex items-start gap-2"><span className="text-[#8a6a4f] font-bold mt-0.5">+</span><span>ゴルフ専用設計でスイング安定性に特化</span></li>
-              <li className="flex items-start gap-2"><span className="text-[#8a6a4f] font-bold mt-0.5">+</span><span>3D形状で足裏全体に密着</span></li>
-              <li className="flex items-start gap-2"><span className="text-[#8a6a4f] font-bold mt-0.5">+</span><span>インソール専門メーカーの技術力</span></li>
+            <p className="text-sm md:text-base text-gray-700 leading-relaxed mb-3">ゴルフ用のモデルです。公式は、母指球部のパッドと、かかととアーチを支えるナイロンのサポートパーツを特徴に挙げています。公式通販の価格は6,270円（税込）です。</p>
+            <ul className="text-sm text-gray-700 space-y-1 mb-3">
+              <li className="flex items-start gap-2"><span className="text-[#8a6a4f] font-bold mt-0.5">+</span><span>サイズはXS（22.0cm）〜XL（29.5cm）の5種類</span></li>
+              <li className="flex items-start gap-2"><span className="text-[#8a6a4f] font-bold mt-0.5">+</span><span>つま先の厚さは4.0mm</span></li>
+              <li className="flex items-start gap-2"><span className="text-[#8a6a4f] font-bold mt-0.5">+</span><span>表面は通気性とグリップ性のあるメッシュ</span></li>
             </ul>
+            <p className="text-xs text-gray-500 leading-relaxed">出典：<a href="https://www.sidas.co.jp/view/item/000000000015" target="_blank" rel="noopener noreferrer" className="text-[#8a6a4f] underline">シダスジャパン公式オンラインショップ</a>（2026年12月26日確認）。シリーズの違いは<Link href="/articles/sidas-comparison/" className="text-[#8a6a4f] underline">シダスのインソールの選び方</Link>にまとめています。</p>
           </div>
 
           {/* Product 5 */}

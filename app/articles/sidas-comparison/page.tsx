@@ -4,9 +4,9 @@ import Breadcrumb from "../../components/Breadcrumb";
 
 import ThemeArticles from "../../components/ThemeArticles";
 export const metadata: Metadata = {
-  title: "シダスのインソールはどんな人向け？【2026年】ダイエット目的との使い分けを解説",
+  title: "シダスのインソールの選び方｜シリーズの違い・用途別の価格・サイズ【公式確認】",
   description:
-    "フランス発のインソールブランド「シダス（SIDAS）」はどんな人向け？公式情報に基づく熱成型カスタムやスポーツ別ラインの特徴と、ダイエット・ボディメイク目的のインソールとの目的の違いを中立に解説。",
+    "シダス（SIDAS）のインソールの選び方を、公式通販の記載をもとに整理。3D・3Feet・MAXプロテクト・フラッシュフィットの4シリーズの違い、普段履き・ランニング・革靴など用途別の価格、サイズの合わせ方、30日保証の条件をまとめました（2026年12月確認）。",
   alternates: {
     canonical: "https://sole-laboratory.com/articles/sidas-comparison/",
   },
@@ -15,16 +15,41 @@ export const metadata: Metadata = {
 const structuredData = {
   "@context": "https://schema.org",
   "@type": "Article", image: "https://sole-laboratory.com/og-image.png",
-  headline: "シダスのインソールはどんな人向け？ダイエット目的との使い分けガイド",
+  headline: "シダスのインソールの選び方｜4シリーズの違いと用途別の価格・サイズ",
   description:
-    "フランス発のインソールブランド「シダス（SIDAS）」はどんな人向け？公式情報に基づく熱成型カスタムやスポーツ別ラインの特徴と、ダイエット・ボディメイク目的のインソールとの目的の違いを中立に解説。",
+    "シダス（SIDAS）のインソールの選び方を、公式通販の記載をもとに整理。3D・3Feet・MAXプロテクト・フラッシュフィットの4シリーズの違い、普段履き・ランニング・革靴など用途別の価格、サイズの合わせ方、30日保証の条件をまとめました（2026年12月確認）。",
   author: { "@type": "Organization", name: "ソールラボ 編集部", url: "https://sole-laboratory.com/about/" },
   publisher: { "@type": "Organization", name: "ソールラボ", url: "https://sole-laboratory.com" },
   datePublished: "2026-06-13",
-  dateModified: "2026-06-13",
+  dateModified: "2026-12-26",
 };
 
-const faqs = [{"q": "シダスのインソールはダイエット向きですか？", "a": "シダスは公式情報上、スポーツでのパフォーマンスや快適さ、足型へのフィットを軸にしたブランドです（2026年6月参照）。ダイエット・ボディメイクを主目的にするなら、姿勢・歩行サポートを軸に設計された専用インソールのほうが目的に合致します。"}, {"q": "シダスはどんな人に向いていますか？", "a": "スキー・ランニング・アウトドアなど特定のスポーツで、足型に合ったフィットとパフォーマンスを求める方に向くブランドです。熱成型によるカスタムが代表的な特徴です。"}, {"q": "シダスとピットソールはどちらが良いですか？", "a": "優劣ではなく目的の違いで選ぶことをおすすめします。競技シーンのフィット・サポートが目的ならシダス、日常の歩行・姿勢からボディメイクしたいならピットソールのような設計が目的に合います。"}, {"q": "シダスの熱成型インソールとは何ですか？", "a": "熱を加えて足の形に合わせて成型するシダスの代表的な技術で、公式情報では世界で初めて熱成型インソールを開発したブランドと紹介されています。詳細は公式サイト・取扱店で確認してください。"}, {"q": "スポーツ用インソールでもダイエット効果は期待できますか？", "a": "スポーツ用は競技時のフィットや安定を目的に設計されており、ボディメイク目的とは設計思想が異なります。日常の歩行で姿勢・歩行バランスを整えたい場合は、その目的で設計された製品を選ぶのが近道です。"}];
+const faqs = [
+  {
+    "q": "シダスで最初に選ぶならどのモデルですか？",
+    "a": "公式のよくあるご質問では、普段使いの1足目として「コンフォート3D」と「クッション3D」が案内されています。公式通販の価格はコンフォート3Dが5,170円、クッション3D V2が6,270円です（税込・2026年12月26日確認）。"
+  },
+  {
+    "q": "シダスのサイズはどう選びますか？",
+    "a": "公式は、シューズのサイズと同じものを選ぶよう案内しています。メーカーや靴の種類でサイズが多少異なる場合があるため、自分の足に合った靴を履いていることが前提です。"
+  },
+  {
+    "q": "シダスの熱成形（フラッシュフィット）は自分でできますか？",
+    "a": "公式は自分で成形することを推奨しておらず、購入した販売店での成形を案内しています。ネットで購入したインソールの持ち込み成形も、基本的に受け付けていないとしています。成形を希望する場合は、店舗での購入を検討してください。"
+  },
+  {
+    "q": "シダスのインソールは試してから返品できますか？",
+    "a": "公式通販には、3Dインソールと3フィート・インソールを対象にした30日保証があります（購入日から30日以内にメールで連絡）。ほかのシリーズは対象外で、イメージ違いやサイズ違いによる返品・交換は、到着後7日以内の未使用・未開封品に限られます。セール品など、対象外と明記された商品もあります。"
+  },
+  {
+    "q": "シダスのインソールは洗えますか？",
+    "a": "公式は、汚れた場合は石けん水で洗い、陰干しするよう案内しています。60〜70℃程度で変形や剥離のおそれがあるため、熱をかけて乾燥させることは避けてください。"
+  },
+  {
+    "q": "シダスのインソールはダイエット用ですか？",
+    "a": "公式は、スポーツや日常生活での快適さとパフォーマンス、トラブル予防のための製品と説明しています。確認した公式ページ（シダスについて・インソール一覧・よくあるご質問）に、体重や体型の変化についての記載はありませんでした。"
+  }
+];
 
 const faqStructuredData = {
   "@context": "https://schema.org",
@@ -42,12 +67,28 @@ const breadcrumbStructuredData = {
   itemListElement: [
     { "@type": "ListItem", position: 1, name: "ホーム", item: "https://sole-laboratory.com/" },
     { "@type": "ListItem", position: 2, name: "記事一覧", item: "https://sole-laboratory.com/articles/" },
-    { "@type": "ListItem", position: 3, name: "シダスと比較検討するとき", item: "https://sole-laboratory.com/articles/sidas-comparison/" },
+    { "@type": "ListItem", position: 3, name: "シダスの選び方", item: "https://sole-laboratory.com/articles/sidas-comparison/" },
   ],
 };
 
-const points = [{"t": "競技用か、毎日のボディメイク用かを分ける", "b": "スキーやランニングなど特定競技でのフィット・パフォーマンスを求めるならシダスのようなスポーツ特化ブランドが候補です。日常の歩行や通勤でボディメイク習慣を作るのが目的なら、姿勢・歩行サポート軸の設計が目的に合います。"}, {"t": "フィッティングにかけられる手間で選ぶ", "b": "熱成型カスタムは足型に合わせられる反面、取扱店でのフィッティングなど一定の手間がかかります。手軽に始めたい場合は、サイズを選んで靴に入れるだけのタイプから試すのも一つの方法です。"}, {"t": "使う靴とシーンを具体的にイメージする", "b": "競技シューズに入れるのか、毎日のスニーカーやビジネスシューズに入れるのかで最適解は変わります。使う時間が最も長い靴を基準に選ぶと、目的とのズレが起きにくくなります。"}];
-const related = [{"href": "/articles/sports-vs-diet/", "label": "スポーツ用とダイエット用インソールの違い"}, {"href": "/articles/ski-snowboard-insole/", "label": "スキー・スノボ向けインソール"}, {"href": "/articles/running-insole/", "label": "ランニング用インソールの選び方"}, {"href": "/articles/how-to-choose/", "label": "失敗しないインソールの選び方"}];
+// 公式通販（www.sidas.co.jp）を2026年12月26日に確認。価格はインソール一覧ページの税込表示
+const series = [
+  { n: "MAXプロテクト", f: "衝撃吸収に特化したエントリーモデル。サポート力はやや低め", m: "不要", p: "2,530〜3,300円" },
+  { n: "3D", f: "スポーツや用途別にモデルが多い。適度なアーチサポート", m: "不要", p: "5,170〜7,700円" },
+  { n: "3Feet（3フィート）", f: "アーチの高さをハイ・ミドル・ローの3種から選べる", m: "不要", p: "7,590円" },
+  { n: "フラッシュフィット", f: "専用のマシンで足型に合わせて熱成形できる", m: "店頭で可能（別途成形料がかかる場合あり）", p: "店舗・モデルにより異なるため公式で確認" },
+];
+const uses = [
+  { u: "普段履き・はじめての1足", m: "コンフォート3D／クッション3D V2", p: "5,170円／6,270円" },
+  { u: "ウォーキング・街歩き", m: "ウォーク3D／ウォークスリム3D", p: "各5,720円" },
+  { u: "革靴・パンプス", m: "シティプラス／シティプラス レディ／ウォークスリム3D", p: "8,690円／8,690円／5,720円" },
+  { u: "ランニング", m: "ラン3DプロテクトJP／ラン3DセンスJP／ランプラス", p: "6,600円／6,600円／11,110円" },
+  { u: "登山・アウトドア", m: "アウトドア3D", p: "6,600円" },
+  { u: "ゴルフ", m: "ゴルフ3D／ゴルフプラス", p: "6,270円／10,560円" },
+  { u: "スキー・スノーボード", m: "ウインター3Dパフォーマンス／ウインタープラス プロ・スリム", p: "7,700円／各11,110円" },
+  { u: "子ども", m: "コンフォート ジュニア", p: "4,620円" },
+];
+const related = [{"href": "/articles/sports-vs-diet/", "label": "スポーツ用とダイエット用インソールの違い"}, {"href": "/articles/ski-snowboard-insole/", "label": "スキー・スノボ向けインソール"}, {"href": "/articles/running-insole/", "label": "ランニング用インソールの選び方"}, {"href": "/articles/how-to-choose/", "label": "インソールの選び方"}];
 
 export default function SidasComparisonPage() {
   return (
@@ -56,68 +97,86 @@ export default function SidasComparisonPage() {
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqStructuredData) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbStructuredData) }} />
 
-      <Breadcrumb items={[{ label: "記事一覧", href: "/articles/" }, { label: "シダスと比較検討するとき" }]} />
+      <Breadcrumb items={[{ label: "記事一覧", href: "/articles/" }, { label: "シダスの選び方" }]} />
 
       <article className="max-w-3xl mx-auto px-4 py-8 md:py-12">
         <header className="mb-8">
           <div className="flex items-center gap-2 mb-4">
             <span className="inline-block bg-[#8a6a4f] text-white text-xs font-bold px-3 py-1 rounded-full">購入ガイド</span>
-            <time dateTime="2026-06-13" className="text-xs text-gray-500">2026年6月13日</time>
+            <time dateTime="2026-06-13" className="text-xs text-gray-500">2026年6月13日（最終更新：2026年12月26日）</time>
           </div>
-          <h1 className="text-xl md:text-3xl lg:text-4xl font-bold text-gray-900 leading-tight mb-4">シダスのインソールはどんな人向け？ダイエット目的との使い分けガイド</h1>
-          <p className="text-sm md:text-base text-gray-700 leading-relaxed">スキーやランニングのショップでよく見かける「シダス（SIDAS）」。フランス発のインソールブランドとして世界的に知られていますが、ダイエット・ボディメイク目的の場合はどう考えればよいのでしょうか。公式情報に基づく特徴と使い分けを整理します。</p>
+          <h1 className="text-xl md:text-3xl lg:text-4xl font-bold text-gray-900 leading-tight mb-4">シダスのインソールの選び方｜4シリーズの違いと用途別の価格・サイズ</h1>
+          <p className="text-sm md:text-base text-gray-700 leading-relaxed">シダス（SIDAS）は用途別にモデルが多く、公式通販だけで39件のインソールが並んでいます。公式の説明をもとに、シリーズの違い・用途別の価格・サイズの合わせ方・保証の条件を整理しました。</p>
         </header>
 
         <div className="bg-[#faf7f3] border border-[#e8ded6] rounded-xl p-5 mb-10">
           <p className="font-bold text-[#8a6a4f] text-sm mb-2">この記事の結論</p>
-          <p className="text-sm md:text-base text-gray-800 leading-relaxed">シダスは1975年にフランスで生まれ、熱成型による足型フィットとスポーツ別ラインナップを得意とするスポーツインソールの世界的ブランドです。一方、当サイトの3製品は姿勢・歩行サポートによるボディメイクを軸にしています。競技パフォーマンスや足型フィットを求めるならシダス、日常の歩行で姿勢・ボディメイクを狙うなら専用設計品と、目的で使い分けてください。</p>
+          <p className="text-sm md:text-base text-gray-800 leading-relaxed">はじめての1足は、公式が普段使い向けに挙げる「コンフォート3D」（5,170円）か「クッション3D V2」（6,270円）が候補です。サイズは靴のサイズと同じものを選びます。アーチの高さから選びたい場合は3Feet、足型に合わせて成形したい場合はフラッシュフィットを店頭で購入します。30日保証の対象は3Dと3Feetだけです（価格は税込・2026年12月26日確認）。</p>
         </div>
 
-        <section className="mb-12">
-          <h2 className="text-lg md:text-2xl font-bold text-gray-900 border-l-4 border-[#8a6a4f] pl-3 mb-6">シダスとはどんなブランド？（公式情報まとめ）</h2>
-          <p className="text-sm md:text-base text-gray-700 leading-relaxed mb-4">シダス（SIDAS)は1975年にフランスで誕生したインソールブランドで、スキー競技者の足のサポートから始まり、世界で初めて熱成型によるインソールを開発したとされています（出典：シダスジャパン公式プレスリリース・公式サイト、2026年6月参照）。現在は世界45か国以上で販売され、日本ではシダスジャパン株式会社が展開しています。</p>
-          <p className="text-sm md:text-base text-gray-700 leading-relaxed mb-4">公式サイトでは「様々なスポーツ、様々な日常生活で快適さとパフォーマンス、トラブル予防を実現する足周り360°のプロダクト」と説明されており、スキー・ランニング・アウトドアなどスポーツ別のラインナップや、熱成型で足型に合わせるカスタムインソールが特徴です。トップアスリートのサポート実績も公式に紹介されています。</p>
-          <p className="text-sm md:text-base text-gray-700 leading-relaxed mb-4">まとめると、シダスの得意領域は「スポーツでのパフォーマンスと足型へのフィット」。競技シーンで足をしっかり支えたい方に向けたブランド展開といえます。</p>
-        </section>
-
-        <section className="mb-12">
-          <h2 className="text-lg md:text-2xl font-bold text-gray-900 border-l-4 border-[#8a6a4f] pl-3 mb-6">シダスと比較検討するときの選び方3つのポイント</h2>
-          {points.map((p, i) => (
-            <div key={p.t} className="bg-white border border-gray-200 rounded-xl p-5 md:p-6 mb-4 shadow-sm">
-              <div className="flex items-center gap-3 mb-3">
-                <span className="flex-shrink-0 w-8 h-8 bg-[#8a6a4f] text-white rounded-full flex items-center justify-center text-sm font-bold">{i + 1}</span>
-                <h3 className="text-base md:text-lg font-bold text-gray-900">{p.t}</h3>
-              </div>
-              <p className="text-sm md:text-base text-gray-700 leading-relaxed">{p.b}</p>
-            </div>
-          ))}
-        </section>
-
-        <section id="recommend" className="mb-12">
-          <h2 className="text-lg md:text-2xl font-bold text-gray-900 border-l-4 border-[#8a6a4f] pl-3 mb-6">シダスと比較検討するときにおすすめのインソール3選</h2>
-          <p className="text-sm md:text-base text-gray-700 leading-relaxed mb-6">日常の歩行でボディメイクを狙うなら、姿勢・歩行サポートを軸に設計された以下の3製品が当サイトの比較対象です。 詳しい比較は<Link href="/ranking/" className="text-[#8a6a4f] underline font-medium">おすすめランキング</Link>もご覧ください。</p>
+        <section id="series" className="mb-12">
+          <h2 className="text-lg md:text-2xl font-bold text-gray-900 border-l-4 border-[#8a6a4f] pl-3 mb-6">4つのシリーズの違い</h2>
+          <p className="text-sm md:text-base text-gray-700 leading-relaxed mb-4">公式のよくあるご質問では、シダスのインソールは次の4シリーズに分けて説明されています。フラッシュフィット以外は、成形せずにそのまま靴に入れて使えます。</p>
           <div className="overflow-x-auto mb-4">
-            <table className="w-full text-sm border border-gray-200 rounded-xl">
-              <thead>
-                <tr className="bg-[#faf7f3] text-gray-900">
-                  <th className="p-3 text-left border-b border-gray-200">商品</th>
-                  
-                  <th className="p-3 text-left border-b border-gray-200">特徴</th>
-                </tr>
-              </thead>
+            <table className="w-full min-w-[560px] text-sm border border-gray-200">
+              <thead><tr className="bg-[#faf7f3] text-gray-900"><th className="p-3 text-left border-b border-gray-200">シリーズ</th><th className="p-3 text-left border-b border-gray-200">特徴（公式の説明）</th><th className="p-3 text-left border-b border-gray-200">成形</th><th className="p-3 text-left border-b border-gray-200">公式通販の価格帯（税込）</th></tr></thead>
               <tbody className="text-gray-700">
-                <tr><td className="p-3 border-b border-gray-200 font-medium"><Link href="/pitsole/" className="text-[#8a6a4f] underline">ピットソール</Link></td><td className="p-3 border-b border-gray-200">特許取得のアーチサポート。累計200万足（2025年4月時点）の実績で安定感。</td></tr>
-                <tr><td className="p-3 border-b border-gray-200 font-medium"><Link href="/runway-cure-sole/" className="text-[#8a6a4f] underline">ランウェイキュアソール</Link></td><td className="p-3 border-b border-gray-200">3点アーチ設計で姿勢サポート。女性向けのM・L2サイズ展開。</td></tr>
-                <tr><td className="p-3 font-medium"><Link href="/slim-up-insole/" className="text-[#8a6a4f] underline">スリムアップインソール</Link></td><td className="p-3">土踏まずをサポートする設計。素材はEVA・ポリエチレン。単品6,980円（税込・公式）。</td></tr>
+                {series.map((r) => (
+                  <tr key={r.n}><td className="p-3 border-b border-gray-200 font-medium">{r.n}</td><td className="p-3 border-b border-gray-200">{r.f}</td><td className="p-3 border-b border-gray-200">{r.m}</td><td className="p-3 border-b border-gray-200">{r.p}</td></tr>
+                ))}
               </tbody>
             </table>
           </div>
+          <p className="text-sm md:text-base text-gray-700 leading-relaxed mb-4">このほか、オリジナルのインソールを作るカスタムシリーズもあります。価格帯は、インソール一覧に商品名でシリーズが分かる商品だけをもとにしており、セール品は除いています。</p>
+          <p className="text-xs text-gray-500 leading-relaxed">出典：シダスジャパン公式オンラインショップ <a href="https://www.sidas.co.jp/view/page/faq" target="_blank" rel="noopener noreferrer" className="text-[#8a6a4f] underline">よくあるご質問</a>・<a href="https://www.sidas.co.jp/view/category/ct24" target="_blank" rel="noopener noreferrer" className="text-[#8a6a4f] underline">インソール一覧</a>（2026年12月26日確認）</p>
         </section>
 
-        <section className="mb-12">
-          <h2 className="text-lg md:text-2xl font-bold text-gray-900 border-l-4 border-[#8a6a4f] pl-3 mb-6">シダスと当サイト紹介製品の使い分け</h2>
-          <p className="text-sm md:text-base text-gray-700 leading-relaxed mb-4">シダスはスポーツ・競技シーンの足のサポートを得意とするブランド、当サイトの3製品は日常の歩行・姿勢からのボディメイクを軸にした製品で、目的が異なります。競技用シューズにはスポーツ特化型、毎日履く靴にはボディメイク向けと、シーンごとの使い分けが現実的です。</p>
-          <p className="text-sm md:text-base text-gray-700 leading-relaxed mb-4">ダイエット目的でインソールを選ぶ際の考え方は、スポーツ用との違いを整理した記事でも詳しく解説しています。自分の目的を先に決めてから製品を絞り込んでください。</p>
+        <section id="uses" className="mb-12">
+          <h2 className="text-lg md:text-2xl font-bold text-gray-900 border-l-4 border-[#8a6a4f] pl-3 mb-6">用途別のモデルと価格</h2>
+          <p className="text-sm md:text-base text-gray-700 leading-relaxed mb-4">公式通販のインソール一覧に載っている主なモデルを、用途ごとに並べました。靴の厚みやゆとり、足のボリュームによっても合うモデルは変わると公式は説明しています。</p>
+          <div className="overflow-x-auto mb-4">
+            <table className="w-full min-w-[560px] text-sm border border-gray-200">
+              <thead><tr className="bg-[#faf7f3] text-gray-900"><th className="p-3 text-left border-b border-gray-200">用途</th><th className="p-3 text-left border-b border-gray-200">主なモデル</th><th className="p-3 text-left border-b border-gray-200">価格（税込）</th></tr></thead>
+              <tbody className="text-gray-700">
+                {uses.map((r) => (
+                  <tr key={r.u}><td className="p-3 border-b border-gray-200 font-medium">{r.u}</td><td className="p-3 border-b border-gray-200">{r.m}</td><td className="p-3 border-b border-gray-200">{r.p}</td></tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+          <p className="text-xs text-gray-500 leading-relaxed">出典：シダスジャパン公式オンラインショップ <a href="https://www.sidas.co.jp/view/category/ct24" target="_blank" rel="noopener noreferrer" className="text-[#8a6a4f] underline">インソール一覧</a>・<a href="https://www.sidas.co.jp/view/page/faq" target="_blank" rel="noopener noreferrer" className="text-[#8a6a4f] underline">よくあるご質問</a>（2026年12月26日確認）</p>
+        </section>
+
+        <section id="size" className="mb-12">
+          <h2 className="text-lg md:text-2xl font-bold text-gray-900 border-l-4 border-[#8a6a4f] pl-3 mb-6">サイズの選び方</h2>
+          <p className="text-sm md:text-base text-gray-700 leading-relaxed mb-4">インソールのサイズは、シューズのサイズと同じものを選びます。メーカーや靴の種類によってサイズが多少異なる場合があるため、公式は自分の足に合ったサイズの靴を使うことが重要だと案内しています。</p>
+          <p className="text-sm md:text-base text-gray-700 leading-relaxed mb-4">ウォーク3D・ゴルフ3D・アウトドア3D・ラン3DプロテクトJPのサイズ表記は、XS（22.0〜23.0cm）・S（23.5〜24.5cm）・M（25.0〜26.5cm）・L（27.0〜28.0cm）・XL（28.5〜29.5cm）です。コンフォート ジュニアは17.0〜22.0cmを3サイズに分けています。モデルによって展開が違う場合があるため、購入前に商品ページで確認してください。</p>
+          <p className="text-sm md:text-base text-gray-700 leading-relaxed mb-4">土踏まずが低めで当たりが心配な方には、公式は「3フィート・LOW」か、販売店で調整できるフラッシュフィットを挙げています。スキーブーツの場合は、ラスト幅98mm以下ならウインタープラス スリムが基本の目安です。</p>
+          <p className="text-xs text-gray-500 leading-relaxed">出典：シダスジャパン公式オンラインショップ <a href="https://www.sidas.co.jp/view/page/faq" target="_blank" rel="noopener noreferrer" className="text-[#8a6a4f] underline">よくあるご質問</a>（2026年12月26日確認）</p>
+        </section>
+
+        <section id="warranty" className="mb-12">
+          <h2 className="text-lg md:text-2xl font-bold text-gray-900 border-l-4 border-[#8a6a4f] pl-3 mb-6">買う前に確認したい保証・返品の条件</h2>
+          <ul className="list-disc pl-5 space-y-2 text-sm md:text-base text-gray-700 leading-relaxed mb-4">
+            <li>30日保証：対象は3Dインソールと3フィート・インソール。購入日から30日以内に連絡すると返金または交換。ほかのシリーズは対象外</li>
+            <li>店舗で購入した場合：レシートと商品を購入店へ持参。販売店の返品規定が優先されるため、受けられない場合がある</li>
+            <li>イメージ違い・サイズ違い：到着後7日以内で、未使用・未開封の場合のみ。返送料は購入者負担</li>
+            <li>送料：6,000円以上の購入で無料</li>
+          </ul>
+          <p className="text-sm md:text-base text-gray-700 leading-relaxed mb-4">使い始めに違和感や痛みがある場合、公式は使う時間を少しずつ増やして慣らすよう案内しています。それでも痛みが消えないときは使用を控えてください。</p>
+          <p className="text-xs text-gray-500 leading-relaxed">出典：シダスジャパン公式オンラインショップ <a href="https://www.sidas.co.jp/view/guide" target="_blank" rel="noopener noreferrer" className="text-[#8a6a4f] underline">ご利用ガイド</a>・<a href="https://www.sidas.co.jp/view/page/faq" target="_blank" rel="noopener noreferrer" className="text-[#8a6a4f] underline">よくあるご質問</a>（2026年12月26日確認）</p>
+        </section>
+
+        <section id="brand" className="mb-12">
+          <h2 className="text-lg md:text-2xl font-bold text-gray-900 border-l-4 border-[#8a6a4f] pl-3 mb-6">シダスとはどんなブランド？</h2>
+          <p className="text-sm md:text-base text-gray-700 leading-relaxed mb-4">シダス（SIDAS）は1975年にフランスで誕生したブランドです。公式は、様々なスポーツや日常生活での快適さとパフォーマンス、トラブル予防を実現するプロダクトを研究開発してきたと説明しています。日本ではシダスジャパンが公式オンラインショップと販売店で展開しています。</p>
+          <p className="text-xs text-gray-500 leading-relaxed">出典：シダスジャパン公式オンラインショップ <a href="https://www.sidas.co.jp/view/page/about-us" target="_blank" rel="noopener noreferrer" className="text-[#8a6a4f] underline">シダスについて</a>（2026年12月26日確認）</p>
+        </section>
+
+        <section id="difference" className="mb-12">
+          <h2 className="text-lg md:text-2xl font-bold text-gray-900 border-l-4 border-[#8a6a4f] pl-3 mb-6">当サイトで紹介している3製品との違い</h2>
+          <p className="text-sm md:text-base text-gray-700 leading-relaxed mb-4">シダスはスポーツや靴の種類ごとにモデルが分かれているのに対し、当サイトで主に紹介している<Link href="/pitsole/" className="text-[#8a6a4f] underline">ピットソール</Link>・<Link href="/runway-cure-sole/" className="text-[#8a6a4f] underline">ランウェイキュアソール</Link>・<Link href="/slim-up-insole/" className="text-[#8a6a4f] underline">スリムアップインソール</Link>は、日常の歩行での使用を想定した製品です。競技用の靴に入れるなら、用途別のモデルがあるシダスのほうが選びやすいでしょう。</p>
+          <p className="text-sm md:text-base text-gray-700 leading-relaxed mb-4">3製品の価格や公式の記載は<Link href="/ranking/" className="text-[#8a6a4f] underline">インソールの比較ページ</Link>、スポーツ用との違いは<Link href="/articles/sports-vs-diet/" className="text-[#8a6a4f] underline">スポーツ用とダイエット用の違い</Link>にまとめています。当サイトはシダス製品を使用しておらず、公式の記載だけをもとに整理しています。</p>
         </section>
 
         <section className="mb-12">
@@ -133,9 +192,9 @@ export default function SidasComparisonPage() {
         </section>
 
         <div className="bg-[#8a6a4f] rounded-xl p-6 md:p-8 text-center mb-12">
-          <p className="text-white font-bold text-lg mb-2">自分に合うインソールを見つけよう</p>
-          <p className="text-white/90 text-sm mb-5">日常の歩行からボディメイクを狙うインソールを、目的別に比較してみてください。</p>
-          <Link href="/ranking/" className="inline-block bg-white text-[#8a6a4f] font-bold px-6 py-3 rounded-lg hover:bg-[#faf7f3] transition-colors">おすすめインソールランキングを見る</Link>
+          <p className="text-white font-bold text-lg mb-2">ほかのインソールも比べる</p>
+          <p className="text-white/90 text-sm mb-5">当サイトで紹介している製品の価格と公式の記載を一覧で確認できます。</p>
+          <Link href="/ranking/" className="inline-block bg-white text-[#8a6a4f] font-bold px-6 py-3 rounded-lg hover:bg-[#faf7f3] transition-colors">インソールの比較を見る</Link>
         </div>
 
         <section className="mb-4">
