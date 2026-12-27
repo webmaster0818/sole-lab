@@ -26,7 +26,7 @@ const structuredData = {
   author: { "@type": "Organization", name: "ソールラボ 編集部", url: "https://sole-laboratory.com/about/" },
   publisher: { "@type": "Organization", name: "ソールラボ", url: "https://sole-laboratory.com" },
   datePublished: "2026-05-17",
-  dateModified: "2026-12-26",
+  dateModified: "2026-12-27",
 };
 
 const faqStructuredData = {
@@ -243,13 +243,14 @@ export default function HikingInsolePage() {
 
           <div className="bg-white border-2 border-gray-200 rounded-xl p-5 md:p-6 mb-6 shadow-sm relative">
             <span className="absolute -top-3 left-4 bg-gray-700 text-white text-xs font-bold px-3 py-1 rounded-full">おすすめ 5</span>
-            <h3 className="text-base md:text-xl font-bold text-gray-900 mt-2 mb-3">Superfeet（スーパーフィート） GREEN</h3>
-            <p className="text-sm md:text-base text-gray-700 leading-relaxed mb-3">登山愛好家から高い支持を得ているSuperfeetの定番モデルです。深めのヒールカップと高いアーチサポートが特徴で、重荷を背負った状態でも足のアライメントを最適に保ちます。耐久性に優れ、長期間性能を維持できるのも魅力です。</p>
-            <ul className="text-sm text-gray-700 space-y-1 mb-4">
-              <li className="flex items-start gap-2"><span className="text-[#8a6a4f] font-bold mt-0.5">+</span><span>深めのヒールカップで安定性が高い</span></li>
-              <li className="flex items-start gap-2"><span className="text-[#8a6a4f] font-bold mt-0.5">+</span><span>登山愛好家から長年支持される定番モデル</span></li>
-              <li className="flex items-start gap-2"><span className="text-[#8a6a4f] font-bold mt-0.5">+</span><span>耐久性に優れ長期間使用可能</span></li>
+            <h3 className="text-base md:text-xl font-bold text-gray-900 mt-2 mb-3">Superfeet（スーパーフィート） All-Purpose Support High Arch（グリーン）</h3>
+            <p className="text-sm md:text-base text-gray-700 leading-relaxed mb-3">公式が「シンボリックなモデル」と紹介している定番品です。深いヒールカップ（かかとを包む部分）が特徴で、ALL PURPOSEシリーズの中で最もサポート力と衝撃吸収機能に優れると説明しています。公式オンラインストアの価格は7,370円です。</p>
+            <ul className="text-sm text-gray-700 space-y-1 mb-3">
+              <li className="flex items-start gap-2"><span className="text-[#8a6a4f] font-bold mt-0.5">+</span><span>サイズはA（19.5〜21.0cm）〜F（27.0〜30.0cm）の6種類</span></li>
+              <li className="flex items-start gap-2"><span className="text-[#8a6a4f] font-bold mt-0.5">+</span><span>土踏まずが高めの形（ハイアーチ）</span></li>
+              <li className="flex items-start gap-2"><span className="text-[#8a6a4f] font-bold mt-0.5">+</span><span>登山・ハイキング向けには、かかとにクッションを入れた「Hike Cushion」（7,700円）もある</span></li>
             </ul>
+            <p className="text-xs text-gray-500 leading-relaxed">出典：<a href="https://superfeet-jp.com/products/14" target="_blank" rel="noopener noreferrer" className="text-[#8a6a4f] underline">SUPERFEET公式オンラインストア</a>（2026年12月27日確認）。ブランドの特徴は<Link href="/articles/superfeet-comparison/" className="text-[#8a6a4f] underline">スーパーフィートのインソールはどんな人向け？</Link>にまとめています。</p>
           </div>
 
           <div className="bg-[#faf7f3] border border-[#e8ded6] rounded-lg p-4">

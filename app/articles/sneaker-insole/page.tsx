@@ -33,7 +33,7 @@ const structuredData = {
     url: "https://sole-laboratory.com",
   },
   datePublished: "2026-05-17",
-  dateModified: "2026-12-26",
+  dateModified: "2026-12-27",
 };
 
 const faqStructuredData = {
@@ -283,12 +283,12 @@ export default function SneakerInsolePage() {
             <span className="absolute -top-3 left-4 bg-[#8a6a4f] text-white text-xs font-bold px-3 py-1 rounded-full">おすすめ 1</span>
             <h3 className="text-base md:text-xl font-bold text-gray-900 mt-2 mb-3">ピットソール（Pitsole）</h3>
             <p className="text-sm md:text-base text-gray-700 leading-relaxed mb-3">
-              世界特許取得のBMZ社の技術を採用した、スニーカーとの相性が抜群のインソールです。薄型ながら3点サポート構造で足裏のアーチをしっかり支え、普段の歩行を快適にします。累計200万足（2025年4月時点）の販売実績があり、幅広いユーザーから支持されています。カットして調整できるためあらゆるスニーカーに対応可能です。
+              足裏を3点で支える構造のインソールです。累計販売数は200万足（2025年4月時点・株式会社セレスの発表）です。つま先側をカットして大きさを合わせられます。合わせやすい靴の種類について、公式ショップの商品ページで確かめられるスニーカー専用の案内はありません。
             </p>
             <ul className="text-sm text-gray-700 space-y-1 mb-4">
-              <li className="flex items-start gap-2"><span className="text-[#8a6a4f] font-bold mt-0.5">+</span><span>世界特許の3点サポートで普段歩きが快適に</span></li>
+              <li className="flex items-start gap-2"><span className="text-[#8a6a4f] font-bold mt-0.5">+</span><span>足裏を3点で支える構造</span></li>
               <li className="flex items-start gap-2"><span className="text-[#8a6a4f] font-bold mt-0.5">+</span><span>XS〜Lの4サイズ展開（21.0〜27.5cm）・カット調整可能</span></li>
-              <li className="flex items-start gap-2"><span className="text-[#8a6a4f] font-bold mt-0.5">+</span><span>まとめ買い割引で2足目以降がお得</span></li>
+              <li className="flex items-start gap-2"><span className="text-[#8a6a4f] font-bold mt-0.5">+</span><span>複数足のセットは楽天市場の公式店で扱いがある</span></li>
             </ul>
             <Link href="/pitsole/" className="inline-block text-sm font-bold text-[#8a6a4f] hover:underline">ピットソールの詳細レビューを見る &rarr;</Link>
           </div>
@@ -340,15 +340,14 @@ export default function SneakerInsolePage() {
           {/* Product 5 */}
           <div className="bg-white border-2 border-gray-200 rounded-xl p-5 md:p-6 mb-6 shadow-sm relative">
             <span className="absolute -top-3 left-4 bg-gray-700 text-white text-xs font-bold px-3 py-1 rounded-full">おすすめ 5</span>
-            <h3 className="text-base md:text-xl font-bold text-gray-900 mt-2 mb-3">Superfeet（スーパーフィート） エブリデイコンフォート</h3>
-            <p className="text-sm md:text-base text-gray-700 leading-relaxed mb-3">
-              アメリカのインソールブランドSuperfeetの日常使い向けモデルです。独自のヒールカップが足を安定させ、薄型でありながらしっかりとしたアーチサポートを提供します。カジュアルシューズからスニーカーまで幅広く対応し、耐久性にも優れた長寿命設計です。
-            </p>
-            <ul className="text-sm text-gray-700 space-y-1 mb-4">
-              <li className="flex items-start gap-2"><span className="text-[#8a6a4f] font-bold mt-0.5">+</span><span>薄型設計でどのスニーカーにも対応</span></li>
-              <li className="flex items-start gap-2"><span className="text-[#8a6a4f] font-bold mt-0.5">+</span><span>ヒールカップで安定性が高い</span></li>
-              <li className="flex items-start gap-2"><span className="text-[#8a6a4f] font-bold mt-0.5">+</span><span>ヒールカップで安定性を高める設計</span></li>
+            <h3 className="text-base md:text-xl font-bold text-gray-900 mt-2 mb-3">Superfeet（スーパーフィート） All-Purpose Support Low Arch</h3>
+            <p className="text-sm md:text-base text-gray-700 leading-relaxed mb-3">公式が「薄くて軽量なモデル」と説明しているタイプです。中の容積が小さい、きつめの靴にも合わせやすいと案内しています。公式オンラインストアの価格は7,370円です。</p>
+            <ul className="text-sm text-gray-700 space-y-1 mb-3">
+              <li className="flex items-start gap-2"><span className="text-[#8a6a4f] font-bold mt-0.5">+</span><span>サイズはB（21.0〜23.0cm）〜F（27.0〜30.0cm）の5種類</span></li>
+              <li className="flex items-start gap-2"><span className="text-[#8a6a4f] font-bold mt-0.5">+</span><span>ヒールカップ（かかとを包む部分）は浅め</span></li>
+              <li className="flex items-start gap-2"><span className="text-[#8a6a4f] font-bold mt-0.5">+</span><span>土踏まずが低めの形（ローアーチ）</span></li>
             </ul>
+            <p className="text-xs text-gray-500 leading-relaxed">出典：<a href="https://superfeet-jp.com/products/34" target="_blank" rel="noopener noreferrer" className="text-[#8a6a4f] underline">SUPERFEET公式オンラインストア</a>（2026年12月27日確認）。ブランドの特徴は<Link href="/articles/superfeet-comparison/" className="text-[#8a6a4f] underline">スーパーフィートのインソールはどんな人向け？</Link>にまとめています。</p>
           </div>
 
           <div className="bg-[#faf7f3] border border-[#e8ded6] rounded-lg p-4">

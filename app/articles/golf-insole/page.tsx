@@ -33,7 +33,7 @@ const structuredData = {
     url: "https://sole-laboratory.com",
   },
   datePublished: "2026-05-17",
-  dateModified: "2026-12-26",
+  dateModified: "2026-12-27",
 };
 
 const faqStructuredData = {
@@ -295,14 +295,14 @@ export default function GolfInsolePage() {
           {/* Product 5 */}
           <div className="bg-white border-2 border-gray-200 rounded-xl p-5 md:p-6 mb-6 shadow-sm relative">
             <span className="absolute -top-3 left-4 bg-gray-700 text-white text-xs font-bold px-3 py-1 rounded-full">おすすめ 5</span>
-            <h3 className="text-base md:text-xl font-bold text-gray-900 mt-2 mb-3">Superfeet（スーパーフィート） カーボン</h3>
-            <p className="text-sm md:text-base text-gray-700 leading-relaxed mb-3">
-              カーボンファイバー素材を採用したインソールです。スイングや疲れへの効果は当サイトでは確認できていないため、仕様は公式サイトでご確認ください。
-            </p>
-            <ul className="text-sm text-gray-700 space-y-1 mb-4">
-              <li className="flex items-start gap-2"><span className="text-[#8a6a4f] font-bold mt-0.5">+</span><span>カーボンファイバーで薄型かつ高安定性</span></li>
-              <li className="flex items-start gap-2"><span className="text-[#8a6a4f] font-bold mt-0.5">+</span><span>軽量でラウンド中の足の負担が少ない</span></li>
+            <h3 className="text-base md:text-xl font-bold text-gray-900 mt-2 mb-3">Superfeet（スーパーフィート） Active Support Medium Arch</h3>
+            <p className="text-sm md:text-base text-gray-700 leading-relaxed mb-3">カーボンファイバーを配合したモデルです。公式は、足を支える部分の部品（EVOLyte®カーボンファイバースタビライザーキャップ）にカーボンを使い、耐久性と軽量化を図ったと説明しています。公式オンラインストアの価格は8,800円です。</p>
+            <ul className="text-sm text-gray-700 space-y-1 mb-3">
+              <li className="flex items-start gap-2"><span className="text-[#8a6a4f] font-bold mt-0.5">+</span><span>サイズはB（21.0〜23.0cm）〜F（27.0〜30.0cm）の5種類</span></li>
+              <li className="flex items-start gap-2"><span className="text-[#8a6a4f] font-bold mt-0.5">+</span><span>土踏まずの高さはハイ・ミディアム・ローの3タイプ</span></li>
+              <li className="flex items-start gap-2"><span className="text-[#8a6a4f] font-bold mt-0.5">+</span><span>公式の商品タグに「ゴルフ」「ランニング」などのスポーツ名がある</span></li>
             </ul>
+            <p className="text-xs text-gray-500 leading-relaxed">出典：<a href="https://superfeet-jp.com/products/new-active-support-medium-arch" target="_blank" rel="noopener noreferrer" className="text-[#8a6a4f] underline">SUPERFEET公式オンラインストア</a>（2026年12月27日確認）。ブランドの特徴は<Link href="/articles/superfeet-comparison/" className="text-[#8a6a4f] underline">スーパーフィートのインソールはどんな人向け？</Link>にまとめています。</p>
           </div>
 
           <div className="bg-[#faf7f3] border border-[#e8ded6] rounded-lg p-4">

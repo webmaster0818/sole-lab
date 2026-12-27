@@ -32,7 +32,7 @@ const structuredData = {
     url: "https://sole-laboratory.com",
   },
   datePublished: "2026-05-17",
-  dateModified: "2026-12-26",
+  dateModified: "2026-12-27",
 };
 
 const faqStructuredData = {
@@ -333,12 +333,12 @@ export default function RunningInsolePage() {
               ピットソール（Pitsole）
             </h3>
             <p className="text-sm md:text-base text-gray-700 leading-relaxed mb-3">
-              世界特許取得のBMZ社「足の骨格アライメント理論」に基づく設計で、ランニング時の足裏安定性に優れたインソールです。3点サポート構造が着地から蹴り出しまでの重心移動をスムーズにし、走行効率を高めます。累計200万足（2025年4月時点）の販売実績が信頼性の高さを証明しています。
+              足裏を3点で支える構造のインソールです。累計販売数は200万足（2025年4月時点・株式会社セレスの発表）です。日常の歩行向けの商品で、ランニング専用の設計ではありません。走る効率やタイムへの効果は、公式の記載を確認できていません。
             </p>
             <ul className="text-sm text-gray-700 space-y-1 mb-4">
               <li className="flex items-start gap-2">
                 <span className="text-[#8a6a4f] font-bold mt-0.5">+</span>
-                <span>世界特許の3点サポート構造で着地時の安定性が高い</span>
+                <span>足裏を3点で支える構造</span>
               </li>
               <li className="flex items-start gap-2">
                 <span className="text-[#8a6a4f] font-bold mt-0.5">+</span>
@@ -346,7 +346,7 @@ export default function RunningInsolePage() {
               </li>
               <li className="flex items-start gap-2">
                 <span className="text-[#8a6a4f] font-bold mt-0.5">+</span>
-                <span>まとめ買い割引でランナーのコスト負担を軽減</span>
+                <span>複数足のセットは楽天市場の公式店で扱いがある</span>
               </li>
             </ul>
             <Link
@@ -399,17 +399,17 @@ export default function RunningInsolePage() {
               スリムアップインソール（Slim Up Insole）
             </h3>
             <p className="text-sm md:text-base text-gray-700 leading-relaxed mb-3">
-              美容整体師が監修した機能性インソールで、正しい重心移動を促す設計が特徴です。ランニング時に適切な筋肉を使いやすくなるため、走行効率の向上と同時にダイエット効果も期待できます。サイズはS（23.0〜24.5cm）・M（25.0〜26.5cm）の2サイズです（公式サイトにて2026年7月確認）。
+              美容整体師が監修した、日常の歩行向けのインソールです。ランニング専用の設計ではなく、走る効率への効果は公式の記載を確認できていません。サイズはS（23.0〜24.5cm）・M（25.0〜26.5cm）の2サイズです（公式サイトにて2026年7月確認）。
             </p>
             <SupervisorSource className="mt-2" />
             <ul className="text-sm text-gray-700 space-y-1 mb-4">
               <li className="flex items-start gap-2">
                 <span className="text-[#8a6a4f] font-bold mt-0.5">+</span>
-                <span>美容整体師監修で身体のバランスを最適化</span>
+                <span>美容整体師の監修（公式通販の表記）</span>
               </li>
               <li className="flex items-start gap-2">
                 <span className="text-[#8a6a4f] font-bold mt-0.5">+</span>
-                <span>正しい重心移動で走行効率とダイエット効果を両立</span>
+                <span>土踏まずをサポートする設計</span>
               </li>
               <li className="flex items-start gap-2">
                 <span className="text-[#8a6a4f] font-bold mt-0.5">+</span>
@@ -445,25 +445,15 @@ export default function RunningInsolePage() {
               おすすめ 5
             </span>
             <h3 className="text-base md:text-xl font-bold text-gray-900 mt-2 mb-3">
-              Superfeet（スーパーフィート） RUN Comfort
+              Superfeet（スーパーフィート） Active Support Medium Arch
             </h3>
-            <p className="text-sm md:text-base text-gray-700 leading-relaxed mb-3">
-              アメリカ発のインソールブランドSuperfeetのランニング特化モデルです。独自のヒールカップ構造が足のアライメントを整え、安定した着地を実現。前足部のフォーム素材が蹴り出し時の反発力を高め、走行効率の向上に貢献します。耐久性にも優れ、長期間の使用が可能です。
-            </p>
-            <ul className="text-sm text-gray-700 space-y-1 mb-4">
-              <li className="flex items-start gap-2">
-                <span className="text-[#8a6a4f] font-bold mt-0.5">+</span>
-                <span>深めのヒールカップで足のアライメントを最適化</span>
-              </li>
-              <li className="flex items-start gap-2">
-                <span className="text-[#8a6a4f] font-bold mt-0.5">+</span>
-                <span>前足部の反発素材で蹴り出し効率を向上</span>
-              </li>
-              <li className="flex items-start gap-2">
-                <span className="text-[#8a6a4f] font-bold mt-0.5">+</span>
-                <span>高い耐久性で長期使用が可能</span>
-              </li>
+            <p className="text-sm md:text-base text-gray-700 leading-relaxed mb-3">公式が「ランニングに」と案内しているACTIVE SUPPORTシリーズの1つです。カーボンファイバーを配合した部品で足を支え、かかとを包む部分は「マイルドにサポート」すると説明しています。公式オンラインストアの価格は8,800円です。</p>
+            <ul className="text-sm text-gray-700 space-y-1 mb-3">
+              <li className="flex items-start gap-2"><span className="text-[#8a6a4f] font-bold mt-0.5">+</span><span>サイズはB（21.0〜23.0cm）〜F（27.0〜30.0cm）の5種類</span></li>
+              <li className="flex items-start gap-2"><span className="text-[#8a6a4f] font-bold mt-0.5">+</span><span>土踏まずの高さはハイ・ミディアム・ローの3タイプ</span></li>
+              <li className="flex items-start gap-2"><span className="text-[#8a6a4f] font-bold mt-0.5">+</span><span>走る速さや疲れへの効果は、当サイトでは確認できていません</span></li>
             </ul>
+            <p className="text-xs text-gray-500 leading-relaxed">出典：<a href="https://superfeet-jp.com/products/new-active-support-medium-arch" target="_blank" rel="noopener noreferrer" className="text-[#8a6a4f] underline">SUPERFEET公式オンラインストア</a>（2026年12月27日確認）。ブランドの特徴は<Link href="/articles/superfeet-comparison/" className="text-[#8a6a4f] underline">スーパーフィートのインソールはどんな人向け？</Link>にまとめています。</p>
           </div>
 
           <div className="bg-[#faf7f3] border border-[#e8ded6] rounded-lg p-4">
@@ -675,7 +665,7 @@ export default function RunningInsolePage() {
                 >
                   ピットソール
                 </Link>
-                ：世界特許の3点サポートで走行時の安定性抜群。まとめ買い割引でコスパも優秀。
+                ：足裏を3点で支える構造。4サイズ（21.0〜27.5cm）から選べます。
               </li>
               <li>
                 <Link
@@ -693,7 +683,7 @@ export default function RunningInsolePage() {
                 >
                   スリムアップインソール
                 </Link>
-                ：美容整体師監修。正しい重心移動で走行効率とダイエット効果を両立。
+                ：美容整体師の監修（公式通販の表記）。S・Mの2サイズです。
               </li>
             </ul>
           </div>

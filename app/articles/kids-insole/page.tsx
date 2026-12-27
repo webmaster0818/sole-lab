@@ -25,7 +25,7 @@ const structuredData = {
   author: { "@type": "Organization", name: "ソールラボ 編集部", url: "https://sole-laboratory.com/about/" },
   publisher: { "@type": "Organization", name: "ソールラボ", url: "https://sole-laboratory.com" },
   datePublished: "2026-05-17",
-  dateModified: "2026-12-26",
+  dateModified: "2026-12-27",
 };
 
 const faqStructuredData = {
@@ -235,13 +235,14 @@ export default function KidsInsolePage() {
 
           <div className="bg-white border-2 border-gray-200 rounded-xl p-5 md:p-6 mb-6 shadow-sm relative">
             <span className="absolute -top-3 left-4 bg-gray-700 text-white text-xs font-bold px-3 py-1 rounded-full">おすすめ 4</span>
-            <h3 className="text-base md:text-xl font-bold text-gray-900 mt-2 mb-3">Superfeet（スーパーフィート） ジュニア</h3>
-            <p className="text-sm md:text-base text-gray-700 leading-relaxed mb-3">子供用に設計された専用モデルで、成長期の足に合わせた緩やかなアーチサポートが特徴です。16cm〜24cmまでのサイズ展開があり、幼児期から中学生まで幅広く対応します。耐久性に優れ、活発な子供の使用にも長く耐えます。</p>
-            <ul className="text-sm text-gray-700 space-y-1 mb-4">
-              <li className="flex items-start gap-2"><span className="text-[#8a6a4f] font-bold mt-0.5">+</span><span>子供専用設計で成長段階に適したサポート</span></li>
-              <li className="flex items-start gap-2"><span className="text-[#8a6a4f] font-bold mt-0.5">+</span><span>16cm〜の幅広いサイズ展開</span></li>
-              <li className="flex items-start gap-2"><span className="text-[#8a6a4f] font-bold mt-0.5">+</span><span>耐久性に優れ活発な子供の使用に対応</span></li>
+            <h3 className="text-base md:text-xl font-bold text-gray-900 mt-2 mb-3">Superfeet（スーパーフィート） All-Purpose Support Medium Arch</h3>
+            <p className="text-sm md:text-base text-gray-700 leading-relaxed mb-3">子供専用品ではなく、大人用と同じモデルに小さいサイズがあるタイプです。公式は「お子様のサイズにも適応します」と案内しています。公式オンラインストアの価格は7,370円です。</p>
+            <ul className="text-sm text-gray-700 space-y-1 mb-3">
+              <li className="flex items-start gap-2"><span className="text-[#8a6a4f] font-bold mt-0.5">+</span><span>小さいサイズはJ（17.5〜19.0cm）とA（19.5〜21.0cm）</span></li>
+              <li className="flex items-start gap-2"><span className="text-[#8a6a4f] font-bold mt-0.5">+</span><span>かかとを包む部分は「マイルドな形状」</span></li>
+              <li className="flex items-start gap-2"><span className="text-[#8a6a4f] font-bold mt-0.5">+</span><span>17.5cmより小さい足に合うサイズはない</span></li>
             </ul>
+            <p className="text-xs text-gray-500 leading-relaxed">出典：<a href="https://superfeet-jp.com/products/24" target="_blank" rel="noopener noreferrer" className="text-[#8a6a4f] underline">SUPERFEET公式オンラインストア</a>（2026年12月27日確認）。ブランドの特徴は<Link href="/articles/superfeet-comparison/" className="text-[#8a6a4f] underline">スーパーフィートのインソールはどんな人向け？</Link>にまとめています。</p>
           </div>
 
           <div className="bg-white border-2 border-gray-200 rounded-xl p-5 md:p-6 mb-6 shadow-sm relative">
