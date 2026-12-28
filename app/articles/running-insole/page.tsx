@@ -6,14 +6,14 @@ import SupervisorSource from "../../components/SupervisorSource";
 export const metadata: Metadata = {
   title: "ランニング用インソールおすすめ5選｜走る人向けの選び方ガイド",
   description:
-    "ランニング用インソールのおすすめ5選を紹介。走行時の衝撃吸収・膝や足裏の負担軽減に最適なインソールの選び方を解説。ピットソール・ランウェイキュアソール・スリムアップインソールの比較も。",
+    "ランニング用インソールのおすすめ5選を紹介。走行時の衝撃吸収・インソールの選び方と注意点を解説。ピットソール・ランウェイキュアソール・スリムアップインソールの比較も。",
   alternates: {
     canonical: "https://sole-laboratory.com/articles/running-insole/",
   },
   openGraph: { images: ["/og-default.png"],
     title: "ランニング用インソールおすすめ5選｜走る人向けの選び方ガイド",
     description:
-      "ランニング用インソールのおすすめ5選を紹介。走行時の衝撃吸収・膝や足裏の負担軽減に最適なインソールの選び方を解説。",
+      "ランニング用インソールのおすすめ5選を紹介。走行時の衝撃吸収・インソールの選び方と注意点を解説。",
     url: "https://sole-laboratory.com/articles/running-insole/",
     type: "article",
   },
@@ -24,7 +24,7 @@ const structuredData = {
   "@type": "Article", image: "https://sole-laboratory.com/og-image.png",
   headline: "ランニング用インソールおすすめ5選｜走る人向けの選び方ガイド",
   description:
-    "ランニング用インソールのおすすめ5選を紹介。走行時の衝撃吸収・膝や足裏の負担軽減に最適なインソールの選び方を解説。",
+    "ランニング用インソールのおすすめ5選を紹介。走行時の衝撃吸収・インソールの選び方と注意点を解説。",
   author: { "@type": "Organization", name: "ソールラボ 編集部", url: "https://sole-laboratory.com/about/" },
   publisher: {
     "@type": "Organization",
@@ -52,7 +52,7 @@ const faqStructuredData = {
       name: "ランニングシューズに最初から入っている中敷きと何が違いますか？",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "純正の中敷きは薄いフラットなものが多く、個人の足形に合わせた設計ではありません。高機能インソールはアーチサポートや衝撃吸収素材を搭載し、足裏の荷重分散や走行効率の向上が期待できます。",
+        text: "純正の中敷きは薄いフラットなものが多く、個人の足形に合わせた設計ではありません。高機能インソールはアーチの形や素材が製品ごとに違います。走る速さやケガの減り方への効果は製品の公式に数値がない限り分からないため、当サイトでは足の形と靴に合うかで選ぶことをおすすめします。",
       },
     },
     {
@@ -60,7 +60,7 @@ const faqStructuredData = {
       name: "初心者ランナーにもインソールは必要ですか？",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "初心者ランナーにこそインソールをおすすめします。走り方が安定していない初心者は足や膝に余計な負担がかかりやすく、インソールによる衝撃吸収とアーチサポートが怪我予防に役立ちます。",
+        text: "必須ではありません。インソールでケガが防げるかは当サイトでは確認できていないため、まずは足の長さに合ったランニングシューズを選び、インソールは履き心地を確かめてから足してください。",
       },
     },
     {
@@ -73,10 +73,10 @@ const faqStructuredData = {
     },
     {
       "@type": "Question",
-      name: "扁平足でもランニング用インソールは効果がありますか？",
+      name: "扁平足でもランニング用インソールは使えますか？",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "扁平足の方にこそランニング用インソールは効果的です。土踏まずのアーチを適切にサポートすることで、着地時の過回内（オーバープロネーション）を抑制し、膝や脛の痛みの予防につながります。",
+        text: "扁平足の方に効果があるかは、当サイトでは確認できていません。アーチの高さが合わないと違和感が出ることがあるため、試し履きできる製品を選び、痛みがある場合は整形外科などで相談してください。",
       },
     },
   ],
@@ -204,41 +204,20 @@ export default function RunningInsolePage() {
           </h2>
 
           <p className="text-sm md:text-base text-gray-700 leading-relaxed mb-4">
-            ランニングは健康維持やダイエットに効果的な運動ですが、着地のたびに体重の2〜3倍の衝撃が足にかかります。この繰り返しの衝撃は、足裏の痛み、膝の故障、シンスプリントなどさまざまなトラブルの原因になります。インソールを導入することで、これらのリスクを大幅に軽減できます。
+            ランニングは着地をくり返す運動なので、靴と中敷きの合い方で足裏や膝の感じ方が変わります。ただし、インソールを入れてケガが減る・速く走れる・消費カロリーが増えるといった効果は、当サイトで紹介する製品の公式サイトには数値の記載がなく、当サイトでも確認できていません。
           </p>
 
           <h3 className="text-base md:text-lg font-bold text-gray-900 mb-3">
-            着地衝撃の吸収と分散
+            インソールで変えられること
           </h3>
           <p className="text-sm md:text-base text-gray-700 leading-relaxed mb-4">
-            ランニング時の着地では、体重の約2.5倍の力が足裏に集中します。1kmあたり約700歩として、10km走れば7,000回もの衝撃が足に加わる計算です。高機能インソールは衝撃吸収素材を使用し、この負荷を足裏全体に分散させることで、特定部位への過度なストレスを防ぎます。
-          </p>
-
-          <h3 className="text-base md:text-lg font-bold text-gray-900 mb-3">
-            足裏アーチの崩れを防止
-          </h3>
-          <p className="text-sm md:text-base text-gray-700 leading-relaxed mb-4">
-            長距離を走ると筋肉が疲労し、足裏のアーチが徐々に低下していきます。アーチが崩れると着地時の衝撃吸収機能が失われ、足底筋膜炎やシンスプリントのリスクが高まります。アーチサポート機能のあるインソールは、疲労時にもアーチを適切な高さに保ち、怪我を予防します。
-          </p>
-
-          <h3 className="text-base md:text-lg font-bold text-gray-900 mb-3">
-            走行フォームの安定
-          </h3>
-          <p className="text-sm md:text-base text-gray-700 leading-relaxed mb-4">
-            足元が不安定だと、膝が内側に入ったり（ニーイン）、足首が過度に回内したりと、フォームが乱れます。フォームの乱れは走行効率の低下だけでなく、膝や股関節への過度な負担にもつながります。インソールで足元を安定させることで、自然と正しいフォームが維持でき、結果として走行効率も向上します。
-          </p>
-
-          <h3 className="text-base md:text-lg font-bold text-gray-900 mb-3">
-            ダイエット効果の最大化
-          </h3>
-          <p className="text-sm md:text-base text-gray-700 leading-relaxed mb-6">
-            ランニングでダイエットを目指す方にとって、怪我による中断は最大の敵です。インソールで足を守りながら安定したフォームで走ることで、継続しやすくなり、長期的なダイエット効果が期待できます。また、正しい姿勢での走行は筋肉の使い方を最適化し、消費カロリーの向上にもつながります。
+            変えられるのは、靴の中での足の収まり方とクッションの感じ方です。純正の中敷きより土踏まずの形やかかとの深さが合えば、履き心地が変わります。合わないと違和感や痛みの原因になるため、試し履きできる製品を選んでください。
           </p>
 
           <div className="bg-amber-50 border border-amber-200 rounded-lg p-4">
             <p className="text-sm text-gray-700 leading-relaxed">
               <span className="font-bold text-amber-700">ポイント：</span>
-              ランニング用インソールは「怪我予防」「走行効率の向上」「ダイエット効果の最大化」の3つの面で、走る人をサポートします。初心者から上級者まで、すべてのランナーに導入を推奨します。
+              走っていて足や膝に痛みが続く場合は、インソールで様子を見るより先に、整形外科などで相談してください。
             </p>
           </div>
         </section>
@@ -366,12 +345,12 @@ export default function RunningInsolePage() {
               ランウェイキュアソール（RUNWAY CURE SOLE）
             </h3>
             <p className="text-sm md:text-base text-gray-700 leading-relaxed mb-3">
-              美姿勢サポートに特化したインソールで、ランニング中のフォーム改善に効果を発揮します。足裏のアーチサポートと骨盤周りの筋肉活性化を促す設計により、正しいランニングフォームの維持をサポートします。
+              足に直接履いて使うタイプの3点アーチサポートです（公式通販 runway-official.jp）。公式は日常の歩行や姿勢のサポートとして案内しており、ランニング中のフォームへの効果は公式に記載がありません。
             </p>
             <ul className="text-sm text-gray-700 space-y-1 mb-4">
               <li className="flex items-start gap-2">
                 <span className="text-[#8a6a4f] font-bold mt-0.5">+</span>
-                <span>姿勢改善機能でランニングフォームが安定</span>
+                <span>足に直接履くタイプ（靴の中敷きと入れ替えない）</span>
               </li>
               <li className="flex items-start gap-2">
                 <span className="text-[#8a6a4f] font-bold mt-0.5">+</span>
@@ -597,7 +576,7 @@ export default function RunningInsolePage() {
                 </span>
               </summary>
               <div className="px-4 pb-4 text-sm text-gray-700 leading-relaxed">
-                純正の中敷きは薄いフラットなものが多く、個人の足形に合わせた設計ではありません。高機能インソールはアーチサポートや衝撃吸収素材を搭載し、足裏の荷重分散や走行効率の向上が期待できます。特に長距離を走る方や足のトラブルがある方は、専用インソールの導入で大きな改善を実感できるでしょう。
+                純正の中敷きは薄いフラットなものが多く、個人の足形に合わせた設計ではありません。高機能インソールはアーチの形や素材が製品ごとに違います。走る速さやケガの減り方への効果は製品の公式に数値がない限り分からないため、当サイトでは足の形と靴に合うかで選ぶことをおすすめします。
               </div>
             </details>
 
@@ -609,7 +588,7 @@ export default function RunningInsolePage() {
                 </span>
               </summary>
               <div className="px-4 pb-4 text-sm text-gray-700 leading-relaxed">
-                初心者ランナーにこそインソールをおすすめします。走り方が安定していない初心者は足や膝に余計な負担がかかりやすく、インソールによる衝撃吸収とアーチサポートが怪我予防に役立ちます。最初から正しいフォームで走る習慣がつくため、上達も早くなります。
+                必須ではありません。インソールでケガが防げるかは当サイトでは確認できていないため、まずは足の長さに合ったランニングシューズを選び、インソールは履き心地を確かめてから足してください。
               </div>
             </details>
 
@@ -627,13 +606,13 @@ export default function RunningInsolePage() {
 
             <details className="group bg-white border border-gray-200 rounded-lg">
               <summary className="cursor-pointer p-4 text-sm md:text-base font-bold text-gray-900 flex items-center justify-between">
-                扁平足でもランニング用インソールは効果がありますか？
+                扁平足でもランニング用インソールは使えますか？
                 <span className="ml-2 text-gray-400 group-open:rotate-180 transition-transform">
                   &#9662;
                 </span>
               </summary>
               <div className="px-4 pb-4 text-sm text-gray-700 leading-relaxed">
-                扁平足の方にこそランニング用インソールは効果的です。土踏まずのアーチを適切にサポートすることで、着地時の過回内（オーバープロネーション）を抑制し、膝や脛の痛みの予防につながります。アーチサポートが高めのモデルを選ぶとより効果的です。
+                扁平足の方に効果があるかは、当サイトでは確認できていません。アーチの高さが合わないと違和感が出ることがあるため、試し履きできる製品を選び、痛みがある場合は整形外科などで相談してください。
               </div>
             </details>
           </div>
@@ -646,11 +625,11 @@ export default function RunningInsolePage() {
           </h2>
 
           <p className="text-sm md:text-base text-gray-700 leading-relaxed mb-4">
-            ランニング用インソールは、衝撃吸収・アーチサポート・走行安定性の3つの面でランナーの足を守り、パフォーマンス向上に貢献します。選ぶ際は衝撃吸収性能、アーチサポートの形状、通気性と軽量性、耐久性の4つをチェックしてください。
+            ランニング用インソールを選ぶ際は衝撃吸収性能、アーチサポートの形状、通気性と軽量性、耐久性の4つをチェックしてください。
           </p>
 
           <p className="text-sm md:text-base text-gray-700 leading-relaxed mb-4">
-            特にダイエット目的でランニングを始める方にとって、インソールは怪我を予防し、走ることを継続するための重要なアイテムです。正しい姿勢で効率的に走ることで、消費カロリーの向上も期待できます。
+            ケガの予防や消費カロリーへの効果は当サイトでは確認できていないため、痛みが続く場合は医療機関で相談してください。
           </p>
 
           <div className="bg-gray-50 border border-gray-200 rounded-xl p-5 md:p-6 mb-6">
@@ -674,7 +653,7 @@ export default function RunningInsolePage() {
                 >
                   ランウェイキュアソール
                 </Link>
-                ：美姿勢サポートでフォーム改善。
+                ：足に直接履く3点アーチサポート（ランニングへの効果は公式に記載なし）。
               </li>
               <li>
                 <Link
@@ -689,7 +668,7 @@ export default function RunningInsolePage() {
           </div>
 
           <p className="text-sm md:text-base text-gray-700 leading-relaxed mb-6">
-            インソールの導入は、ランニングシューズを買い替えるよりも手軽で、今のシューズのまま走行環境を大幅に改善できます。足のトラブルが起きる前に、予防的にインソールを取り入れて、快適なランニングライフを楽しんでください。
+            インソールは今のシューズのまま履き心地を変えられる手軽な方法です。合うかどうかは試し履きで確かめてください。
           </p>
 
           <div className="text-center">
