@@ -106,9 +106,9 @@ const recommendedProducts = [
     points: [
       "3点アーチサポートの設計",
       "M・Lの2サイズ（22.5〜25.0cm）・女性向け",
-      "FLORe公式ショップ楽天市場店で販売",
+      "公式通販とFLORe公式ショップ楽天市場店で販売",
     ],
-    price: "1足6,980円（税込）",
+    price: "1足6,980円（税込・楽天公式店）／公式通販 9,878円",
     href: "/runway-cure-sole/",
     accent: "#8a6a4f",
   },

@@ -139,7 +139,7 @@ export default function WhereToBuyPage() {
                 </tr>
                 <tr>
                   <td className="p-3 border-b border-gray-200 font-medium"><Link href="/runway-cure-sole/#donki" className="text-[#8a6a4f] underline">ランウェイキュアソール</Link></td>
-                  <td className="p-3 border-b border-gray-200">6,980円</td>
+                  <td className="p-3 border-b border-gray-200">6,980円（楽天公式店）／公式通販 9,878円</td>
                   <td className="p-3 border-b border-gray-200"><span className="font-bold text-[#8a6a4f]">約5,987円</span><span className="block text-[10px] text-gray-500">2足11,980円/3足17,960円</span></td>
                   <td className="p-3 border-b border-gray-200">なし<span className="block text-[10px] text-gray-500">サイズ交換は3足セット以上・未開封・到着後3日以内の連絡が条件</span></td>
                 </tr>

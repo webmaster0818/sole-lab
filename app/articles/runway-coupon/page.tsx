@@ -223,7 +223,7 @@ export default function RunwayCouponPage() {
                 <tbody>
                   <tr className="border-b border-gray-100">
                     <td className="py-3 px-4 text-gray-900">1足単品</td>
-                    <td className="py-3 px-4 text-gray-900">6,980円</td>
+                    <td className="py-3 px-4 text-gray-900">6,980円（楽天公式店）／公式通販 9,878円</td>
                     <td className="py-3 px-4 text-gray-900">6,980円</td>
                     <td className="py-3 px-4 text-gray-500">-</td>
                     <td className="py-3 px-4 text-gray-500">△</td>
@@ -496,7 +496,7 @@ export default function RunwayCouponPage() {
                     <td className="py-3 px-4 text-gray-900 font-medium">
                       ランウェイキュアソール
                     </td>
-                    <td className="py-3 px-4 text-gray-900">6,980円</td>
+                    <td className="py-3 px-4 text-gray-900">6,980円（楽天公式店）／公式通販 9,878円</td>
                     <td className="py-3 px-4 text-[#c9a76c] font-bold">
                       約5,987円/足
                     </td>

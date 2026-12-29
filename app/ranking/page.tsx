@@ -450,7 +450,7 @@ export default function RankingPage() {
                     6,578円（税込）
                   </td>
                   <td className="px-3 py-3 text-center text-gray-700">
-                    6,980円（税込）
+                    6,980円（税込・楽天公式店）／公式通販 9,878円
                   </td>
                   <td className="px-3 py-3 text-center text-gray-700">
                     6,980円（税込）
@@ -936,7 +936,7 @@ export default function RankingPage() {
                       ランウェイキュアソール
                     </td>
                     <td className="px-3 py-2.5 text-center text-gray-700">
-                      6,980円
+                      6,980円（楽天公式店）／公式通販 9,878円
                     </td>
                     <td className="px-3 py-2.5 text-center text-gray-700">
                       約5,987円（3足セット17,960円時・FLORe公式ショップ楽天市場店にて2026年11月10日確認）

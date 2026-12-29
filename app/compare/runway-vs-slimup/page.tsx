@@ -273,7 +273,7 @@ export default function RunwayVsSlimupPage() {
               <ul className="space-y-2 text-sm text-gray-600">
                 <li className="flex justify-between">
                   <span>1足（単品）</span>
-                  <span className="font-medium text-gray-900">6,980円</span>
+                  <span className="font-medium text-gray-900">6,980円（楽天公式店）／公式通販 9,878円</span>
                 </li>
                 <li className="flex justify-between">
                   <span>2足セット</span>
