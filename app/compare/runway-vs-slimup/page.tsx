@@ -37,7 +37,7 @@ const structuredData = {
     url: "https://sole-laboratory.com",
   },
   datePublished: "2026-04-08",
-  dateModified: "2026-11-10",
+  dateModified: "2026-12-29",
 };
 
 const faqStructuredData = {
@@ -49,7 +49,7 @@ const faqStructuredData = {
       name: "ランウェイキュアソールとスリムアップインソールはどちらが安いですか？",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "単品価格はどちらも6,980円（税込）で同額です（2026年6月時点の公式表示）。セット割引を含めると、ランウェイキュアソールは3足セット17,960円で1足あたり約5,987円です。スリムアップインソールは公式通販にセット販売の記載がなく、1足6,980円（税込）です（2026年11月2日確認）。",
+        text: "公式通販どうしで比べると、ランウェイキュアソールは1足9,878円、スリムアップインソールは1足6,980円です（税込・2026年12月29日確認）。ランウェイキュアソールは楽天市場の公式店なら1足6,980円から（2026年12月20日確認）で、3足セットは17,960円、1足あたり約5,987円です（2026年11月10日確認）。スリムアップインソールは公式通販にセット販売の記載がありません（2026年11月2日確認）。",
       },
     },
     {
@@ -198,8 +198,8 @@ export default function RunwayVsSlimupPage() {
             <tbody className="divide-y divide-gray-100">
               <tr>
                 <td className="px-4 py-3 font-medium text-gray-900">単品価格（税込）</td>
-                <td className="px-4 py-3 text-center text-gray-600">6,980円</td>
-                <td className="px-4 py-3 text-center text-gray-600">6,980円</td>
+                <td className="px-4 py-3 text-center text-gray-600">公式通販9,878円／楽天公式店6,980円から</td>
+                <td className="px-4 py-3 text-center text-gray-600">公式通販6,980円</td>
               </tr>
               <tr>
                 <td className="px-4 py-3 font-medium text-gray-900">お得なセット</td>
@@ -245,7 +245,7 @@ export default function RunwayVsSlimupPage() {
           <p>
             一覧で見ると、<strong>ランウェイキュアソール</strong>は「女性に特化した美姿勢サポート」、
             <strong>スリムアップインソール</strong>は「専門家監修で最大26.5cmまで対応するタイプ」というコンセプトの違いが明確です。
-            単品価格はどちらも6,980円（税込）で同額です。スリムアップインソールは公式通販にセット販売の記載がありません（2026年11月2日確認）。
+            単品価格は、公式通販どうしではランウェイキュアソールが9,878円、スリムアップインソールが6,980円です（税込・2026年12月29日確認）。ランウェイキュアソールは楽天市場の公式店なら6,980円からで、スリムアップインソールと同額になります（2026年12月20日確認）。
           </p>
           <p>
             一方でスリムアップインソールは抗菌防臭機能やS/Mの2サイズ展開（最大26.5cm・公式サイトにて2026年7月確認）など、日常的な使いやすさに強みがあります。
@@ -284,7 +284,7 @@ export default function RunwayVsSlimupPage() {
                   <span className="font-bold text-[#8a6a4f]">17,960円（1足約5,987円）</span>
                 </li>
               </ul>
-              <p className="mt-3 text-xs text-gray-500">販売元：FLOReショップ公式サイト</p>
+              <p className="mt-3 text-xs text-gray-500">FLORe公式ショップ楽天市場店の価格（1足は2026年12月20日、セットは2026年11月10日確認）。販売元の公式通販は1足9,878円でセットの割引なし（2026年12月29日確認）</p>
             </div>
 
             {/* SlimUp */}
@@ -311,7 +311,7 @@ export default function RunwayVsSlimupPage() {
             <ul className="space-y-1.5 text-sm text-gray-600">
               <li className="flex items-start gap-2">
                 <span className="text-[#8a6a4f] mt-0.5 shrink-0">&#10003;</span>
-                単品価格はどちらも6,980円（税込）で同額（2026年6月時点の公式表示）
+                公式通販の単品はランウェイキュアソール9,878円、スリムアップインソール6,980円（税込・2026年12月29日確認）。ランウェイキュアソールは楽天市場の公式店なら6,980円から
               </li>
               <li className="flex items-start gap-2">
                 <span className="text-[#8a6a4f] mt-0.5 shrink-0">&#10003;</span>
@@ -757,7 +757,7 @@ export default function RunwayVsSlimupPage() {
           <p>
             <strong>ランウェイキュアソール</strong>は、足裏3点アーチサポートによる美姿勢へのアプローチが特徴。
             女性向け設計で、M（22.5〜23.5cm）／L（24.0〜25.0cm）の2サイズから選べます。
-            単品6,980円（税込）で、3足セットなら1足あたり約5,987円になります（2026年6月時点の公式表示）。
+            楽天市場の公式店では単品6,980円から、3足セットなら1足あたり約5,987円です（単品は2026年12月20日、セットは2026年11月10日確認）。公式通販は1足9,878円です（2026年12月29日確認）。
             雑誌掲載実績もあり、美容意識の高い女性に支持されている商品です。
           </p>
           <p>

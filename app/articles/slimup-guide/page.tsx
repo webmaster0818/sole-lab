@@ -36,7 +36,7 @@ const structuredData = {
     url: "https://sole-laboratory.com",
   },
   datePublished: "2026-04-16",
-  dateModified: "2026-12-23",
+  dateModified: "2026-12-29",
 };
 
 const faqs = [
@@ -153,7 +153,7 @@ export default function SlimupGuidePage() {
               痩せる使い方
             </span>
             <span className="bg-gray-100 text-gray-600 px-3 py-1 rounded-full">
-              2026年4月更新
+              2026年12月更新
             </span>
           </div>
         </div>
@@ -478,9 +478,9 @@ export default function SlimupGuidePage() {
                   {[
                     {
                       item: "価格（1足）",
-                      slimup: "6,980円〜",
-                      pitsole: "6,578円〜",
-                      runway: "6,980円〜",
+                                            slimup: "公式通販6,980円",
+                      pitsole: "公式通販6,578円",
+                      runway: "公式通販9,878円／楽天公式店6,980円から",
                     },
                     {
                       item: "サイズ展開",

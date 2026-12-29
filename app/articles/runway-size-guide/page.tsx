@@ -35,7 +35,7 @@ const structuredData = {
     url: "https://sole-laboratory.com",
   },
   datePublished: "2026-04-16",
-  dateModified: "2026-12-19",
+  dateModified: "2026-12-29",
 };
 
 const faqs = [
@@ -157,7 +157,7 @@ export default function RunwaySizeGuidePage() {
               M・Lの選び方
             </span>
             <span className="bg-gray-100 text-gray-600 px-3 py-1 rounded-full">
-              2026年7月更新
+              2026年12月更新
             </span>
           </div>
         </div>
@@ -466,7 +466,7 @@ export default function RunwaySizeGuidePage() {
               </table>
             </div>
             <p className="text-xs text-gray-500 mt-4">
-              ※ 公式サイトにて2026年7月確認。価格は変更される場合があります。
+              ※ FLORe公式ショップ楽天市場店の税込価格です（単品は2026年12月20日、セットは2026年11月10日確認）。販売元の公式通販は1足9,878円で、セットの割引はありません（2026年12月29日確認）。価格は変更される場合があります。
             </p>
           </div>
 

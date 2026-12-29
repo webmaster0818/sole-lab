@@ -7,12 +7,12 @@ export const metadata: Metadata = {
   title:
     "ダイエットインソールの安いおすすめ比較｜コスパ重視で選ぶ",
   description:
-    "ダイエットインソールを安く買いたい方向けに、コスパ最強の製品を比較。セット割引・1足あたりの価格比較、安いインソールのメリット・デメリット、100均インソールとの違いを解説。",
+    "ダイエットインソールを安く買いたい方向けに、ピットソール・ランウェイキュアソール・スリムアップインソールの価格を、公式通販と楽天市場の公式店で比較しました。単品とセットの1足あたりの価格、買う前に確認したい返品・交換の条件を紹介します。",
   openGraph: { images: ["/og-default.png"],
     title:
       "ダイエットインソールの安いおすすめ比較｜コスパ重視で選ぶ｜ソールラボ",
     description:
-      "ダイエットインソールを安く買う方法。コスパ最強の製品比較とセット割引情報を解説。",
+      "ダイエットインソール3製品の単品価格とセットの1足あたりの価格を、販売窓口ごとに比較しました。",
     url: "https://sole-laboratory.com/articles/cheap-insole/",
     type: "article",
   },
@@ -27,7 +27,7 @@ const structuredData = {
   headline:
     "ダイエットインソールの安いおすすめ比較｜コスパ重視で選ぶ",
   description:
-    "ダイエットインソールを安く買いたい方向けに、コスパ最強の製品を比較。",
+    "ダイエットインソールを安く買いたい方向けに、3製品の価格を販売窓口ごとに比較。",
   author: { "@type": "Organization", name: "ソールラボ 編集部", url: "https://sole-laboratory.com/about/" },
   publisher: {
     "@type": "Organization",
@@ -35,34 +35,34 @@ const structuredData = {
     url: "https://sole-laboratory.com",
   },
   datePublished: "2026-04-28",
-  dateModified: "2026-11-14",
+  dateModified: "2026-12-29",
 };
 
 const faqs = [
   {
     question: "ダイエットインソールで一番安いのはどれですか？",
     answer:
-      "セット購入時の1足あたり最安値はピットソールの6足セット（総額24,156円、1足あたり4,026円）です。ランウェイキュアソールは公式ラインナップが単品6,980円・2足セット11,980円・3足セット17,960円で、セット時は1足あたり約5,987円です。単品で最も安いのはピットソールの6,578円です（各公式サイトにて2026年7月確認）。スリムアップインソールは公式通販の価格が1足6,980円（税込）で、セット販売の記載はありません（2026年11月2日確認）。",
+      "単品で最も安いのはピットソールの6,578円です（公式通販・税込・2026年12月29日確認）。1足あたりで最も安いのは、ピットソールの6足セット（楽天市場の公式店で24,156円、1足あたり4,026円・2026年11月13日確認）です。",
   },
   {
-    question: "100均のインソールとダイエットインソールの違いは何ですか？",
+    question: "ランウェイキュアソールはどこで買うと安いですか？",
     answer:
-      "100均のインソールはクッション性の提供のみが目的で、アーチサポートや姿勢矯正機能はありません。ダイエットインソールは足裏のアーチをサポートし、正しい歩行を促すことで筋肉活動量を増やす設計です。素材の品質とサポート構造が異なります。",
+      "当サイトで確認した販売元の窓口では、楽天市場の公式店（FLORe公式ショップ）が1足6,980円からで最も安くなっています（2026年12月20日確認）。販売元の公式通販は1足9,878円で、2足以上でも割引はありません（2026年12月29日確認・いずれも税込）。",
   },
   {
-    question: "安いダイエットインソールでも効果はありますか？",
+    question: "100均のインソールとは何が違いますか？",
     answer:
-      "価格だけで効果は決まりません。重要なのはアーチサポートの設計と自分の足へのフィット感です。ただし、1,000円未満の安すぎるインソールは単なるクッションの場合が多く、ダイエット効果は期待できません。当サイトで紹介している3製品は1足あたり約4,000〜7,000円（ピットソールとランウェイキュアソールはセット購入時）で、効果と価格のバランスが取れています。",
+      "目的が違います。100均のインソールはクッション性やサイズ調整を主な目的とする商品が中心です。本記事の3製品は、足裏のアーチを支える設計や歩行のサポートを販売元が案内しています。",
   },
   {
-    question: "ダイエットインソールを安く買う方法は？",
+    question: "安いインソールでも体重は減りますか？",
     answer:
-      "ピットソールとランウェイキュアソールは、公式サイトでのセット購入が最も安く買う方法で、約14〜39%OFFになります。スリムアップインソールは公式通販にセット販売の記載がなく、1足6,980円（税込）です（2026年11月2日確認）。楽天やAmazonのポイント大量還元セール時も狙い目ですが、セット割引の方が確実にお得な場合がほとんどです。",
+      "価格の高い安いにかかわらず、インソールを入れるだけで体重が減ると確認できる公的な資料は、当サイトでは確認できていません。価格を比べるときは、サイズが合うか、返品・交換ができるかもあわせて確認してください。",
   },
   {
-    question: "初めてダイエットインソールを試すなら、安い製品から始めるべきですか？",
+    question: "最初からセットで買うほうがよいですか？",
     answer:
-      "コスパを重視するならピットソール（6足セット時4,026円/足・公式サイトにて2026年7月確認）がおすすめです。セット時の1足単価が3製品で最も安いうえ、世界特許を取得している点も判断材料になります。なお、スリムアップインソールは公式通販にセット販売の記載がなく、価格は1足6,980円（税込）です（2026年11月2日確認）。",
+      "サイズが合うか分からない場合は、先に単品で試すと無駄を避けられます。ピットソールの公式ショップは、お客様都合の返品・交換を受け付けていません（公式のよくあるご質問・2026年12月19日確認）。",
   },
 ];
 
@@ -143,7 +143,7 @@ export default function CheapInsolePage() {
             ｜コスパ重視で選ぶ
           </h1>
           <p className="text-gray-600 text-sm md:text-base leading-relaxed mb-6">
-            ダイエットインソールをできるだけ安く購入したい方向けに、主要3製品の価格を比較。セット割引での1足あたり価格ランキング、100均インソールとの違い、コスパ最強の購入方法を解説します。
+            ダイエットインソールをできるだけ安く購入したい方向けに、主要3製品の価格を販売窓口ごとに比較しました。同じ商品でも、公式通販と楽天市場の公式店で価格が違うことがあります。
           </p>
           <div className="flex flex-wrap gap-2 text-xs">
             <span className="bg-amber-100 text-[#c9a76c] px-3 py-1 rounded-full font-medium">
@@ -153,7 +153,7 @@ export default function CheapInsolePage() {
               コスパ比較
             </span>
             <span className="bg-gray-100 text-gray-600 px-3 py-1 rounded-full">
-              2026年7月更新
+              2026年12月更新
             </span>
           </div>
         </div>
@@ -176,33 +176,29 @@ export default function CheapInsolePage() {
                 <thead>
                   <tr className="border-b border-gray-200 bg-gray-50">
                     <th className="py-3 px-4 text-left text-gray-500 font-medium">製品名</th>
-                    <th className="py-3 px-4 text-left text-gray-500 font-medium">単品価格</th>
-                    <th className="py-3 px-4 text-left text-gray-500 font-medium">セット最安値</th>
-                    <th className="py-3 px-4 text-left text-gray-500 font-medium">セット内容</th>
-                    <th className="py-3 px-4 text-left text-gray-500 font-medium">割引率</th>
+                    <th className="py-3 px-4 text-left text-gray-500 font-medium">単品（1足）</th>
+                    <th className="py-3 px-4 text-left text-gray-500 font-medium">セット</th>
+                    <th className="py-3 px-4 text-left text-gray-500 font-medium">1足あたりの最安</th>
                   </tr>
                 </thead>
                 <tbody>
                   <tr className="border-b border-gray-100 bg-amber-50">
                     <td className="py-3 px-4 text-gray-900 font-bold">ピットソール</td>
-                    <td className="py-3 px-4 text-gray-900">6,578円</td>
-                    <td className="py-3 px-4 text-[#c9a76c] font-bold">4,026円/足</td>
-                    <td className="py-3 px-4 text-gray-700">6足セット（24,156円）</td>
-                    <td className="py-3 px-4 text-[#c9a76c] font-bold">約39%OFF</td>
+                    <td className="py-3 px-4 text-gray-900">公式通販 6,578円</td>
+                    <td className="py-3 px-4 text-gray-700">楽天公式店：2足12,364円／4足18,120円／6足24,156円</td>
+                    <td className="py-3 px-4 text-gray-700 font-bold">4,026円（6足セット）</td>
                   </tr>
                   <tr className="border-b border-gray-100">
                     <td className="py-3 px-4 text-gray-900 font-bold">ランウェイキュアソール</td>
-                    <td className="py-3 px-4 text-gray-900">6,980円</td>
-                    <td className="py-3 px-4 text-gray-700 font-bold">約5,987円/足</td>
-                    <td className="py-3 px-4 text-gray-700">3足セット（17,960円）</td>
-                    <td className="py-3 px-4 text-gray-700">約14%OFF</td>
+                    <td className="py-3 px-4 text-gray-900">公式通販 9,878円／楽天公式店 6,980円から</td>
+                    <td className="py-3 px-4 text-gray-700">楽天公式店：2足11,980円／3足17,960円（公式通販はセットの割引なし）</td>
+                    <td className="py-3 px-4 text-gray-700 font-bold">約5,987円（楽天公式店の3足セット）</td>
                   </tr>
                   <tr className="border-b border-gray-100">
                     <td className="py-3 px-4 text-gray-900 font-bold">スリムアップインソール</td>
-                    <td className="py-3 px-4 text-gray-900">6,980円</td>
-                    <td className="py-3 px-4 text-gray-700 font-bold">—</td>
-                    <td className="py-3 px-4 text-gray-700">公式通販にセット販売の記載なし（2026年11月2日確認）</td>
-                    <td className="py-3 px-4 text-gray-700">—</td>
+                    <td className="py-3 px-4 text-gray-900">公式通販 6,980円</td>
+                    <td className="py-3 px-4 text-gray-700">公式通販にセット販売の記載なし</td>
+                    <td className="py-3 px-4 text-gray-700 font-bold">6,980円（単品）</td>
                   </tr>
                 </tbody>
               </table>
@@ -210,148 +206,59 @@ export default function CheapInsolePage() {
           </div>
 
           <div className="space-y-4 text-gray-700 text-sm md:text-base leading-relaxed">
-            <p>
-              セット購入時の1足あたり最安値は<strong>ピットソール（4,026円/足・6足セット）</strong>です。ピットソールのセット構成は2足12,364円・4足18,120円・6足24,156円の3種類です。ランウェイキュアソールはセット時約5,987円/足とやや高めです（女性向けサイズ22.5〜25.0cm）。価格はいずれも各公式サイトにて2026年7月確認の税込表示です。スリムアップインソールは公式通販の価格が1足6,980円（税込）で、セット販売の記載はありません（2026年11月2日確認）。
+            <p className="text-xs text-gray-500">
+              価格はすべて税込です。公式通販の単品は2026年12月29日、ランウェイキュアソールの楽天公式店の単品は12月20日、同セットは11月10日、ピットソールの楽天公式店のセットは11月13日、スリムアップインソールのセットの有無は11月2日に確認しました。スリムアップインソールの公式通販は、10,000円未満の注文に送料880円がかかります。
             </p>
             <p>
-              ピットソールとランウェイキュアソールはセット購入で割引が受けられるため、購入を決めたらセットで購入すると1足あたりの価格を抑えられます。なお、3製品とも実店舗（ドンキ・薬局など）での取り扱いは確認されておらず、2製品のセットはいずれも楽天市場のメーカー公式店（ピットソール＝BACCHUS ONLINE SHOP 楽天市場店・2026年11月13日確認／ランウェイキュアソール＝FLORe公式ショップ楽天市場店・2026年11月10日確認）で販売されています。取扱状況の詳細は<Link href="/articles/where-to-buy-insole/" className="text-[#8a6a4f] underline">3製品の販売店・最安値比較</Link>と<Link href="/runway-cure-sole/#where-to-buy" className="text-[#8a6a4f] underline">ランウェイキュアソールの販売店情報</Link>で確認できます。
+              単品で比べると、最も安いのは<strong>ピットソールの6,578円</strong>です。ランウェイキュアソールは買う窓口で価格が変わり、楽天市場の公式店は公式通販より1足あたり2,898円安くなっています。
             </p>
-          </div>
-        </div>
-      </section>
-
-      {/* コスパランキング */}
-      <section className="py-12 md:py-16 bg-gray-50">
-        <div className="max-w-4xl mx-auto px-4">
-          <h2 className="text-xl md:text-2xl font-bold text-gray-900 mb-6">
-            コスパ最強ランキング（セット購入時）
-          </h2>
-
-          <div className="space-y-4">
-            <div className="bg-white border-2 border-[#c9a76c] rounded-xl p-5 md:p-6">
-              <div className="flex items-start gap-4">
-                <span className="text-2xl font-bold text-[#c9a76c] shrink-0">1位</span>
-                <div className="flex-1">
-                  <div className="flex items-center gap-2 mb-2">
-                    <h3 className="text-base font-bold text-gray-900">ピットソール 6足セット</h3>
-                    <span className="text-xs bg-amber-100 text-[#c9a76c] px-2 py-0.5 rounded-full font-medium">最安値</span>
-                  </div>
-                  <p className="text-sm text-gray-600 leading-relaxed mb-2">
-                    1足あたり4,026円でセット時の最安値。世界特許の取得に加え、男女対応のサイズ展開で家族でも使いやすいのが強みです。
-                  </p>
-                  <p className="text-sm font-medium text-[#c9a76c]">総額24,156円（1足あたり4,026円、約39%OFF・公式サイトにて2026年7月確認）</p>
-                </div>
-              </div>
-            </div>
-
-            <div className="bg-white border border-gray-200 rounded-xl p-5 md:p-6">
-              <div className="flex items-start gap-4">
-                <span className="text-2xl font-bold text-gray-500 shrink-0">2位</span>
-                <div className="flex-1">
-                  <div className="flex items-center gap-2 mb-2">
-                    <h3 className="text-base font-bold text-gray-900">ランウェイキュアソール 3足セット</h3>
-                    <span className="text-xs bg-[#f3ece4] text-[#8a6a4f] px-2 py-0.5 rounded-full font-medium">M・L2サイズ</span>
-                  </div>
-                  <p className="text-sm text-gray-600 leading-relaxed mb-2">
-                    1足あたり約5,987円。女性向けサイズ（M 22.5〜23.5cm／L 24.0〜25.0cm）の2サイズ展開です。
-                  </p>
-                  <p className="text-sm font-medium text-[#c9a76c]">総額17,960円（1足あたり約5,987円、約14%OFF）</p>
-                </div>
-              </div>
-            </div>
-
-            <div className="bg-white border border-gray-200 rounded-xl p-5 md:p-6">
-              <div className="flex items-start gap-4">
-                <span className="text-2xl font-bold text-gray-400 shrink-0">3位</span>
-                <div className="flex-1">
-                  <div className="flex items-center gap-2 mb-2">
-                    <h3 className="text-base font-bold text-gray-900">スリムアップインソール 単品</h3>
-                    <span className="text-xs bg-emerald-100 text-emerald-700 px-2 py-0.5 rounded-full font-medium">S・M 2サイズ</span>
-                  </div>
-                  <p className="text-sm text-gray-600 leading-relaxed mb-2">
-                    公式通販の価格は1足6,980円（税込）で、セット販売の記載はありません（2026年11月2日確認）。サイズはS（23.0〜24.5cm）とM（25.0〜26.5cm）の2サイズから選べるので、家族それぞれの足に合うサイズを選びやすいのが特長です。
-                  </p>
-                  <p className="text-sm font-medium text-[#c9a76c]">単品6,980円（税込・公式通販 2026年11月2日確認）</p>
-                </div>
-              </div>
-            </div>
+            <p>
+              3製品とも、実店舗（ドン・キホーテや薬局など）での取り扱いは確認されていません。窓口ごとの詳細は<Link href="/articles/where-to-buy-insole/" className="text-[#8a6a4f] underline">3製品の販売店・最安値比較</Link>と<Link href="/runway-cure-sole/#where-to-buy" className="text-[#8a6a4f] underline">ランウェイキュアソールの販売店情報</Link>で確認できます。
+            </p>
           </div>
         </div>
       </section>
 
       {/* 100均インソールとの違い */}
-      <section className="py-12 md:py-16">
+      <section className="py-12 md:py-16 bg-gray-50">
         <div className="max-w-4xl mx-auto px-4">
           <h2 className="text-xl md:text-2xl font-bold text-gray-900 mb-6">
-            100均インソールとダイエットインソールの違い
+            100均インソールとの違い
           </h2>
-          <div className="space-y-4 text-gray-700 text-sm md:text-base leading-relaxed mb-8">
+          <div className="space-y-4 text-gray-700 text-sm md:text-base leading-relaxed">
             <p>
-              「100円のインソールじゃダメなの？」という疑問を持つ方も多いと思います。100均インソールにはダイエット効果は期待できません。その理由を解説します。
+              100均のインソールは、クッション性の追加や靴のサイズ調整を主な目的とする商品が中心です。本記事の3製品は、足裏のアーチを支える設計や歩行のサポートを販売元が案内しており、目的が違います。
             </p>
-          </div>
-
-          <div className="bg-white border border-gray-200 rounded-xl overflow-hidden mb-6">
-            <div className="overflow-x-auto">
-              <table className="w-full text-sm">
-                <thead>
-                  <tr className="border-b border-gray-200 bg-gray-50">
-                    <th className="py-3 px-4 text-left text-gray-500 font-medium">比較項目</th>
-                    <th className="py-3 px-4 text-left text-gray-500 font-medium">ダイエットインソール</th>
-                    <th className="py-3 px-4 text-left text-gray-500 font-medium">100均インソール</th>
-                  </tr>
-                </thead>
-                <tbody>
-                  {[
-                    { item: "アーチサポート", diet: "◎ 3点サポート設計", cheap: "× なし" },
-                    { item: "姿勢矯正効果", diet: "◎ 骨盤・歩行改善", cheap: "× なし" },
-                    { item: "筋肉活性化", diet: "○ 筋活動量増加", cheap: "× なし" },
-                    { item: "クッション性", diet: "○ 衝撃吸収", cheap: "△ 薄いクッションのみ" },
-                    { item: "耐久性", diet: "○ 商品ごとに異なる（ピットソール公式は3〜6か月）", cheap: "× 1〜2週間" },
-                    { item: "素材品質", diet: "◎ 高品質素材", cheap: "△ 廉価素材" },
-                    { item: "抗菌防臭", diet: "○ 機能付き", cheap: "× なし" },
-                    { item: "価格", diet: "4,000〜6,000円/足", cheap: "110円" },
-                  ].map((row) => (
-                    <tr key={row.item} className="border-b border-gray-100">
-                      <td className="py-3 px-4 text-gray-900 font-medium">{row.item}</td>
-                      <td className="py-3 px-4 text-gray-700">{row.diet}</td>
-                      <td className="py-3 px-4 text-gray-500">{row.cheap}</td>
-                    </tr>
-                  ))}
-                </tbody>
-              </table>
-            </div>
-          </div>
-
-          <div className="bg-amber-50 border border-amber-200 rounded-xl p-5">
-            <p className="text-sm text-gray-700 leading-relaxed">
-              <span className="font-bold text-[#c9a76c]">結論：</span>
-              100均インソールは「靴のサイズ調整」や「簡易的なクッション」としては使えますが、ダイエット効果や姿勢矯正効果は一切ありません。目的が異なる全く別のカテゴリの商品です。ダイエット目的なら、アーチサポート設計の専用インソールを選ぶことをおすすめします。
+            <p>
+              靴のゆるさを直したい、足裏の当たりをやわらげたいという目的なら、専用品を買う必要はない場合もあります。商品ごとの違いは<Link href="/articles/100kin-comparison/" className="text-[#8a6a4f] underline">100均インソールとの比較</Link>で紹介しています。
             </p>
           </div>
         </div>
       </section>
 
-      {/* 安いインソールの注意点 */}
-      <section className="py-12 md:py-16 bg-gray-50">
+      {/* 安く買うための確認点 */}
+      <section className="py-12 md:py-16">
         <div className="max-w-4xl mx-auto px-4">
           <h2 className="text-xl md:text-2xl font-bold text-gray-900 mb-6">
-            安すぎるダイエットインソールの注意点
+            安く買うために確認すること
           </h2>
-
           <div className="space-y-4">
             {[
               {
-                title: "1,000〜2,000円のインソールは要注意",
-                desc: "ECサイトで「ダイエットインソール」と検索すると1,000〜2,000円の製品も見つかりますが、多くはアーチサポートが弱く、ダイエット効果が期待できないものです。見た目は似ていても、内部構造が全く異なります。",
+                title: "公式通販と楽天市場の公式店の両方を見る",
+                desc: "同じ販売元でも価格が違うことがあります。ランウェイキュアソールは楽天市場の公式店のほうが安く、ピットソールのセットは楽天市場の公式店で販売されています。",
               },
               {
-                title: "偽物・コピー品のリスク",
-                desc: "人気製品の偽物やコピー品がフリマサイトやECモールで出回っています。正規品より安い価格で出品されていますが、アーチサポートが正確に再現されておらず、効果は期待できません。必ず公式サイトや正規販売店から購入してください。",
+                title: "セットは、サイズを確かめてから買う",
+                desc: "ピットソールの公式ショップは、お客様都合の返品・交換を受け付けていません（2026年12月19日確認）。サイズが不安な場合は、先に単品で試すと無駄を避けられます。",
               },
               {
-                title: "「安い=コスパが良い」ではない",
-                desc: "1,000円のインソールを10個買うより、4,000円の効果のあるインソールを1つ買う方がコスパは適しています。効果のないインソールを安く買っても、お金と時間の無駄になります。",
+                title: "送料を含めた金額で比べる",
+                desc: "スリムアップインソールの公式通販は、10,000円未満の注文に送料880円がかかります（2026年12月29日確認）。送料の条件は販売窓口によって違うため、注文前の画面で合計額を確認してください。",
+              },
+              {
+                title: "極端に安い出品は、販売元を確認する",
+                desc: "通販モールでは、同じ商品名でも販売元が違う場合があります。販売元の名前と、新品かどうかを商品ページで確認してください。",
               },
             ].map((item) => (
               <div key={item.title} className="bg-white border border-gray-200 rounded-xl p-5">
@@ -363,88 +270,18 @@ export default function CheapInsolePage() {
         </div>
       </section>
 
-      {/* お得な購入方法 */}
-      <section className="py-12 md:py-16">
-        <div className="max-w-4xl mx-auto px-4">
-          <h2 className="text-xl md:text-2xl font-bold text-gray-900 mb-6">
-            ダイエットインソールを安く買う5つの方法
-          </h2>
-
-          <div className="space-y-4">
-            {[
-              {
-                num: "01",
-                title: "公式サイトのセット割引を活用する",
-                desc: "最も確実にお得な方法。ピットソールとランウェイキュアソールは公式サイトでセット購入すると約14〜39%OFFになります。ピットソールは2足・4足・6足、ランウェイキュアソールは2足・3足のセット構成で、まとめ買いするほど1足あたりの価格が下がります。スリムアップインソールは公式通販にセット販売の記載がありません（2026年11月2日確認）。",
-              },
-              {
-                num: "02",
-                title: "楽天スーパーセール・お買い物マラソンを狙う",
-                desc: "楽天市場でポイント10倍以上になるセール時期を狙うと、実質価格をさらに下げられます。ただし、開催時期は不定期のため、セット割引の方が確実です。",
-              },
-              {
-                num: "03",
-                title: "Amazonプライムデーを活用",
-                desc: "年1〜2回のAmazonプライムデーで値下げされる場合があります。プライム会員ならポイント還元率もアップ。翌日届く利便性も魅力です。",
-              },
-              {
-                num: "04",
-                title: "家族やパートナーとシェアする",
-                desc: "複数足のセットを家族やパートナーと分ける方法もあります。スリムアップインソールはS（23.0〜24.5cm）とM（25.0〜26.5cm）の2サイズ展開ですが、公式通販にセット販売の記載はありません（2026年11月2日確認）。",
-              },
-              {
-                num: "05",
-                title: "キャンペーンメルマガを登録する",
-                desc: "各公式サイトのメルマガに登録しておくと、限定クーポンや特別セールの情報をいち早くキャッチできます。不定期ですが、通常より安く購入できるチャンスがあります。",
-              },
-            ].map((item) => (
-              <div key={item.num} className="bg-white border border-gray-200 rounded-xl p-5">
-                <div className="flex items-start gap-3">
-                  <span className="text-2xl font-bold text-[#c9a76c] shrink-0">{item.num}</span>
-                  <div>
-                    <h3 className="text-base font-bold text-gray-900 mb-2">{item.title}</h3>
-                    <p className="text-sm text-gray-600 leading-relaxed">{item.desc}</p>
-                  </div>
-                </div>
-              </div>
-            ))}
-          </div>
-        </div>
-      </section>
-
-      {/* タイプ別おすすめ */}
+      {/* 目的別 */}
       <section className="py-12 md:py-16 bg-gray-50">
         <div className="max-w-4xl mx-auto px-4">
           <h2 className="text-xl md:text-2xl font-bold text-gray-900 mb-6">
-            タイプ別：あなたに合ったコスパ最強の選択は？
+            買い方別の候補
           </h2>
-
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
+          <div className="space-y-4">
             {[
-              {
-                type: "とにかく安さ重視",
-                recommendation: "ピットソール 6足セット",
-                reason: "1足あたり4,026円でセット時の最安値。6足あれば全ての靴に対応でき、長期間使い回せます。",
-                price: "総額24,156円",
-              },
-              {
-                type: "効果と価格のバランス重視",
-                recommendation: "ピットソール 4足セット",
-                reason: "1足あたり4,530円でエビデンス最強。効果が出ないリスクを考えると最もコスパが良い選択。",
-                price: "総額18,120円",
-              },
-              {
-                type: "夫婦・カップルで使いたい",
-                recommendation: "スリムアップインソール（S・M）",
-                reason: "S・Mの2サイズ展開のため、それぞれの足に合うサイズを選びやすい製品です。公式通販にセット販売の記載はありません（2026年11月2日確認）。",
-                price: "1足6,980円（税込）",
-              },
-              {
-                type: "まず1足だけ試したい",
-                recommendation: "ピットソール 単品",
-                reason: "単品6,578円で3製品中最安。女性向けサイズ（22.5〜25.0cm）で姿勢面も重視するならランウェイキュアソール（単品6,980円）も選択肢です。",
-                price: "6,578円",
-              },
+              { type: "まず1足だけ試したい", recommendation: "ピットソール 単品", reason: "3製品の公式通販の単品で最も安い価格です。サイズはXS〜L（21.0〜27.5cm）の4種類です。", price: "6,578円（公式通販）" },
+              { type: "複数の靴に入れたい", recommendation: "ピットソール 6足セット", reason: "1足あたり4,026円で、3製品のセットの中で最も安くなります。", price: "24,156円（楽天市場の公式店）" },
+              { type: "足に直接履いて使いたい", recommendation: "ランウェイキュアソール", reason: "靴に敷くのではなく、足に直接履いて使うタイプです。サイズはM（22.5〜23.5cm）とL（24.0〜25.0cm）です。", price: "6,980円から（楽天市場の公式店）" },
+              { type: "26cm台まで対応するものを選びたい", recommendation: "スリムアップインソール（S・M）", reason: "S（23.0〜24.5cm）とM（25.0〜26.5cm）の2サイズです。", price: "6,980円（公式通販）" },
             ].map((item) => (
               <div key={item.type} className="bg-white border border-gray-200 rounded-xl p-5">
                 <p className="text-xs text-[#c9a76c] font-bold mb-2">{item.type}</p>
@@ -453,85 +290,6 @@ export default function CheapInsolePage() {
                 <p className="text-sm font-medium text-[#c9a76c]">{item.price}</p>
               </div>
             ))}
-          </div>
-        </div>
-      </section>
-
-      {/* 1日あたりのコスト */}
-      <section className="py-12 md:py-16">
-        <div className="max-w-4xl mx-auto px-4">
-          <h2 className="text-xl md:text-2xl font-bold text-gray-900 mb-6">
-            1日あたりのコストで考える
-          </h2>
-          <div className="space-y-4 text-gray-700 text-sm md:text-base leading-relaxed mb-6">
-            <p>
-              「4,000〜5,000円は高い」と感じるかもしれませんが、1日あたりのコストで考えると印象が変わります。
-            </p>
-          </div>
-
-          <div className="bg-white border border-gray-200 rounded-xl overflow-hidden mb-6">
-            <div className="overflow-x-auto">
-              <table className="w-full text-sm">
-                <thead>
-                  <tr className="border-b border-gray-200 bg-gray-50">
-                    <th className="py-3 px-4 text-left text-gray-500 font-medium">製品</th>
-                    <th className="py-3 px-4 text-left text-gray-500 font-medium">1足あたり最安値</th>
-                    <th className="py-3 px-4 text-left text-gray-500 font-medium">使用期間</th>
-                    <th className="py-3 px-4 text-left text-gray-500 font-medium">1日あたり</th>
-                  </tr>
-                </thead>
-                <tbody>
-                  <tr className="border-b border-gray-100">
-                    <td className="py-3 px-4 text-gray-900 font-medium">ランウェイキュアソール</td>
-                    <td className="py-3 px-4 text-gray-900">約5,987円/足</td>
-                    <td className="py-3 px-4 text-gray-700">約120日</td>
-                    <td className="py-3 px-4 text-gray-700">約50円/日</td>
-                  </tr>
-                  <tr className="border-b border-gray-100">
-                    <td className="py-3 px-4 text-gray-900 font-medium">ピットソール</td>
-                    <td className="py-3 px-4 text-gray-900">4,026円/足</td>
-                    <td className="py-3 px-4 text-gray-700">約120日</td>
-                    <td className="py-3 px-4 text-gray-700">約34円/日</td>
-                  </tr>
-                  <tr className="border-b border-gray-100">
-                    <td className="py-3 px-4 text-gray-900 font-medium">スリムアップインソール</td>
-                    <td className="py-3 px-4 text-gray-900">6,980円/足（単品）</td>
-                    <td className="py-3 px-4 text-gray-700">約120日</td>
-                    <td className="py-3 px-4 text-gray-700">約58円/日</td>
-                  </tr>
-                </tbody>
-              </table>
-            </div>
-          </div>
-
-          <div className="bg-emerald-50 border border-emerald-200 rounded-xl p-5">
-            <p className="text-sm text-gray-700 leading-relaxed">
-              <span className="font-bold text-emerald-700">ポイント：</span>
-              どの製品も1日あたり約34〜58円。缶コーヒー1本前後のコストで、毎日の歩行をダイエットに活用できます。ジムの月会費（5,000〜10,000円/月）と比べても圧倒的に安く、通勤しながら使えるため時間の節約にもなります。
-            </p>
-          </div>
-        </div>
-      </section>
-
-      {/* 初めての方へのアドバイス */}
-      <section className="py-12 md:py-16">
-        <div className="max-w-4xl mx-auto px-4">
-          <h2 className="text-xl md:text-2xl font-bold text-gray-900 mb-6">
-            初めてダイエットインソールを購入する方への選び方の助言
-          </h2>
-          <div className="space-y-4 text-gray-700 text-sm md:text-base leading-relaxed">
-            <p>
-              「ダイエットインソールは本当に効果があるのか」「安いものから試すべきか」と悩んでいる方に、選び方の助言をお伝えします。
-            </p>
-            <p>
-              まず、ダイエットインソールは<strong>魔法のアイテムではない</strong>ということを理解してください。履くだけで劇的に痩せることはありません。足裏のアーチをサポートし、正しい歩行を促すことで、日常の歩行効率を高めるサポートツールです。
-            </p>
-            <p>
-              その上で、「毎日ある程度歩く習慣がある方」や「これからウォーキングを始めたい方」にはおすすめできます。逆に「歩く気が全くない方」には、いくら安くても購入する意味はありません。
-            </p>
-            <p>
-              コスパを重視するなら、まずは複数足セットで購入し、通勤靴・プライベート靴・運動靴などに1足ずつ入れて3ヶ月使ってみてください。3ヶ月後に効果を実感できれば継続、実感できなければ自分には合わなかったと判断できます。
-            </p>
           </div>
         </div>
       </section>
@@ -593,17 +351,14 @@ export default function CheapInsolePage() {
       <section className="py-12 md:py-16">
         <div className="max-w-4xl mx-auto px-4">
           <h2 className="text-xl md:text-2xl font-bold text-gray-900 mb-6">
-            まとめ：コスパ重視ならセット購入が鉄則
+            まとめ：単品はピットソール、まとめ買いは楽天市場の公式店
           </h2>
           <div className="space-y-4 text-gray-700 text-sm md:text-base leading-relaxed">
             <p>
-              ダイエットインソールを安く購入するなら、<strong>公式サイトのセット割引</strong>を活用するのが最も確実な方法です。セット購入なら1足あたり約4,000〜6,000円で、1日あたり約34〜50円のコストで毎日の歩行をダイエットに活用できます。
+              公式通販の単品で最も安いのはピットソール（6,578円）です。まとめ買いの1足あたりでも、ピットソールの6足セット（4,026円）が最も安くなります。
             </p>
             <p>
-              セット時の1足単価の安さと効果のエビデンス重視ならピットソール（6足セットで4,026円/足）、女性向けサイズで姿勢面も重視するならランウェイキュアソール、S・Mの2サイズから選べるスリムアップインソール（単品6,980円・公式通販 2026年11月2日確認）も選択肢です。
-            </p>
-            <p>
-              100均インソールや1,000円以下の安すぎる製品にはダイエット効果はありません。「安かろう悪かろう」ではなく、効果のある製品をセット割引で賢く買うのがコスパ最強の選択です。
+              ランウェイキュアソールは、公式通販（9,878円）より楽天市場の公式店（6,980円から）のほうが安くなっています。どの製品も、価格だけでなくサイズと返品・交換の条件を確認してから注文してください。
             </p>
           </div>
 

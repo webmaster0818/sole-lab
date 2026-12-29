@@ -31,7 +31,7 @@ const structuredData = {
     url: "https://sole-laboratory.com",
   },
   datePublished: "2026-05-17",
-  dateModified: "2026-07-05",
+  dateModified: "2026-12-29",
 };
 
 const faqStructuredData = {
@@ -75,7 +75,7 @@ const faqStructuredData = {
       name: "ランウェイキュアソールの価格はいくらですか？",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "公式サイトでは単品6,980円、2足セット11,980円、3足セット17,960円で案内されています（2026年7月確認）。最新の価格やキャンペーンは公式サイトでご確認ください。",
+        text: "楽天市場の公式店では単品6,980円から（2026年12月20日確認）、2足セット11,980円、3足セット17,960円です（2026年11月10日確認）。販売元の公式通販は1足9,878円で、セットの割引はありません（2026年12月29日確認）。",
       },
     },
   ],
@@ -486,8 +486,8 @@ export default function RunwayMensReviewPage() {
               <tbody>
                 <tr>
                   <td className="border border-gray-200 px-4 py-3 font-medium">ランウェイキュアソール</td>
-                  <td className="border border-gray-200 px-4 py-3">6,980円</td>
-                  <td className="border border-gray-200 px-4 py-3">2足11,980円 / 3足17,960円</td>
+                  <td className="border border-gray-200 px-4 py-3">公式通販9,878円／楽天公式店6,980円から</td>
+                  <td className="border border-gray-200 px-4 py-3">楽天公式店で2足11,980円 / 3足17,960円</td>
                 </tr>
                 <tr className="bg-gray-50">
                   <td className="border border-gray-200 px-4 py-3 font-medium">ピットソール</td>
@@ -556,7 +556,7 @@ export default function RunwayMensReviewPage() {
                 Q. ランウェイキュアソールの価格はいくらですか？
               </h3>
               <p className="text-sm text-gray-700 leading-relaxed">
-                A. 公式サイトでは単品6,980円、2足セット11,980円、3足セット17,960円で案内されています（2026年7月確認）。最新の価格やキャンペーンは公式サイトでご確認ください。
+                A. 楽天市場の公式店では単品6,980円から（2026年12月20日確認）、2足セット11,980円、3足セット17,960円です（2026年11月10日確認）。販売元の公式通販は1足9,878円で、セットの割引はありません（2026年12月29日確認）。
               </p>
             </div>
           </div>
@@ -581,7 +581,7 @@ export default function RunwayMensReviewPage() {
               <li><span className="font-bold">25cm超の男性：</span>対応外。足に直接履いて使うタイプのため、カットでの調整はできない。</li>
               <li><span className="font-bold">実寸25.0cm以内の男性：</span>物理的には装着できるが、公式は女性向けとして案内しており男性向けの使用案内はない。</li>
               <li><span className="font-bold">代替案：</span>ピットソール（4サイズ・21.0〜27.5cm）。実寸26.5cm以内ならスリムアップインソールMも選択肢。</li>
-              <li><span className="font-bold">価格：</span>ランウェイ単品6,980円/2足11,980円/3足17,960円。</li>
+              <li><span className="font-bold">価格：</span>ランウェイは楽天公式店で単品6,980円から/2足11,980円/3足17,960円、公式通販は1足9,878円。</li>
             </ul>
           </div>
 
