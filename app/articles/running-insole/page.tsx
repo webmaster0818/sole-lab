@@ -32,7 +32,7 @@ const structuredData = {
     url: "https://sole-laboratory.com",
   },
   datePublished: "2026-05-17",
-  dateModified: "2026-12-27",
+  dateModified: "2026-12-30",
 };
 
 const faqStructuredData = {
@@ -44,7 +44,7 @@ const faqStructuredData = {
       name: "ランニング用インソールはどのくらいで交換すべきですか？",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "ランニング用インソールの交換目安は走行距離500〜800kmが一般的です。週に30km走る方であれば4〜6ヶ月程度になります。クッション性の低下やヘタリを感じたら早めの交換をおすすめします。",
+        text: "交換の時期は製品ごとに違うため、まずメーカーが案内している目安を確認してください。当サイトでは走行距離による共通の目安は確認できていません。かかとのヘタリや表面のすり減りが見えたら交換を検討してください。",
       },
     },
     {
@@ -177,18 +177,13 @@ export default function RunningInsolePage() {
               </a>
             </li>
             <li>
-              <a href="#training" className="hover:text-[#8a6a4f] transition-colors">
-                5. インソールと組み合わせたいトレーニング
-              </a>
-            </li>
-            <li>
               <a href="#faq" className="hover:text-[#8a6a4f] transition-colors">
-                6. よくある質問（FAQ）
+                5. よくある質問（FAQ）
               </a>
             </li>
             <li>
               <a href="#summary" className="hover:text-[#8a6a4f] transition-colors">
-                7. まとめ
+                6. まとめ
               </a>
             </li>
           </ol>
@@ -288,7 +283,7 @@ export default function RunningInsolePage() {
               </h3>
             </div>
             <p className="text-sm md:text-base text-gray-700 leading-relaxed">
-              ランニング用インソールは消耗品です。走行距離500〜800kmで交換が必要になるため、継続的なコストを考慮して選ぶことをおすすめします。安価すぎるものはすぐにヘタるため、結果的にコストが高くつきます。まとめ買い割引があるブランドや、耐久性の高い素材を使用した製品を選ぶことで、長期的なコストパフォーマンスが向上します。
+              ランニング用インソールは消耗品です。交換の時期は製品ごとに違うため、メーカーが案内している交換の目安と価格をあわせて確認し、続けて買えるかで選んでください。
             </p>
           </div>
         </section>
@@ -456,7 +451,7 @@ export default function RunningInsolePage() {
           </h2>
 
           <p className="text-sm md:text-base text-gray-700 leading-relaxed mb-6">
-            インソールの効果を最大限に引き出すための正しい使い方を紹介します。
+            インソールを入れるときに確認したいことを紹介します。
           </p>
 
           <div className="space-y-4">
@@ -483,7 +478,7 @@ export default function RunningInsolePage() {
                 定期的な状態チェックと交換
               </h3>
               <p className="text-sm text-gray-700 leading-relaxed">
-                走行距離500〜800kmを目安にインソールの状態をチェックしてください。かかと部分のヘタリ、アーチサポートの潰れ、表面素材の摩耗が見られたら交換のタイミングです。月間走行距離を記録しておくと、交換時期の管理が容易になります。性能が低下したインソールを使い続けると怪我のリスクが高まるため、早めの交換を心がけてください。
+                ときどきインソールの状態を確認してください。かかと部分のヘタリ、アーチサポートの潰れ、表面素材の摩耗が見られたら、メーカーの案内とあわせて交換を検討してください。
               </p>
             </div>
 
@@ -495,55 +490,6 @@ export default function RunningInsolePage() {
                 カットタイプのインソールは、少しずつ切り詰めてフィッティングを調整します。最初から大きめにカットし、靴に入れてみて窮屈な部分を少しずつ追加カットするのがコツです。特につま先部分は余裕を持たせ、足指が自由に動く空間を確保してください。詳しいカット方法は
                 <Link href="/articles/size-adjustment/" className="text-[#8a6a4f] hover:underline">サイズ調整方法の記事</Link>
                 で解説しています。
-              </p>
-            </div>
-          </div>
-        </section>
-
-        {/* Section 5 */}
-        <section id="training" className="mb-14">
-          <h2 className="text-lg md:text-2xl font-bold text-gray-900 border-l-4 border-[#8a6a4f] pl-3 mb-6">
-            インソールと組み合わせたいトレーニング
-          </h2>
-
-          <p className="text-sm md:text-base text-gray-700 leading-relaxed mb-6">
-            インソールの効果をさらに高めるために、ランナーにおすすめのトレーニングを紹介します。足の筋力を強化することで、インソールとの相乗効果が生まれます。
-          </p>
-
-          <div className="space-y-4">
-            <div className="bg-white border border-gray-200 rounded-lg p-4">
-              <h3 className="text-sm md:text-base font-bold text-gray-900 mb-2">
-                タオルギャザー（足指トレーニング）
-              </h3>
-              <p className="text-sm text-gray-700 leading-relaxed">
-                床にタオルを広げ、足指だけで手前に手繰り寄せるトレーニングです。足裏の内在筋を鍛えることで、アーチの維持力が向上し、インソールのサポート効果と合わせてより安定した着地が可能になります。片足20回を3セット、毎日続けることを目標にしてください。
-              </p>
-            </div>
-
-            <div className="bg-white border border-gray-200 rounded-lg p-4">
-              <h3 className="text-sm md:text-base font-bold text-gray-900 mb-2">
-                カーフレイズ（ふくらはぎ強化）
-              </h3>
-              <p className="text-sm text-gray-700 leading-relaxed">
-                つま先立ちでかかとを上げ下げするトレーニングです。ふくらはぎの筋力を強化することで、着地時の衝撃吸収力が向上し、インソールと合わせて膝や足首への負担をさらに軽減できます。段差を使って可動域を広げると効果的です。片足15回を3セットが目安です。
-              </p>
-            </div>
-
-            <div className="bg-white border border-gray-200 rounded-lg p-4">
-              <h3 className="text-sm md:text-base font-bold text-gray-900 mb-2">
-                片足バランストレーニング
-              </h3>
-              <p className="text-sm text-gray-700 leading-relaxed">
-                片足で30秒間立つことを目標とするバランストレーニングです。足首周りの安定性が向上し、インソールによるアライメント矯正効果と組み合わせることで、走行中の足のブレを大幅に軽減できます。慣れてきたら目を閉じて行うとさらに効果が高まります。
-              </p>
-            </div>
-
-            <div className="bg-white border border-gray-200 rounded-lg p-4">
-              <h3 className="text-sm md:text-base font-bold text-gray-900 mb-2">
-                ランニング前後のストレッチ
-              </h3>
-              <p className="text-sm text-gray-700 leading-relaxed">
-                走る前は動的ストレッチ（レッグスイング、バットキック）で筋肉を温め、走った後は静的ストレッチ（ふくらはぎ伸ばし、足底筋膜ストレッチ）で筋肉をほぐしてください。ストレッチとインソールの組み合わせにより、怪我予防効果が格段に向上します。
               </p>
             </div>
           </div>
@@ -564,7 +510,7 @@ export default function RunningInsolePage() {
                 </span>
               </summary>
               <div className="px-4 pb-4 text-sm text-gray-700 leading-relaxed">
-                ランニング用インソールの交換目安は走行距離500〜800kmが一般的です。週に30km走る方であれば4〜6ヶ月程度になります。クッション性の低下やヘタリを感じたら早めの交換をおすすめします。かかと部分を指で押してみて、反発力が弱くなっていたら交換のサインです。
+                交換の時期は製品ごとに違うため、まずメーカーが案内している目安を確認してください。当サイトでは走行距離による共通の目安は確認できていません。かかとのヘタリや表面のすり減りが見えたら交換を検討してください。かかと部分を指で押してみて、反発力が弱くなっていたら交換のサインです。
               </div>
             </details>
 
