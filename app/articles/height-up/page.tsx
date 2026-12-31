@@ -32,7 +32,7 @@ const structuredData = {
     url: "https://sole-laboratory.com",
   },
   datePublished: "2026-05-17",
-  dateModified: "2026-05-17",
+  dateModified: "2026-12-31",
 };
 
 const faqStructuredData = {
@@ -178,7 +178,7 @@ export default function HeightUpPage() {
             </li>
             <li>
               <a href="#posture" className="hover:text-[#8a6a4f] transition-colors">
-                5. 姿勢改善インソールという選択肢
+                5. かかとを高くしない製品という選択肢
               </a>
             </li>
             <li>
@@ -276,7 +276,7 @@ export default function HeightUpPage() {
             姿勢の変化
           </h3>
           <p className="text-sm md:text-base text-gray-700 leading-relaxed mb-6">
-            かかとが持ち上がることで、骨盤の角度が変化し、自然と背筋が伸びやすくなります。猫背の改善にもつながる場合がありますが、過度な高さのインソールは逆に腰への負担を増やす可能性もあるため、適切な高さ選びが重要です。姿勢改善が主目的であれば、専用の姿勢矯正インソールの方が効果的です。
+            かかとが持ち上がると、立ったときの重心の位置が変わります。高さを上げすぎると体に負担がかかることがあるため、無理のない高さを選んでください。
           </p>
         </section>
 
@@ -402,7 +402,7 @@ export default function HeightUpPage() {
         {/* Section 5 */}
         <section id="posture" className="mb-14">
           <h2 className="text-lg md:text-2xl font-bold text-gray-900 border-l-4 border-[#8a6a4f] pl-3 mb-6">
-            姿勢改善インソールという選択肢
+            かかとを高くしない製品という選択肢
           </h2>
 
           <p className="text-sm md:text-base text-gray-700 leading-relaxed mb-4">
@@ -410,24 +410,21 @@ export default function HeightUpPage() {
           </p>
 
           <h3 className="text-base md:text-lg font-bold text-gray-900 mb-3">
-            姿勢改善による自然な身長アップ
+            かかとを高くしない製品との違い
           </h3>
           <p className="text-sm md:text-base text-gray-700 leading-relaxed mb-4">
-            猫背や骨盤の歪みがある方は、姿勢を正すだけで1〜3cm程度身長が高くなることがあります。姿勢改善型のインソールは足裏のアーチを適切にサポートし、骨盤のアライメントを整えることで、自然な姿勢を促します。物理的にかかとを高くするのではなく、本来あるべき姿勢に導くアプローチです。
+            姿勢をうたう製品は、かかとを高くして身長を足すシークレットインソールとは目的が違います。姿勢を正すと何cm高く見えるか、製品で姿勢がどれだけ変わるかについては、当サイトでは出典を確認できていないため数字は載せていません。
           </p>
 
           <h3 className="text-base md:text-lg font-bold text-gray-900 mb-3">
-            足の健康を保ちながらスタイルアップ
+            高さによる負担が起こりにくい
           </h3>
           <p className="text-sm md:text-base text-gray-700 leading-relaxed mb-4">
-            姿勢改善型インソールはフラットな設計のため、つま先への荷重集中やアキレス腱の短縮といったリスクがありません。足の健康を維持しながらスタイルアップできるため、長期間の使用に適しています。シークレットインソールのように「バレる」リスクもありません。
+            かかとを高くしない製品は、上で説明した「高さによるつま先への負担」は起こりにくい形です。ただし、どの製品でも足に合わないと痛みが出ることがあります。痛みが続くときは使用をやめて医療機関に相談してください。
           </p>
 
-          <h3 className="text-base md:text-lg font-bold text-gray-900 mb-3">
-            ダイエット効果との両立
-          </h3>
           <p className="text-sm md:text-base text-gray-700 leading-relaxed mb-6">
-            姿勢改善型のインソールは正しい筋肉の使い方を促すため、歩行時のカロリー消費が向上する効果も期待できます。スタイルアップしながらダイエット効果も得られるという、一石二鳥のアプローチです。
+            姿勢とインソールの関係は
             <Link href="/articles/posture-correction/" className="text-[#8a6a4f] hover:underline">姿勢矯正とインソールの記事</Link>
             で詳しく解説しています。
           </p>
@@ -435,7 +432,7 @@ export default function HeightUpPage() {
           <div className="bg-[#faf7f3] border border-[#e8ded6] rounded-lg p-4">
             <p className="text-sm text-gray-700 leading-relaxed">
               <span className="font-bold text-[#6f543c]">比較：</span>
-              シークレットインソールは「即効性」が魅力ですが、姿勢改善インソールは「持続性」と「健康面の安全性」で勝ります。目的や使用シーンに応じて使い分けるのが賢い選択です。
+              身長を足したいならシークレットインソール、かかとを高くしたくないなら姿勢をうたう製品、と目的で選んでください。どちらが体に良いかを比べた出典は、当サイトでは確認できていません。
             </p>
           </div>
         </section>
@@ -447,28 +444,28 @@ export default function HeightUpPage() {
           </h2>
 
           <p className="text-sm md:text-base text-gray-700 leading-relaxed mb-6">
-            スタイルアップと足の健康を両立できるインソールを紹介します。物理的な身長アップだけでなく、姿勢改善による美しいシルエットを目指せる製品です。
+            当サイトで扱っている3製品を、公式サイトで確認できる内容だけで紹介します。3製品ともシークレットインソールではなく、身長を足す製品ではありません。
           </p>
 
           {/* Product 1: Pitsole */}
           <div className="bg-white border-2 border-[#8a6a4f] rounded-xl p-5 md:p-6 mb-6 shadow-sm relative">
             <span className="absolute -top-3 left-4 bg-[#8a6a4f] text-white text-xs font-bold px-3 py-1 rounded-full">
-              姿勢改善で自然にスタイルアップ
+              足裏を支える特許構造
             </span>
             <h3 className="text-base md:text-xl font-bold text-gray-900 mt-2 mb-3">
               ピットソール（Pitsole）
             </h3>
             <p className="text-sm md:text-base text-gray-700 leading-relaxed mb-3">
-              世界特許の3点サポート構造により、足裏のアーチを適切に支えて正しい姿勢を促します。骨盤のアライメントが整うことで、猫背の改善と自然な身長アップ効果が期待できます。シークレットインソールのリスクなく、スタイルアップと健康維持を両立できる選択肢です。
+              足裏の立方骨（キュボイド）を支える構造にBMZ社の特許（特許第4733957号ほか・販売元の株式会社セレスの公式ニュースリリース 2022年4月）が使われています。特許は構造についてのもので、姿勢や身長が変わることを保証するものではありません。
             </p>
             <ul className="text-sm text-gray-700 space-y-1 mb-4">
               <li className="flex items-start gap-2">
                 <span className="text-[#8a6a4f] font-bold mt-0.5">+</span>
-                <span>世界特許の3点サポートで自然な姿勢改善</span>
+                <span>BMZ社の特許構造（特許番号は販売元の公式リリースで確認）</span>
               </li>
               <li className="flex items-start gap-2">
                 <span className="text-[#8a6a4f] font-bold mt-0.5">+</span>
-                <span>足の健康を維持しながらスタイルアップ可能</span>
+                <span>かかとを高くする製品ではない</span>
               </li>
               <li className="flex items-start gap-2">
                 <span className="text-[#8a6a4f] font-bold mt-0.5">+</span>
@@ -486,26 +483,26 @@ export default function HeightUpPage() {
           {/* Product 2: Runway Cure Sole */}
           <div className="bg-white border-2 border-gray-200 rounded-xl p-5 md:p-6 mb-6 shadow-sm relative">
             <span className="absolute -top-3 left-4 bg-gray-700 text-white text-xs font-bold px-3 py-1 rounded-full">
-              美姿勢で脚長効果
+              足に直接履くタイプ
             </span>
             <h3 className="text-base md:text-xl font-bold text-gray-900 mt-2 mb-3">
               ランウェイキュアソール（RUNWAY CURE SOLE）
             </h3>
             <p className="text-sm md:text-base text-gray-700 leading-relaxed mb-3">
-              「ランウェイを歩くような美しい姿勢」をコンセプトに設計されたインソールです。骨盤周りの筋肉を効率的に使えるよう設計されており、歩行姿勢の改善を通じて脚長効果とスタイルアップを実現します。
+              靴の中敷きではなく、足に直接履くタイプの製品です。3点アーチサポート設計で、M（22.5〜23.5cm）・L（24.0〜25.0cm）の2サイズです。脚が長く見えるかどうかについては、当サイトでは出典を確認できていません。
             </p>
             <ul className="text-sm text-gray-700 space-y-1 mb-4">
               <li className="flex items-start gap-2">
                 <span className="text-[#8a6a4f] font-bold mt-0.5">+</span>
-                <span>美姿勢サポートで自然な脚長効果</span>
+                <span>足に直接履くタイプ（靴の中敷きではない）</span>
               </li>
               <li className="flex items-start gap-2">
                 <span className="text-[#8a6a4f] font-bold mt-0.5">+</span>
-                <span>3点アーチサポート設計で足裏を支える</span>
+                <span>3点アーチサポート設計</span>
               </li>
               <li className="flex items-start gap-2">
                 <span className="text-[#8a6a4f] font-bold mt-0.5">+</span>
-                <span>骨盤周りの筋肉を活性化してスタイルアップ</span>
+                <span>M・Lの2サイズ（22.5〜25.0cm）</span>
               </li>
             </ul>
             <Link
@@ -519,27 +516,27 @@ export default function HeightUpPage() {
           {/* Product 3: Slim Up Insole */}
           <div className="bg-white border-2 border-gray-200 rounded-xl p-5 md:p-6 mb-6 shadow-sm relative">
             <span className="absolute -top-3 left-4 bg-gray-700 text-white text-xs font-bold px-3 py-1 rounded-full">
-              重心改善でスリム見え
+              美容整体師監修（公式通販の表記）
             </span>
             <h3 className="text-base md:text-xl font-bold text-gray-900 mt-2 mb-3">
               スリムアップインソール（Slim Up Insole）
             </h3>
             <p className="text-sm md:text-base text-gray-700 leading-relaxed mb-3">
-              美容整体師が監修し、正しい重心移動を促す設計が特徴です。歩行時に適切な筋肉を使いやすくすることで、自然と脚のラインが整い、スリムに見える効果が期待できます。ダイエット効果とスタイルアップを同時に追求する方におすすめです。
+              公式通販（一番星）の商品ページに「美容整体師「井上剛志監修」」と表記されています。監修の具体的な内容は公式に案内がなく、脚のラインや体重が変わることについては当サイトでは出典を確認できていません。
             </p>
             <SupervisorSource className="mt-2" />
             <ul className="text-sm text-gray-700 space-y-1 mb-4">
               <li className="flex items-start gap-2">
                 <span className="text-[#8a6a4f] font-bold mt-0.5">+</span>
-                <span>美容整体師監修で正しい重心移動を実現</span>
+                <span>美容整体師監修（公式通販の表記）</span>
               </li>
               <li className="flex items-start gap-2">
                 <span className="text-[#8a6a4f] font-bold mt-0.5">+</span>
-                <span>脚のライン改善でスリム見え効果</span>
+                <span>かかとを高くする製品ではない</span>
               </li>
               <li className="flex items-start gap-2">
                 <span className="text-[#8a6a4f] font-bold mt-0.5">+</span>
-                <span>ダイエット効果とスタイルアップを同時に追求</span>
+                <span>価格・サイズは詳細レビューで確認</span>
               </li>
             </ul>
             <Link
@@ -644,12 +641,12 @@ export default function HeightUpPage() {
           </p>
 
           <p className="text-sm md:text-base text-gray-700 leading-relaxed mb-4">
-            一方で、「見た目のスタイルを良くしたい」「脚を長く見せたい」という目的であれば、姿勢改善型のインソールも有力な選択肢です。足の健康を維持しながら、正しい姿勢による自然なスタイルアップを実現できます。
+            一方で、「見た目のスタイルを良くしたい」「脚を長く見せたい」という目的であれば、かかとを高くしない製品を選ぶ方法もあります。ただし見た目がどれだけ変わるかの出典は、当サイトでは確認できていません。
           </p>
 
           <div className="bg-gray-50 border border-gray-200 rounded-xl p-5 md:p-6 mb-6">
             <p className="text-sm font-bold text-gray-900 mb-3">
-              目的別おすすめインソール
+              当サイトで扱っている3製品
             </p>
             <ul className="text-sm text-gray-700 space-y-2">
               <li>
@@ -659,7 +656,7 @@ export default function HeightUpPage() {
                 >
                   ピットソール
                 </Link>
-                ：世界特許の3点サポートで姿勢改善。自然な身長アップとダイエット効果を同時に実現。
+                ：BMZ社の特許構造の中敷き（特許は構造についてのもの）。
               </li>
               <li>
                 <Link
@@ -668,7 +665,7 @@ export default function HeightUpPage() {
                 >
                   ランウェイキュアソール
                 </Link>
-                ：美姿勢サポートで脚長効果。
+                ：足に直接履くタイプ（M・Lの2サイズ）。
               </li>
               <li>
                 <Link
@@ -677,7 +674,7 @@ export default function HeightUpPage() {
                 >
                   スリムアップインソール
                 </Link>
-                ：美容整体師監修。正しい重心移動で脚のラインを整えスリム見え。
+                ：美容整体師監修（公式通販の表記）。
               </li>
             </ul>
           </div>
