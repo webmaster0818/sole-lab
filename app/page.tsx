@@ -17,8 +17,8 @@ const products = [
     name: "ピットソール",
     key: "pitsole" as const,
     shot: "/images/official-pitsole.jpg",
-    tagline: "特許取得の骨格矯正インソール",
-    price: "1,771円〜/月",
+    tagline: "特許取得（株式会社セレス発表）のインソール",
+    price: "単品 6,578円（BACCHUS ONLINE SHOP）",
     points: ["世界特許取得の独自構造", "累計販売数200万足突破（2025年4月時点・公式発表）"],
     review: "総合3.98（451件）／4.11（679件）",
     reviewNote: "BACCHUS ONLINE SHOP・2026年10月14日参照",
@@ -30,8 +30,8 @@ const products = [
     name: "ランウェイキュアソール",
     key: "runway" as const,
     shot: "/images/official-runway.jpg",
-    tagline: "美姿勢サポートインソール",
-    price: "1,650円〜/月",
+    tagline: "美姿勢サポート・足に直接履くタイプ",
+    price: "公式通販 9,878円／楽天公式店 6,980円〜",
     points: ["3つのアーチをサポート", "美姿勢で歩行をサポート", "M・Lの2サイズ・女性向け"],
     review: "総合3.98（865件）",
     reviewNote: "FLORe公式ショップ 楽天市場店・2026年10月14日参照",
@@ -43,9 +43,9 @@ const products = [
     name: "スリムアップインソール",
     key: "slimup" as const,
     shot: "/images/official-slimup.jpg",
-    tagline: "コスパ重視のダイエットインソール",
-    price: "1,100円〜/月",
-    points: ["手頃な価格設定", "初めての方におすすめ", "シンプルな設計で使いやすい"],
+    tagline: "公式通販に美容整体師の監修と表記",
+    price: "1足 6,980円（公式通販 一番星）",
+    points: ["S・Mの2サイズ（23.0〜26.5cm）", "公式通販の商品説明に「井上剛志監修」の表記"],
     review: "総合3.6（5件）",
     reviewNote: "イッティ公式 楽天市場店（単品）・2026年10月14日参照",
     href: "/slim-up-insole/",
@@ -101,7 +101,7 @@ const faqs = [
   {
     question: "どのインソールを選べばいいですか？",
     answer:
-      "効果を重視するならピットソール、バランス重視ならランウェイキュアソール、コスパ重視ならスリムアップインソールがおすすめです。当サイトの比較ページで詳しく解説しています。",
+      "当サイトは商品を使用していないため、効果の順位は付けていません。価格（ピットソール単品6,578円／ランウェイキュアソール 公式通販9,878円・楽天公式店6,980円〜／スリムアップインソール6,980円）、サイズ（ピットソール4サイズ・ランウェイM・Lの2サイズ・スリムアップS・Mの2サイズ）、形（ランウェイキュアソールは足に直接履くタイプ）を比べて選んでください。当サイトの比較ページで詳しく解説しています。",
   },
   {
     question: "普段の靴にそのまま入れられますか？",
@@ -214,7 +214,7 @@ export default function Home() {
               <tbody>
                 <tr>
                   <th className="border-b border-[#e8ded6] bg-[#faf7f3] px-3 py-2 align-top text-xs font-medium text-[#6b5b5e]">
-                    価格の目安
+                    価格の目安<span className="block text-[0.65rem] font-normal">（税込・各公式の表示。2026年11〜12月確認）</span>
                   </th>
                   {products.map((product) => (
                     <td key={product.name} className="border-b border-l border-[#e8ded6] px-3 py-2 text-sm text-[#3d2b2f]">
