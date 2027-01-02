@@ -26,7 +26,7 @@ const structuredData = {
   author: { "@type": "Organization", name: "ソールラボ 編集部", url: "https://sole-laboratory.com/about/" },
   publisher: { "@type": "Organization", name: "ソールラボ", url: "https://sole-laboratory.com" },
   datePublished: "2026-05-17",
-  dateModified: "2026-12-27",
+  dateModified: "2027-01-02",
 };
 
 const faqStructuredData = {
@@ -129,24 +129,24 @@ export default function HikingInsolePage() {
       <article className="max-w-4xl mx-auto px-4 pb-16">
         <section id="why" className="mb-14">
           <h2 className="text-lg md:text-2xl font-bold text-gray-900 border-l-4 border-[#8a6a4f] pl-3 mb-6">登山にインソールが必要な理由</h2>
-          <p className="text-sm md:text-base text-gray-700 leading-relaxed mb-4">登山は通常の歩行とは比較にならないほど足に負担がかかるアクティビティです。重い荷物を背負い、不整地を長時間歩き、急な登り下りを繰り返すため、足裏・膝・腰に大きなストレスが蓄積します。インソールの導入は、これらの負担を軽減する最も手軽で効果的な方法です。</p>
+          <p className="text-sm md:text-base text-gray-700 leading-relaxed mb-4">登山は通常の歩行とは比較にならないほど足に負担がかかるアクティビティです。重い荷物を背負い、不整地を長時間歩き、急な登り下りを繰り返すため、足裏・膝・腰に大きなストレスが蓄積します。インソールは、靴の中の足の収まりを調整するための道具の一つです。</p>
 
           <h3 className="text-base md:text-lg font-bold text-gray-900 mb-3">重荷による足裏への過度な圧力</h3>
-          <p className="text-sm md:text-base text-gray-700 leading-relaxed mb-4">日帰り登山でも5〜10kgの荷物を背負うことが多く、テント泊縦走では15〜20kg以上になることもあります。自分の体重に加えてこれだけの荷重がかかるため、足裏への圧力は通常歩行の何倍にもなります。アーチサポート付きインソールで荷重を分散することが、足裏の痛みや疲労の予防に不可欠です。</p>
+          <p className="text-sm md:text-base text-gray-700 leading-relaxed mb-4">日帰り登山でも5〜10kgの荷物を背負うことが多く、テント泊縦走では15〜20kg以上になることもあります。自分の体重に加えて荷物の重さがかかるため、靴とインソールが足に合っているかが、平地の歩行より気になりやすくなります。</p>
 
           <h3 className="text-base md:text-lg font-bold text-gray-900 mb-3">下山時の衝撃負荷</h3>
-          <p className="text-sm md:text-base text-gray-700 leading-relaxed mb-4">下山時は体重と荷物の重さが重力で加速され、着地のたびに大きな衝撃が足・膝・腰にかかります。特に急な下りが続くルートでは、膝の痛みや足裏の痛みに悩まされるハイカーが多くいます。衝撃吸収性能の高いインソールは、下山時の足と膝を守る強い味方です。</p>
+          <p className="text-sm md:text-base text-gray-700 leading-relaxed mb-4">下山時は体重と荷物の重さが重力で加速され、着地のたびに大きな衝撃が足・膝・腰にかかります。急な下りが続くルートでは、歩き方やペース配分、トレッキングポールの使い方も合わせて見直すことが大切です。</p>
 
           <h3 className="text-base md:text-lg font-bold text-gray-900 mb-3">不整地でのバランス維持</h3>
-          <p className="text-sm md:text-base text-gray-700 leading-relaxed mb-4">登山道は岩場、木の根、ガレ場など、平坦でない路面が大半です。不安定な路面では足首の捻挫リスクが高まりますが、インソールで足裏を安定させることで、不整地でも安定した歩行が可能になります。アーチサポートにより足裏全体で地面を捉える力が向上し、バランスを崩しにくくなります。</p>
+          <p className="text-sm md:text-base text-gray-700 leading-relaxed mb-4">登山道は岩場、木の根、ガレ場など、平坦でない路面が大半です。足首を守るには、まず足に合った登山靴を選び、靴ひもを適切に締めることが基本です。インソールは靴の中で足がずれないかを確かめて選んでください。</p>
 
           <h3 className="text-base md:text-lg font-bold text-gray-900 mb-3">長時間歩行による足裏アーチの崩れ</h3>
-          <p className="text-sm md:text-base text-gray-700 leading-relaxed mb-6">登山では6〜10時間以上歩くことも珍しくありません。長時間の歩行で筋肉が疲労すると、足裏のアーチが徐々に低下し、足底筋膜炎やシンスプリントのリスクが高まります。インソールのアーチサポートが、疲労時にもアーチを適切な高さに保ち、トラブルを予防します。</p>
+          <p className="text-sm md:text-base text-gray-700 leading-relaxed mb-6">登山では6〜10時間以上歩くことも珍しくありません。足裏やかかとに痛みが出た場合は、インソールで様子を見るより先に整形外科などの医療機関で相談してください。</p>
 
           <div className="bg-amber-50 border border-amber-200 rounded-lg p-4">
             <p className="text-sm text-gray-700 leading-relaxed">
               <span className="font-bold text-amber-700">ポイント：</span>
-              登山用インソールは「荷重分散」「衝撃吸収」「バランス維持」「アーチ保護」の4つの機能で、過酷な環境から足を守ります。安全に楽しい登山を続けるために、インソールの導入を強くおすすめします。
+              インソールの効き方は人や靴によって異なります。当サイトで紹介している3商品の公式には、登山用途の案内はありません。購入前に各商品の公式の用途・サイズを確かめてください。
             </p>
           </div>
         </section>
@@ -160,7 +160,7 @@ export default function HikingInsolePage() {
               <span className="flex-shrink-0 w-8 h-8 bg-[#8a6a4f] text-white rounded-full flex items-center justify-center text-sm font-bold">1</span>
               <h3 className="text-base md:text-lg font-bold text-gray-900">剛性のあるアーチサポート</h3>
             </div>
-            <p className="text-sm md:text-base text-gray-700 leading-relaxed">登山用インソールには、ある程度の剛性（硬さ）があるアーチサポートが求められます。柔らかすぎると重荷でアーチが潰れてしまい、サポート効果が失われます。特許技術に基づく3点サポート構造や、硬質プラスチックのアーチシェルを持つインソールは、重荷を背負った状態でもアーチを確実にサポートします。</p>
+            <p className="text-sm md:text-base text-gray-700 leading-relaxed">登山用インソールには、ある程度の剛性（硬さ）があるアーチサポートが求められます。柔らかすぎると重荷でアーチが潰れてしまい、サポート効果が失われます。登山靴メーカーや登山用品店が扱う、登山用と明記されたインソールから選ぶと用途が合いやすくなります。</p>
           </div>
 
           <div className="bg-white border border-gray-200 rounded-xl p-5 md:p-6 mb-4 shadow-sm">
@@ -168,7 +168,7 @@ export default function HikingInsolePage() {
               <span className="flex-shrink-0 w-8 h-8 bg-[#8a6a4f] text-white rounded-full flex items-center justify-center text-sm font-bold">2</span>
               <h3 className="text-base md:text-lg font-bold text-gray-900">衝撃吸収性能</h3>
             </div>
-            <p className="text-sm md:text-base text-gray-700 leading-relaxed">下山時の膝への負担を軽減するために、衝撃吸収性能は重要です。かかと部分に高密度のクッション素材が配置されたインソールを選ぶことをおすすめします。EVAやポリウレタンなどの衝撃吸収素材が、着地時の衝撃を吸収・分散し、膝や腰への負担を軽減します。</p>
+            <p className="text-sm md:text-base text-gray-700 leading-relaxed">下山時の着地が気になる場合は、かかと部分のクッションの有無を確かめます。かかと部分に高密度のクッション素材が配置されたインソールを選ぶことをおすすめします。素材（EVA・ポリウレタンなど）と厚みは商品ごとに異なるため、登山靴に入れたときのきつさも確かめてください。</p>
           </div>
 
           <div className="bg-white border border-gray-200 rounded-xl p-5 md:p-6 mb-4 shadow-sm">
